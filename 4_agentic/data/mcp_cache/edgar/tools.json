@@ -1,0 +1,515 @@
+[
+ {
+  "name": "get_cik_by_ticker",
+  "description": "\n    Convert a stock ticker symbol to its SEC CIK (Central Index Key).\n\n    Args:\n        ticker: Stock ticker symbol (e.g., \"AAPL\", \"NVDA\", \"MSFT\")\n\n    Returns:\n        CIK number for use with other SEC EDGAR tools.\n    ",
+  "args_schema": {
+   "properties": {
+    "ticker": {
+     "title": "Ticker",
+     "type": "string"
+    }
+   },
+   "required": [
+    "ticker"
+   ],
+   "title": "get_cik_by_tickerArguments",
+   "type": "object"
+  }
+ },
+ {
+  "name": "get_company_info",
+  "description": "\n    Retrieve company information from SEC records.\n\n    Args:\n        identifier: Company ticker symbol or CIK number\n\n    Returns:\n        Company details including name, CIK, SIC code, exchange, and fiscal year end.\n    ",
+  "args_schema": {
+   "properties": {
+    "identifier": {
+     "title": "Identifier",
+     "type": "string"
+    }
+   },
+   "required": [
+    "identifier"
+   ],
+   "title": "get_company_infoArguments",
+   "type": "object"
+  }
+ },
+ {
+  "name": "search_companies",
+  "description": "\n    Search for companies by name in SEC records.\n\n    Args:\n        query: Company name search query\n        limit: Maximum results to return (default: 10)\n\n    Returns:\n        List of matching companies with CIK and ticker information.\n    ",
+  "args_schema": {
+   "properties": {
+    "query": {
+     "title": "Query",
+     "type": "string"
+    },
+    "limit": {
+     "default": 10,
+     "title": "Limit",
+     "type": "integer"
+    }
+   },
+   "required": [
+    "query"
+   ],
+   "title": "search_companiesArguments",
+   "type": "object"
+  }
+ },
+ {
+  "name": "get_company_facts",
+  "description": "",
+  "args_schema": {
+   "properties": {
+    "identifier": {
+     "title": "Identifier",
+     "type": "string"
+    }
+   },
+   "required": [
+    "identifier"
+   ],
+   "title": "get_company_factsArguments",
+   "type": "object"
+  }
+ },
+ {
+  "name": "get_recent_filings",
+  "description": "\n    Get recent SEC filings for a company or across all filers.\n\n    Args:\n        identifier: Company ticker/CIK (optional, omit for all recent filings)\n        form_type: Filter by form type (e.g., \"10-K\", \"10-Q\", \"8-K\", \"4\")\n        days: Number of days to look back (default: 30)\n        limit: Maximum filings to return (default: 50)\n\n    Returns:\n        List of filings with dates, form types, accession numbers, and SEC URLs.\n    ",
+  "args_schema": {
+   "properties": {
+    "identifier": {
+     "default": null,
+     "title": "Identifier",
+     "type": "string"
+    },
+    "form_type": {
+     "default": null,
+     "title": "Form Type",
+     "type": "string"
+    },
+    "days": {
+     "default": 30,
+     "title": "Days",
+     "type": "integer"
+    },
+    "limit": {
+     "default": 40,
+     "title": "Limit",
+     "type": "integer"
+    }
+   },
+   "title": "get_recent_filingsArguments",
+   "type": "object"
+  }
+ },
+ {
+  "name": "get_filing_content",
+  "description": "\n    Get the content of a specific SEC filing with paging support.\n\n    Args:\n        identifier: Company ticker symbol or CIK number\n        accession_number: The accession number of the filing\n        offset: Character offset into the filing content (default: 0)\n        max_chars: Maximum number of characters to return (default: 50000)\n\n    Returns:\n        Dictionary containing filing content page and pagination metadata\n    ",
+  "args_schema": {
+   "properties": {
+    "identifier": {
+     "title": "Identifier",
+     "type": "string"
+    },
+    "accession_number": {
+     "title": "Accession Number",
+     "type": "string"
+    },
+    "offset": {
+     "default": 0,
+     "title": "Offset",
+     "type": "integer"
+    },
+    "max_chars": {
+     "default": 50000,
+     "title": "Max Chars",
+     "type": "integer"
+    }
+   },
+   "required": [
+    "identifier",
+    "accession_number"
+   ],
+   "title": "get_filing_contentArguments",
+   "type": "object"
+  }
+ },
+ {
+  "name": "analyze_8k",
+  "description": "\n    Analyze an 8-K current report for material events.\n\n    Args:\n        identifier: Company ticker symbol or CIK number\n        accession_number: The 8-K filing accession number\n\n    Returns:\n        Analysis of reported items:\n        <items>\n          <item code=\"1.01\">Material agreements</item>\n          <item code=\"2.02\">Results of operations (earnings)</item>\n          <item code=\"5.02\">Officer/director changes</item>\n          <item code=\"7.01\">Regulation FD disclosures</item>\n          <item code=\"8.01\">Other material events</item>\n        </items>\n    ",
+  "args_schema": {
+   "properties": {
+    "identifier": {
+     "title": "Identifier",
+     "type": "string"
+    },
+    "accession_number": {
+     "title": "Accession Number",
+     "type": "string"
+    }
+   },
+   "required": [
+    "identifier",
+    "accession_number"
+   ],
+   "title": "analyze_8kArguments",
+   "type": "object"
+  }
+ },
+ {
+  "name": "get_filing_sections",
+  "description": "\n    Extract specific sections from 10-K or 10-Q filings.\n\n    Args:\n        identifier: Company ticker symbol or CIK number\n        accession_number: Filing accession number\n        form_type: Form type (\"10-K\" or \"10-Q\")\n\n    Returns:\n        Extracted sections including business description, risk factors, and MD&A.\n    ",
+  "args_schema": {
+   "properties": {
+    "identifier": {
+     "title": "Identifier",
+     "type": "string"
+    },
+    "accession_number": {
+     "title": "Accession Number",
+     "type": "string"
+    },
+    "form_type": {
+     "title": "Form Type",
+     "type": "string"
+    }
+   },
+   "required": [
+    "identifier",
+    "accession_number",
+    "form_type"
+   ],
+   "title": "get_filing_sectionsArguments",
+   "type": "object"
+  }
+ },
+ {
+  "name": "get_financials",
+  "description": "",
+  "args_schema": {
+   "properties": {
+    "identifier": {
+     "title": "Identifier",
+     "type": "string"
+    },
+    "statement_type": {
+     "default": "all",
+     "title": "Statement Type",
+     "type": "string"
+    }
+   },
+   "required": [
+    "identifier"
+   ],
+   "title": "get_financialsArguments",
+   "type": "object"
+  }
+ },
+ {
+  "name": "get_segment_data",
+  "description": "",
+  "args_schema": {
+   "properties": {
+    "identifier": {
+     "title": "Identifier",
+     "type": "string"
+    },
+    "segment_type": {
+     "default": "geographic",
+     "title": "Segment Type",
+     "type": "string"
+    }
+   },
+   "required": [
+    "identifier"
+   ],
+   "title": "get_segment_dataArguments",
+   "type": "object"
+  }
+ },
+ {
+  "name": "get_key_metrics",
+  "description": "",
+  "args_schema": {
+   "properties": {
+    "identifier": {
+     "title": "Identifier",
+     "type": "string"
+    },
+    "metrics": {
+     "default": null,
+     "items": {},
+     "title": "Metrics",
+     "type": "array"
+    }
+   },
+   "required": [
+    "identifier"
+   ],
+   "title": "get_key_metricsArguments",
+   "type": "object"
+  }
+ },
+ {
+  "name": "compare_periods",
+  "description": "",
+  "args_schema": {
+   "properties": {
+    "identifier": {
+     "title": "Identifier",
+     "type": "string"
+    },
+    "metric": {
+     "title": "Metric",
+     "type": "string"
+    },
+    "start_year": {
+     "title": "Start Year",
+     "type": "integer"
+    },
+    "end_year": {
+     "title": "End Year",
+     "type": "integer"
+    }
+   },
+   "required": [
+    "identifier",
+    "metric",
+    "start_year",
+    "end_year"
+   ],
+   "title": "compare_periodsArguments",
+   "type": "object"
+  }
+ },
+ {
+  "name": "discover_company_metrics",
+  "description": "\n    Discover what financial metrics are available for a company.\n\n    <tip>Use this tool to find available XBRL concepts before using get_key_metrics.</tip>\n\n    Args:\n        identifier: Company ticker symbol or CIK number\n        search_term: Filter metrics by name (optional)\n\n    Returns:\n        List of available XBRL concepts with data counts.\n    ",
+  "args_schema": {
+   "properties": {
+    "identifier": {
+     "title": "Identifier",
+     "type": "string"
+    },
+    "search_term": {
+     "default": null,
+     "title": "Search Term",
+     "type": "string"
+    }
+   },
+   "required": [
+    "identifier"
+   ],
+   "title": "discover_company_metricsArguments",
+   "type": "object"
+  }
+ },
+ {
+  "name": "get_xbrl_concepts",
+  "description": "",
+  "args_schema": {
+   "properties": {
+    "identifier": {
+     "title": "Identifier",
+     "type": "string"
+    },
+    "accession_number": {
+     "default": null,
+     "title": "Accession Number",
+     "type": "string"
+    },
+    "concepts": {
+     "default": null,
+     "items": {},
+     "title": "Concepts",
+     "type": "array"
+    },
+    "form_type": {
+     "default": "10-K",
+     "title": "Form Type",
+     "type": "string"
+    }
+   },
+   "required": [
+    "identifier"
+   ],
+   "title": "get_xbrl_conceptsArguments",
+   "type": "object"
+  }
+ },
+ {
+  "name": "discover_xbrl_concepts",
+  "description": "\n    Discover all XBRL concepts available in a filing.\n\n    <tip>Use this to explore available data before extracting specific concepts.</tip>\n\n    Args:\n        identifier: Company ticker symbol or CIK number\n        accession_number: Specific filing accession number (optional)\n        form_type: Form type if no accession number provided (default: \"10-K\")\n        namespace_filter: Filter by namespace (e.g., \"us-gaap\")\n\n    Returns:\n        All discovered concepts, namespaces, and sample values.\n    ",
+  "args_schema": {
+   "properties": {
+    "identifier": {
+     "title": "Identifier",
+     "type": "string"
+    },
+    "accession_number": {
+     "default": null,
+     "title": "Accession Number",
+     "type": "string"
+    },
+    "form_type": {
+     "default": "10-K",
+     "title": "Form Type",
+     "type": "string"
+    },
+    "namespace_filter": {
+     "default": null,
+     "title": "Namespace Filter",
+     "type": "string"
+    }
+   },
+   "required": [
+    "identifier"
+   ],
+   "title": "discover_xbrl_conceptsArguments",
+   "type": "object"
+  }
+ },
+ {
+  "name": "get_insider_transactions",
+  "description": "",
+  "args_schema": {
+   "properties": {
+    "identifier": {
+     "title": "Identifier",
+     "type": "string"
+    },
+    "form_types": {
+     "default": null,
+     "items": {},
+     "title": "Form Types",
+     "type": "array"
+    },
+    "days": {
+     "default": 90,
+     "title": "Days",
+     "type": "integer"
+    },
+    "limit": {
+     "default": 50,
+     "title": "Limit",
+     "type": "integer"
+    }
+   },
+   "required": [
+    "identifier"
+   ],
+   "title": "get_insider_transactionsArguments",
+   "type": "object"
+  }
+ },
+ {
+  "name": "get_insider_summary",
+  "description": "\n    Get a summary of insider trading activity.\n\n    Args:\n        identifier: Company ticker symbol or CIK number\n        days: Number of days to analyze (default: 180)\n\n    Returns:\n        Summary with filing counts by form type, unique insiders, and recent activity.\n    ",
+  "args_schema": {
+   "properties": {
+    "identifier": {
+     "title": "Identifier",
+     "type": "string"
+    },
+    "days": {
+     "default": 180,
+     "title": "Days",
+     "type": "integer"
+    }
+   },
+   "required": [
+    "identifier"
+   ],
+   "title": "get_insider_summaryArguments",
+   "type": "object"
+  }
+ },
+ {
+  "name": "get_form4_details",
+  "description": "",
+  "args_schema": {
+   "properties": {
+    "identifier": {
+     "title": "Identifier",
+     "type": "string"
+    },
+    "accession_number": {
+     "title": "Accession Number",
+     "type": "string"
+    }
+   },
+   "required": [
+    "identifier",
+    "accession_number"
+   ],
+   "title": "get_form4_detailsArguments",
+   "type": "object"
+  }
+ },
+ {
+  "name": "analyze_form4_transactions",
+  "description": "",
+  "args_schema": {
+   "properties": {
+    "identifier": {
+     "title": "Identifier",
+     "type": "string"
+    },
+    "days": {
+     "default": 90,
+     "title": "Days",
+     "type": "integer"
+    },
+    "limit": {
+     "default": 50,
+     "title": "Limit",
+     "type": "integer"
+    }
+   },
+   "required": [
+    "identifier"
+   ],
+   "title": "analyze_form4_transactionsArguments",
+   "type": "object"
+  }
+ },
+ {
+  "name": "analyze_insider_sentiment",
+  "description": "\n    Analyze insider trading patterns and frequency.\n\n    Args:\n        identifier: Company ticker symbol or CIK number\n        months: Number of months to analyze (default: 6)\n\n    Returns:\n        Filing frequency analysis (high/moderate/low) and recent activity summary.\n\n    <note>This provides frequency analysis only. For buy/sell sentiment,\n    use analyze_form4_transactions to examine actual transaction details.</note>\n    ",
+  "args_schema": {
+   "properties": {
+    "identifier": {
+     "title": "Identifier",
+     "type": "string"
+    },
+    "months": {
+     "default": 6,
+     "title": "Months",
+     "type": "integer"
+    }
+   },
+   "required": [
+    "identifier"
+   ],
+   "title": "analyze_insider_sentimentArguments",
+   "type": "object"
+  }
+ },
+ {
+  "name": "get_recommended_tools",
+  "description": "\n    Get recommended tools for analyzing a specific SEC form type.\n\n    Args:\n        form_type: SEC form type (e.g., \"10-K\", \"8-K\", \"4\", \"DEF 14A\")\n\n    Returns:\n        Recommended tools and usage tips for the form type.\n    ",
+  "args_schema": {
+   "properties": {
+    "form_type": {
+     "title": "Form Type",
+     "type": "string"
+    }
+   },
+   "required": [
+    "form_type"
+   ],
+   "title": "get_recommended_toolsArguments",
+   "type": "object"
+  }
+ }
+]

@@ -1,0 +1,13 @@
+borrower_id,ticker,company_name,sector,facility_type,limit_musd,drawn_musd,maturity,internal_rating,pd_1y,min_interest_coverage,min_current_ratio,watchlist_status,last_review
+B001,AAPL,Apple Inc.,Technology Hardware,Revolving Credit Facility,500,0,2030-06-30,1,0.0003,6.0,0.8,GREEN,2026-06-15
+B002,KO,The Coca-Cola Company,Beverages,Revolving Credit Facility,350,50,2029-03-31,2,0.0005,5.0,0.8,GREEN,2026-04-20
+B003,JNJ,Johnson & Johnson,Pharmaceuticals,Term Loan,400,400,2031-09-30,1,0.0003,6.0,1.0,GREEN,2026-05-12
+B004,PFE,Pfizer Inc.,Pharmaceuticals,Term Loan,300,300,2029-12-31,3,0.0010,4.0,0.8,GREEN,2026-03-02
+B005,VZ,Verizon Communications Inc.,Telecommunications,Term Loan,450,450,2030-03-31,4,0.0020,3.0,0.6,GREEN,2026-02-18
+B006,F,Ford Motor Company,Automotive,Revolving Credit Facility,600,250,2028-12-31,5,0.0045,2.5,1.0,GREEN,2026-01-30
+B007,BA,The Boeing Company,Aerospace & Defense,Term Loan,500,500,2028-06-30,6,0.0090,2.0,1.0,AMBER,2026-07-08
+B008,INTC,Intel Corporation,Semiconductors,Revolving Credit Facility,400,120,2029-09-30,5,0.0045,3.0,1.2,GREEN,2026-05-27
+B009,AAL,American Airlines Group Inc.,Airlines,Term Loan (secured),250,250,2027-12-31,7,0.0180,1.5,0.5,AMBER,2026-08-14
+B010,CCL,Carnival Corporation & plc,Leisure & Cruise,Term Loan (secured),200,200,2028-03-31,6,0.0110,2.0,0.3,GREEN,2026-04-09
+B011,M,"Macy's, Inc.",Department Stores,Asset-Based Lending Facility,150,60,2027-06-30,6,0.0100,2.0,1.1,GREEN,2026-03-25
+B012,KSS,Kohl's Corporation,Department Stores,Asset-Based Lending Facility,120,90,2027-03-31,7,0.0200,1.5,1.1,AMBER,2026-06-03

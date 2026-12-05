@@ -1,0 +1,937 @@
+[
+ {
+  "tool": "get_insider_summary",
+  "args": {
+   "identifier": "AAPL",
+   "days": 90
+  },
+  "response": "{\n  \"success\": true,\n  \"cik\": \"0000320193\",\n  \"name\": \"Apple Inc.\",\n  \"period_days\": 90,\n  \"summary\": {\n    \"total_filings\": 27,\n    \"form_3_count\": 0,\n    \"form_4_count\": 27,\n    \"form_5_count\": 0,\n    \"recent_filings\": [\n      {\n        \"date\": \"2026-12-03\",\n        \"form\": \"4\",\n        \"accession\": \"0001140361-26-046868\"\n      },\n      {\n        \"date\": \"2026-11-30\",\n        \"form\": \"4\",\n        \"accession\": \"0001140361-26-046128\"\n      },\n      {\n        \"date\": \"2026-11-25\",\n        \"form\": \"4\",\n        \"accession\": \"0001140361-26-045775\"\n      },\n      {\n        \"date\": \"2026-11-19\",\n        \"form\": \"4\",\n        \"accession\": \"0001140361-26-044952\"\n      },\n      {\n        \"date\": \"2026-11-18\",\n        \"form\": \"4\",\n        \"accession\": \"0001140361-26-044773\"\n      },\n      {\n        \"date\": \"2026-11-12\",\n        \"form\": \"4\",\n        \"accession\": \"0001140361-26-043484\"\n      },\n      {\n        \"date\": \"2026-11-05\",\n        \"form\": \"4\",\n        \"accession\": \"0001140361-26-042149\"\n      },\n      {\n        \"date\": \"2026-10-29\",\n        \"form\": \"4\",\n        \"accession\": \"0001140361-26-041201\"\n      },\n      {\n        \"date\": \"2026-10-22\",\n        \"form\": \"4\",\n        \"accession\": \"0001140361-26-040540\"\n      },\n      {\n        \"date\": \"2026-10-19\",\n        \"form\": \"4\",\n        \"accession\": \"0001140361-26-040127\"\n      }\n    ],\n    \"insiders\": [\n      \"COOK TIMOTHY D\",\n      \"Borders Ben\",\n      \"Ternus John\",\n      \"Parekh Kevan\",\n      \"O'BRIEN DEIRDRE\",\n      \"Khan Sabih\",\n      \"LEVINSON ARTHUR D\",\n      \"Newstead Jennifer\"\n    ],\n    \"unique_insiders\": 8\n  }\n}"
+ },
+ {
+  "tool": "get_recent_filings",
+  "args": {
+   "identifier": "JNJ",
+   "form_type": "8-K",
+   "days": 90,
+   "limit": 5
+  },
+  "response": "{\n  \"success\": true,\n  \"filings\": [\n    {\n      \"accession_number\": \"0000200406-26-000201\",\n      \"filing_date\": \"2026-12-01T00:00:00\",\n      \"form_type\": \"8-K\",\n      \"company_name\": \"JOHNSON & JOHNSON\",\n      \"cik\": \"0000200406\",\n      \"file_number\": \"001-03215\",\n      \"acceptance_datetime\": \"2026-12-01T21:28:21+00:00\",\n      \"period_of_report\": \"2026-12-01T00:00:00\",\n      \"items\": null\n    },\n    {\n      \"accession_number\": \"0000200406-26-000189\",\n      \"filing_date\": \"2026-10-13T00:00:00\",\n      \"form_type\": \"8-K\",\n      \"company_name\": \"JOHNSON & JOHNSON\",\n      \"cik\": \"0000200406\",\n      \"file_number\": \"001-03215\",\n      \"acceptance_datetime\": \"2026-10-13T12:12:35+00:00\",\n      \"period_of_report\": \"2026-10-13T00:00:00\",\n      \"items\": null\n    },\n    {\n      \"accession_number\": \"0000200406-26-000167\",\n      \"filing_date\": \"2026-08-04T00:00:00\",\n      \"form_type\": \"8-K\",\n      \"company_name\": \"JOHNSON & JOHNSON\",\n      \"cik\": \"0000200406\",\n      \"file_number\": \"001-03215\",\n      \"acceptance_datetime\": \"2026-08-04T12:48:52+00:00\",\n      \"period_of_report\": \"2026-08-04T00:00:00\",\n      \"items\": null\n    },\n    {\n      \"accession_number\": \"0000200406-26-000163\",\n      \"filing_date\": \"2026-07-29T00:00:00\",\n      \"form_type\": \"8-K\",\n      \"company_name\": \"JOHNSON & JOHNSON\",\n      \"cik\": \"0000200406\",\n      \"file_number\": \"001-03215\",\n      \"acceptance_datetime\": \"2026-07-29T21:25:05+00:00\",\n      \"period_of_report\": \"2026-07-29T00:00:00\",\n      \"items\": null\n    },\n    {\n      \"accession_number\": \"0000200406-26-000155\",\n      \"filing_date\": \"2026-07-28T00:00:00\",\n      \"form_type\": \"8-K\",\n      \"company_name\": \"JOHNSON & JOHNSON\",\n      \"cik\": \"0000200406\",\n      \"file_number\": \"001-03215\",\n      \"acceptance_datetime\": \"2026-07-28T00:15:31+00:00\",\n      \"period_of_report\": \"2026-07-27T00:00:00\",\n      \"items\": null\n    }\n  ],\n  \"count\": 5\n}"
+ },
+ {
+  "tool": "get_insider_summary",
+  "args": {
+   "identifier": "JNJ",
+   "days": 90
+  },
+  "response": "{\n  \"success\": true,\n  \"cik\": \"0000200406\",\n  \"name\": \"JOHNSON & JOHNSON\",\n  \"period_days\": 90,\n  \"summary\": {\n    \"total_filings\": 4,\n    \"form_3_count\": 0,\n    \"form_4_count\": 4,\n    \"form_5_count\": 0,\n    \"recent_filings\": [\n      {\n        \"date\": \"2026-11-13\",\n        \"form\": \"4\",\n        \"accession\": \"0000200406-26-000199\"\n      },\n      {\n        \"date\": \"2026-09-10\",\n        \"form\": \"4\",\n        \"accession\": \"0000200406-26-000185\"\n      },\n      {\n        \"date\": \"2026-09-10\",\n        \"form\": \"4\",\n        \"accession\": \"0000200406-26-000184\"\n      },\n      {\n        \"date\": \"2026-09-10\",\n        \"form\": \"4\",\n        \"accession\": \"0000200406-26-000183\"\n      }\n    ],\n    \"insiders\": [\n      \"HEWSON MARILLYN A\",\n      \"Woods Eugene A.\",\n      \"Forminard Elizabeth\",\n      \"Pinto Daniel E\"\n    ],\n    \"unique_insiders\": 4\n  }\n}"
+ },
+ {
+  "tool": "get_recent_filings",
+  "args": {
+   "identifier": "KO",
+   "form_type": "8-K",
+   "days": 90,
+   "limit": 5
+  },
+  "response": "{\n  \"success\": true,\n  \"filings\": [\n    {\n      \"accession_number\": \"0001552781-26-000567\",\n      \"filing_date\": \"2026-11-23T00:00:00\",\n      \"form_type\": \"8-K\",\n      \"company_name\": \"COCA COLA CO\",\n      \"cik\": \"0000021344\",\n      \"file_number\": \"001-02217\",\n      \"acceptance_datetime\": \"2026-11-23T21:35:42+00:00\",\n      \"period_of_report\": \"2026-11-17T00:00:00\",\n      \"items\": null\n    },\n    {\n      \"accession_number\": \"0001628280-26-067403\",\n      \"filing_date\": \"2026-10-27T00:00:00\",\n      \"form_type\": \"8-K\",\n      \"company_name\": \"COCA COLA CO\",\n      \"cik\": \"0000021344\",\n      \"file_number\": \"001-02217\",\n      \"acceptance_datetime\": \"2026-10-27T10:58:13+00:00\",\n      \"period_of_report\": \"2026-10-27T00:00:00\",\n      \"items\": null\n    },\n    {\n      \"accession_number\": \"0001628280-26-049922\",\n      \"filing_date\": \"2026-07-28T00:00:00\",\n      \"form_type\": \"8-K\",\n      \"company_name\": \"COCA COLA CO\",\n      \"cik\": \"0000021344\",\n      \"file_number\": \"001-02217\",\n      \"acceptance_datetime\": \"2026-07-28T10:58:13+00:00\",\n      \"period_of_report\": \"2026-07-28T00:00:00\",\n      \"items\": null\n    },\n    {\n      \"accession_number\": \"0001628280-26-048466\",\n      \"filing_date\": \"2026-07-16T00:00:00\",\n      \"form_type\": \"8-K\",\n      \"company_name\": \"COCA COLA CO\",\n      \"cik\": \"0000021344\",\n      \"file_number\": \"001-02217\",\n      \"acceptance_datetime\": \"2026-07-16T20:20:56+00:00\",\n      \"period_of_report\": \"2026-07-16T00:00:00\",\n      \"items\": null\n    },\n    {\n      \"accession_number\": \"0001552781-26-000366\",\n      \"filing_date\": \"2026-06-25T00:00:00\",\n      \"form_type\": \"8-K\",\n      \"company_name\": \"COCA COLA CO\",\n      \"cik\": \"0000021344\",\n      \"file_number\": \"001-02217\",\n      \"acceptance_datetime\": \"2026-06-25T20:19:25+00:00\",\n      \"period_of_report\": \"2026-06-18T00:00:00\",\n      \"items\": null\n    }\n  ],\n  \"count\": 5\n}"
+ },
+ {
+  "tool": "get_key_metrics",
+  "args": {
+   "identifier": "KO",
+   "metrics": [
+    "Revenues",
+    "RevenueFromContractWithCustomerExcludingAssessedTax",
+    "OperatingIncomeLoss",
+    "InterestExpense",
+    "InterestExpenseNonoperating",
+    "InterestExpenseDebt",
+    "InterestAndDebtExpense",
+    "InterestExpenseNet",
+    "LongTermDebt",
+    "LongTermDebtNoncurrent",
+    "LongTermDebtCurrent",
+    "CashAndCashEquivalentsAtCarryingValue",
+    "StockholdersEquity",
+    "Assets",
+    "Liabilities",
+    "AssetsCurrent",
+    "LiabilitiesCurrent",
+    "NetCashProvidedByUsedInOperatingActivities"
+   ]
+  },
+  "response": "{\n  \"success\": true,\n  \"cik\": \"0000021344\",\n  \"name\": \"COCA COLA CO\",\n  \"metrics\": {\n    \"Revenues\": {\n      \"value\": 39232000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-10-02\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    },\n    \"OperatingIncomeLoss\": {\n      \"value\": 13496000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-10-02\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    },\n    \"InterestExpense\": {\n      \"value\": 1098000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-10-02\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    },\n    \"InterestExpenseNonoperating\": {\n      \"value\": 1098000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-10-02\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    },\n    \"LongTermDebt\": {\n      \"value\": 36496000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2024-03-29\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2024,\n      \"fiscal_period\": \"Q1\"\n    },\n    \"LongTermDebtNoncurrent\": {\n      \"value\": 35104000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2024-03-29\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2024,\n      \"fiscal_period\": \"Q1\"\n    },\n    \"LongTermDebtCurrent\": {\n      \"value\": 1392000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2024-03-29\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2024,\n      \"fiscal_period\": \"Q1\"\n    },\n    \"CashAndCashEquivalentsAtCarryingValue\": {\n      \"value\": 13454000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-10-02\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    },\n    \"StockholdersEquity\": {\n      \"value\": 37372000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-10-02\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    },\n    \"Assets\": {\n      \"value\": 107950000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-10-02\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    },\n    \"AssetsCurrent\": {\n      \"value\": 33326000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-10-02\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    },\n    \"LiabilitiesCurrent\": {\n      \"value\": 24209000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-10-02\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    },\n    \"NetCashProvidedByUsedInOperatingActivities\": {\n      \"value\": 12471000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-10-02\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    }\n  },\n  \"requested_metrics\": [\n    \"Revenues\",\n    \"RevenueFromContractWithCustomerExcludingAssessedTax\",\n    \"OperatingIncomeLoss\",\n    \"InterestExpense\",\n    \"InterestExpenseNonoperating\",\n    \"InterestExpenseDebt\",\n    \"InterestAndDebtExpense\",\n    \"InterestExpenseNet\",\n    \"LongTermDebt\",\n    \"LongTermDebtNoncurrent\",\n    \"LongTermDebtCurrent\",\n    \"CashAndCashEquivalentsAtCarryingValue\",\n    \"StockholdersEquity\",\n    \"Assets\",\n    \"Liabilities\",\n    \"AssetsCurrent\",\n    \"LiabilitiesCurrent\",\n    \"NetCashProvidedByUsedInOperatingActivities\"\n  ],\n  \"found_metrics\": [\n    \"Revenues\",\n    \"OperatingIncomeLoss\",\n    \"InterestExpense\",\n    \"InterestExpenseNonoperating\",\n    \"LongTermDebt\",\n    \"LongTermDebtNoncurrent\",\n    \"LongTermDebtCurrent\",\n    \"CashAndCashEquivalentsAtCarryingValue\",\n    \"StockholdersEquity\",\n    \"Assets\",\n    \"AssetsCurrent\",\n    \"LiabilitiesCurrent\",\n    \"NetCashProvidedByUsedInOperatingActivities\"\n  ]\n}"
+ },
+ {
+  "tool": "get_insider_summary",
+  "args": {
+   "identifier": "KO",
+   "days": 90
+  },
+  "response": "{\n  \"success\": true,\n  \"cik\": \"0000021344\",\n  \"name\": \"COCA COLA CO\",\n  \"period_days\": 90,\n  \"summary\": {\n    \"total_filings\": 7,\n    \"form_3_count\": 1,\n    \"form_4_count\": 6,\n    \"form_5_count\": 0,\n    \"recent_filings\": [\n      {\n        \"date\": \"2026-12-03\",\n        \"form\": \"3\",\n        \"accession\": \"0000021344-26-000183\"\n      },\n      {\n        \"date\": \"2026-12-01\",\n        \"form\": \"4\",\n        \"accession\": \"0000021344-26-000179\"\n      },\n      {\n        \"date\": \"2026-11-18\",\n        \"form\": \"4\",\n        \"accession\": \"0000021344-26-000177\"\n      },\n      {\n        \"date\": \"2026-11-18\",\n        \"form\": \"4\",\n        \"accession\": \"0000021344-26-000175\"\n      },\n      {\n        \"date\": \"2026-11-13\",\n        \"form\": \"4\",\n        \"accession\": \"0000021344-26-000173\"\n      },\n      {\n        \"date\": \"2026-11-09\",\n        \"form\": \"4\",\n        \"accession\": \"0000021344-26-000171\"\n      },\n      {\n        \"date\": \"2026-11-04\",\n        \"form\": \"4\",\n        \"accession\": \"0000021344-26-000169\"\n      }\n    ],\n    \"insiders\": [\n      \"Douglas Monica Howard\",\n      \"QUAN NANCY\",\n      \"Perez Beatriz R\",\n      \"ARROYO MANUEL\",\n      \"Braun Henrique\",\n      \"Gehring Rob L.\"\n    ],\n    \"unique_insiders\": 6\n  }\n}"
+ },
+ {
+  "tool": "get_key_metrics",
+  "args": {
+   "identifier": "AAPL",
+   "metrics": [
+    "Revenues",
+    "RevenueFromContractWithCustomerExcludingAssessedTax",
+    "OperatingIncomeLoss",
+    "InterestExpense",
+    "InterestExpenseNonoperating",
+    "InterestExpenseDebt",
+    "InterestAndDebtExpense",
+    "InterestExpenseNet",
+    "LongTermDebt",
+    "LongTermDebtNoncurrent",
+    "LongTermDebtCurrent",
+    "CashAndCashEquivalentsAtCarryingValue",
+    "StockholdersEquity",
+    "Assets",
+    "Liabilities",
+    "AssetsCurrent",
+    "LiabilitiesCurrent",
+    "NetCashProvidedByUsedInOperatingActivities"
+   ]
+  },
+  "response": "{\n  \"success\": true,\n  \"cik\": \"0000320193\",\n  \"name\": \"Apple Inc.\",\n  \"metrics\": {\n    \"Revenues\": {\n      \"value\": 265595000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2018-09-29\",\n      \"form\": \"10-K\",\n      \"fiscal_year\": 2018,\n      \"fiscal_period\": \"FY\"\n    },\n    \"RevenueFromContractWithCustomerExcludingAssessedTax\": {\n      \"value\": 478834000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-09-26\",\n      \"form\": \"10-K\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"FY\"\n    },\n    \"OperatingIncomeLoss\": {\n      \"value\": 158063000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-09-26\",\n      \"form\": \"10-K\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"FY\"\n    },\n    \"InterestExpense\": {\n      \"value\": 3933000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2023-09-30\",\n      \"form\": \"10-K\",\n      \"fiscal_year\": 2023,\n      \"fiscal_period\": \"FY\"\n    },\n    \"InterestExpenseDebt\": {\n      \"value\": 2600000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2021-09-25\",\n      \"form\": \"10-K\",\n      \"fiscal_year\": 2021,\n      \"fiscal_period\": \"FY\"\n    },\n    \"LongTermDebt\": {\n      \"value\": 78114000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-09-26\",\n      \"form\": \"10-K\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"FY\"\n    },\n    \"LongTermDebtNoncurrent\": {\n      \"value\": 68208000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-09-26\",\n      \"form\": \"10-K\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"FY\"\n    },\n    \"LongTermDebtCurrent\": {\n      \"value\": 9906000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-09-26\",\n      \"form\": \"10-K\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"FY\"\n    },\n    \"CashAndCashEquivalentsAtCarryingValue\": {\n      \"value\": 36305000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-09-26\",\n      \"form\": \"10-K\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"FY\"\n    },\n    \"StockholdersEquity\": {\n      \"value\": 112093000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-09-26\",\n      \"form\": \"10-K\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"FY\"\n    },\n    \"Assets\": {\n      \"value\": 404548000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-09-26\",\n      \"form\": \"10-K\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"FY\"\n    },\n    \"Liabilities\": {\n      \"value\": 292455000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-09-26\",\n      \"form\": \"10-K\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"FY\"\n    },\n    \"AssetsCurrent\": {\n      \"value\": 173857000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-09-26\",\n      \"form\": \"10-K\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"FY\"\n    },\n    \"LiabilitiesCurrent\": {\n      \"value\": 169915000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-09-26\",\n      \"form\": \"10-K\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"FY\"\n    },\n    \"NetCashProvidedByUsedInOperatingActivities\": {\n      \"value\": 145097000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-09-26\",\n      \"form\": \"10-K\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"FY\"\n    }\n  },\n  \"requested_metrics\": [\n    \"Revenues\",\n    \"RevenueFromContractWithCustomerExcludingAssessedTax\",\n    \"OperatingIncomeLoss\",\n    \"InterestExpense\",\n    \"InterestExpenseNonoperating\",\n    \"InterestExpenseDebt\",\n    \"InterestAndDebtExpense\",\n    \"InterestExpenseNet\",\n    \"LongTermDebt\",\n    \"LongTermDebtNoncurrent\",\n    \"LongTermDebtCurrent\",\n    \"CashAndCashEquivalentsAtCarryingValue\",\n    \"StockholdersEquity\",\n    \"Assets\",\n    \"Liabilities\",\n    \"AssetsCurrent\",\n    \"LiabilitiesCurrent\",\n    \"NetCashProvidedByUsedInOperatingActivities\"\n  ],\n  \"found_metrics\": [\n    \"Revenues\",\n    \"RevenueFromContractWithCustomerExcludingAssessedTax\",\n    \"OperatingIncomeLoss\",\n    \"InterestExpense\",\n    \"InterestExpenseDebt\",\n    \"LongTermDebt\",\n    \"LongTermDebtNoncurrent\",\n    \"LongTermDebtCurrent\",\n    \"CashAndCashEquivalentsAtCarryingValue\",\n    \"StockholdersEquity\",\n    \"Assets\",\n    \"Liabilities\",\n    \"AssetsCurrent\",\n    \"LiabilitiesCurrent\",\n    \"NetCashProvidedByUsedInOperatingActivities\"\n  ]\n}"
+ },
+ {
+  "tool": "get_key_metrics",
+  "args": {
+   "identifier": "JNJ",
+   "metrics": [
+    "Revenues",
+    "RevenueFromContractWithCustomerExcludingAssessedTax",
+    "OperatingIncomeLoss",
+    "InterestExpense",
+    "InterestExpenseNonoperating",
+    "InterestExpenseDebt",
+    "InterestAndDebtExpense",
+    "InterestExpenseNet",
+    "LongTermDebt",
+    "LongTermDebtNoncurrent",
+    "LongTermDebtCurrent",
+    "CashAndCashEquivalentsAtCarryingValue",
+    "StockholdersEquity",
+    "Assets",
+    "Liabilities",
+    "AssetsCurrent",
+    "LiabilitiesCurrent",
+    "NetCashProvidedByUsedInOperatingActivities"
+   ]
+  },
+  "response": "{\n  \"success\": true,\n  \"cik\": \"0000200406\",\n  \"name\": \"JOHNSON & JOHNSON\",\n  \"metrics\": {\n    \"Revenues\": {\n      \"value\": 56077000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2014-09-28\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2014,\n      \"fiscal_period\": \"Q3\"\n    },\n    \"RevenueFromContractWithCustomerExcludingAssessedTax\": {\n      \"value\": 74771000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-09-27\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    },\n    \"OperatingIncomeLoss\": {\n      \"value\": 5827000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2015-03-29\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2015,\n      \"fiscal_period\": \"Q1\"\n    },\n    \"InterestExpense\": {\n      \"value\": 155000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2024-03-31\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2024,\n      \"fiscal_period\": \"Q1\"\n    },\n    \"InterestExpenseNonoperating\": {\n      \"value\": 770000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-09-27\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    },\n    \"LongTermDebt\": {\n      \"value\": 41438000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2025-12-28\",\n      \"form\": \"10-K\",\n      \"fiscal_year\": 2025,\n      \"fiscal_period\": \"FY\"\n    },\n    \"LongTermDebtNoncurrent\": {\n      \"value\": 35799000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-09-27\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    },\n    \"LongTermDebtCurrent\": {\n      \"value\": 2000000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2025-12-28\",\n      \"form\": \"10-K\",\n      \"fiscal_year\": 2025,\n      \"fiscal_period\": \"FY\"\n    },\n    \"CashAndCashEquivalentsAtCarryingValue\": {\n      \"value\": 16910000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-09-27\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    },\n    \"StockholdersEquity\": {\n      \"value\": 81529000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-09-27\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    },\n    \"Assets\": {\n      \"value\": 197425000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-09-27\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    },\n    \"Liabilities\": {\n      \"value\": 115896000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-09-27\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    },\n    \"AssetsCurrent\": {\n      \"value\": 56351000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-09-27\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    },\n    \"LiabilitiesCurrent\": {\n      \"value\": 55457000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-09-27\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    },\n    \"NetCashProvidedByUsedInOperatingActivities\": {\n      \"value\": 18850000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-09-27\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    }\n  },\n  \"requested_metrics\": [\n    \"Revenues\",\n    \"RevenueFromContractWithCustomerExcludingAssessedTax\",\n    \"OperatingIncomeLoss\",\n    \"InterestExpense\",\n    \"InterestExpenseNonoperating\",\n    \"InterestExpenseDebt\",\n    \"InterestAndDebtExpense\",\n    \"InterestExpenseNet\",\n    \"LongTermDebt\",\n    \"LongTermDebtNoncurrent\",\n    \"LongTermDebtCurrent\",\n    \"CashAndCashEquivalentsAtCarryingValue\",\n    \"StockholdersEquity\",\n    \"Assets\",\n    \"Liabilities\",\n    \"AssetsCurrent\",\n    \"LiabilitiesCurrent\",\n    \"NetCashProvidedByUsedInOperatingActivities\"\n  ],\n  \"found_metrics\": [\n    \"Revenues\",\n    \"RevenueFromContractWithCustomerExcludingAssessedTax\",\n    \"OperatingIncomeLoss\",\n    \"InterestExpense\",\n    \"InterestExpenseNonoperating\",\n    \"LongTermDebt\",\n    \"LongTermDebtNoncurrent\",\n    \"LongTermDebtCurrent\",\n    \"CashAndCashEquivalentsAtCarryingValue\",\n    \"StockholdersEquity\",\n    \"Assets\",\n    \"Liabilities\",\n    \"AssetsCurrent\",\n    \"LiabilitiesCurrent\",\n    \"NetCashProvidedByUsedInOperatingActivities\"\n  ]\n}"
+ },
+ {
+  "tool": "analyze_8k",
+  "args": {
+   "identifier": "AAPL",
+   "accession_number": "0001140361-26-042798"
+  },
+  "response": "{\n  \"success\": true,\n  \"analysis\": {\n    \"date_of_report\": \"2026-11-05T00:00:00\",\n    \"items\": [\n      \"8.01\",\n      \"9.01\"\n    ],\n    \"events\": {\n      \"8.01\": {\n        \"present\": true,\n        \"description\": \"Other Events\"\n      }\n    },\n    \"has_press_release\": false\n  }\n}"
+ },
+ {
+  "tool": "analyze_8k",
+  "args": {
+   "identifier": "AAPL",
+   "accession_number": "0000320193-26-000024"
+  },
+  "response": "{\n  \"success\": true,\n  \"analysis\": {\n    \"date_of_report\": \"2026-11-02T00:00:00\",\n    \"items\": [\n      \"2.02\",\n      \"9.01\"\n    ],\n    \"events\": {\n      \"2.02\": {\n        \"present\": true,\n        \"description\": \"Results of Operations and Financial Condition\"\n      }\n    },\n    \"has_press_release\": true,\n    \"press_releases\": [\n      {\n        \"document\": \"a8-kex991q4202609262026.htm\",\n        \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000032019326000024/a8-kex991q4202609262026.htm\",\n        \"size\": \"172036\",\n        \"type\": \"EX-99.1\",\n        \"description\": \"EX-99.1\"\n      }\n    ]\n  }\n}"
+ },
+ {
+  "tool": "analyze_8k",
+  "args": {
+   "identifier": "JNJ",
+   "accession_number": "0000200406-26-000189"
+  },
+  "response": "{\n  \"success\": true,\n  \"analysis\": {\n    \"date_of_report\": \"2026-10-13T00:00:00\",\n    \"items\": [\n      \"2.02\",\n      \"9.01\"\n    ],\n    \"events\": {\n      \"2.02\": {\n        \"present\": true,\n        \"description\": \"Results of Operations and Financial Condition\"\n      }\n    },\n    \"has_press_release\": true,\n    \"press_releases\": [\n      {\n        \"document\": \"a2026q3exhibit991.htm\",\n        \"url\": \"https://www.sec.gov/Archives/edgar/data/200406/000020040626000189/a2026q3exhibit991.htm\",\n        \"size\": \"107224\",\n        \"type\": \"EX-99.1\",\n        \"description\": \"EX-99.1\"\n      },\n      {\n        \"document\": \"a2026q3exhibit992.htm\",\n        \"url\": \"https://www.sec.gov/Archives/edgar/data/200406/000020040626000189/a2026q3exhibit992.htm\",\n        \"size\": \"1090676\",\n        \"type\": \"EX-99.2\",\n        \"description\": \"EX-99.2\"\n      }\n    ]\n  }\n}"
+ },
+ {
+  "tool": "analyze_8k",
+  "args": {
+   "identifier": "JNJ",
+   "accession_number": "0000200406-26-000167"
+  },
+  "response": "{\n  \"success\": true,\n  \"analysis\": {\n    \"date_of_report\": \"2026-08-04T00:00:00\",\n    \"items\": [\n      \"5.02\",\n      \"9.01\"\n    ],\n    \"events\": {\n      \"5.02\": {\n        \"present\": true,\n        \"description\": \"Departure/Election of Directors or Officers\"\n      }\n    },\n    \"has_press_release\": true,\n    \"press_releases\": [\n      {\n        \"document\": \"pressrelease08042026.htm\",\n        \"url\": \"https://www.sec.gov/Archives/edgar/data/200406/000020040626000167/pressrelease08042026.htm\",\n        \"size\": \"11800\",\n        \"type\": \"EX-99.1\",\n        \"description\": \"EX-99.1\"\n      }\n    ]\n  }\n}"
+ },
+ {
+  "tool": "analyze_8k",
+  "args": {
+   "identifier": "JNJ",
+   "accession_number": "0000200406-26-000201"
+  },
+  "response": "{\n  \"success\": true,\n  \"analysis\": {\n    \"date_of_report\": \"2026-12-01T00:00:00\",\n    \"items\": [\n      \"7.01\",\n      \"9.01\"\n    ],\n    \"events\": {\n      \"7.01\": {\n        \"present\": true,\n        \"description\": \"Regulation FD Disclosure\"\n      }\n    },\n    \"has_press_release\": false\n  }\n}"
+ },
+ {
+  "tool": "analyze_8k",
+  "args": {
+   "identifier": "KO",
+   "accession_number": "0001552781-26-000567"
+  },
+  "response": "{\n  \"success\": true,\n  \"analysis\": {\n    \"date_of_report\": \"2026-11-23T00:00:00\",\n    \"items\": [\n      \"5.02\",\n      \"9.01\"\n    ],\n    \"events\": {\n      \"5.02\": {\n        \"present\": true,\n        \"description\": \"Departure/Election of Directors or Officers\"\n      }\n    },\n    \"has_press_release\": true,\n    \"press_releases\": [\n      {\n        \"document\": \"e26458_ex99-1.htm\",\n        \"url\": \"https://www.sec.gov/Archives/edgar/data/21344/000155278126000567/e26458_ex99-1.htm\",\n        \"size\": \"15839\",\n        \"type\": \"EX-99.1\",\n        \"description\": \"\"\n      }\n    ]\n  }\n}"
+ },
+ {
+  "tool": "analyze_8k",
+  "args": {
+   "identifier": "KO",
+   "accession_number": "0001628280-26-067403"
+  },
+  "response": "{\n  \"success\": true,\n  \"analysis\": {\n    \"date_of_report\": \"2026-10-27T00:00:00\",\n    \"items\": [\n      \"2.02\",\n      \"9.01\"\n    ],\n    \"events\": {\n      \"2.02\": {\n        \"present\": true,\n        \"description\": \"Results of Operations and Financial Condition\"\n      }\n    },\n    \"has_press_release\": true,\n    \"press_releases\": [\n      {\n        \"document\": \"a2026q3earningsreleaseex-9.htm\",\n        \"url\": \"https://www.sec.gov/Archives/edgar/data/21344/000162828026067403/a2026q3earningsreleaseex-9.htm\",\n        \"size\": \"1002840\",\n        \"type\": \"EX-99.1\",\n        \"description\": \"EX-99.1\"\n      }\n    ]\n  }\n}"
+ },
+ {
+  "tool": "analyze_8k",
+  "args": {
+   "identifier": "KO",
+   "accession_number": "0001628280-26-049922"
+  },
+  "response": "{\n  \"success\": true,\n  \"analysis\": {\n    \"date_of_report\": \"2026-07-28T00:00:00\",\n    \"items\": [\n      \"2.02\",\n      \"9.01\"\n    ],\n    \"events\": {\n      \"2.02\": {\n        \"present\": true,\n        \"description\": \"Results of Operations and Financial Condition\"\n      }\n    },\n    \"has_press_release\": true,\n    \"press_releases\": [\n      {\n        \"document\": \"a2026q2earningsreleaseex-9.htm\",\n        \"url\": \"https://www.sec.gov/Archives/edgar/data/21344/000162828026049922/a2026q2earningsreleaseex-9.htm\",\n        \"size\": \"999442\",\n        \"type\": \"EX-99.1\",\n        \"description\": \"EX-99.1\"\n      }\n    ]\n  }\n}"
+ },
+ {
+  "tool": "get_recent_filings",
+  "args": {
+   "identifier": "AAPL",
+   "form_type": "8-K",
+   "days": 90,
+   "limit": 5
+  },
+  "response": "{\n  \"success\": true,\n  \"filings\": [\n    {\n      \"accession_number\": \"0001140361-26-042798\",\n      \"filing_date\": \"2026-11-09T00:00:00\",\n      \"form_type\": \"8-K\",\n      \"company_name\": \"Apple Inc.\",\n      \"cik\": \"0000320193\",\n      \"file_number\": \"001-36743\",\n      \"acceptance_datetime\": \"2026-11-09T21:30:40+00:00\",\n      \"period_of_report\": \"2026-11-05T00:00:00\",\n      \"items\": null\n    },\n    {\n      \"accession_number\": \"0000320193-26-000024\",\n      \"filing_date\": \"2026-11-02T00:00:00\",\n      \"form_type\": \"8-K\",\n      \"company_name\": \"Apple Inc.\",\n      \"cik\": \"0000320193\",\n      \"file_number\": \"001-36743\",\n      \"acceptance_datetime\": \"2026-11-02T21:30:23+00:00\",\n      \"period_of_report\": \"2026-11-02T00:00:00\",\n      \"items\": null\n    },\n    {\n      \"accession_number\": \"0000320193-26-000018\",\n      \"filing_date\": \"2026-07-30T00:00:00\",\n      \"form_type\": \"8-K\",\n      \"company_name\": \"Apple Inc.\",\n      \"cik\": \"0000320193\",\n      \"file_number\": \"001-36743\",\n      \"acceptance_datetime\": \"2026-07-30T20:30:28+00:00\",\n      \"period_of_report\": \"2026-07-30T00:00:00\",\n      \"items\": null\n    },\n    {\n      \"accession_number\": \"0000320193-26-000011\",\n      \"filing_date\": \"2026-04-30T00:00:00\",\n      \"form_type\": \"8-K\",\n      \"company_name\": \"Apple Inc.\",\n      \"cik\": \"0000320193\",\n      \"file_number\": \"001-36743\",\n      \"acceptance_datetime\": \"2026-04-30T20:30:41+00:00\",\n      \"period_of_report\": \"2026-04-30T00:00:00\",\n      \"items\": null\n    },\n    {\n      \"accession_number\": \"0001140361-26-015711\",\n      \"filing_date\": \"2026-04-20T00:00:00\",\n      \"form_type\": \"8-K\",\n      \"company_name\": \"Apple Inc.\",\n      \"cik\": \"0000320193\",\n      \"file_number\": \"001-36743\",\n      \"acceptance_datetime\": \"2026-04-20T21:29:51+00:00\",\n      \"period_of_report\": \"2026-04-17T00:00:00\",\n      \"items\": null\n    }\n  ],\n  \"count\": 5\n}"
+ },
+ {
+  "tool": "get_recent_filings",
+  "args": {
+   "identifier": "JNJ",
+   "form_type": "10-Q",
+   "days": 180,
+   "limit": 5
+  },
+  "response": "{\n  \"success\": true,\n  \"filings\": [\n    {\n      \"accession_number\": \"0000200406-26-000197\",\n      \"filing_date\": \"2026-10-21T00:00:00\",\n      \"form_type\": \"10-Q\",\n      \"company_name\": \"JOHNSON & JOHNSON\",\n      \"cik\": \"0000200406\",\n      \"file_number\": \"001-03215\",\n      \"acceptance_datetime\": \"2026-10-21T20:18:47+00:00\",\n      \"period_of_report\": \"2026-09-27T00:00:00\",\n      \"items\": null\n    },\n    {\n      \"accession_number\": \"0000200406-26-000153\",\n      \"filing_date\": \"2026-07-23T00:00:00\",\n      \"form_type\": \"10-Q\",\n      \"company_name\": \"JOHNSON & JOHNSON\",\n      \"cik\": \"0000200406\",\n      \"file_number\": \"001-03215\",\n      \"acceptance_datetime\": \"2026-07-23T20:04:19+00:00\",\n      \"period_of_report\": \"2026-06-28T00:00:00\",\n      \"items\": null\n    },\n    {\n      \"accession_number\": \"0000200406-26-000087\",\n      \"filing_date\": \"2026-04-22T00:00:00\",\n      \"form_type\": \"10-Q\",\n      \"company_name\": \"JOHNSON & JOHNSON\",\n      \"cik\": \"0000200406\",\n      \"file_number\": \"001-03215\",\n      \"acceptance_datetime\": \"2026-04-22T20:02:41+00:00\",\n      \"period_of_report\": \"2026-03-29T00:00:00\",\n      \"items\": null\n    },\n    {\n      \"accession_number\": \"0000200406-25-000209\",\n      \"filing_date\": \"2025-10-22T00:00:00\",\n      \"form_type\": \"10-Q\",\n      \"company_name\": \"JOHNSON & JOHNSON\",\n      \"cik\": \"0000200406\",\n      \"file_number\": \"001-03215\",\n      \"acceptance_datetime\": \"2025-10-22T20:04:17+00:00\",\n      \"period_of_report\": \"2025-09-28T00:00:00\",\n      \"items\": null\n    },\n    {\n      \"accession_number\": \"0000200406-25-000178\",\n      \"filing_date\": \"2025-07-24T00:00:00\",\n      \"form_type\": \"10-Q\",\n      \"company_name\": \"JOHNSON & JOHNSON\",\n      \"cik\": \"0000200406\",\n      \"file_number\": \"001-03215\",\n      \"acceptance_datetime\": \"2025-07-24T20:04:24+00:00\",\n      \"period_of_report\": \"2025-06-29T00:00:00\",\n      \"items\": null\n    }\n  ],\n  \"count\": 5\n}"
+ },
+ {
+  "tool": "get_key_metrics",
+  "args": {
+   "identifier": "KO",
+   "metrics": [
+    "Liabilities"
+   ]
+  },
+  "response": "{\n  \"success\": true,\n  \"cik\": \"0000021344\",\n  \"name\": \"COCA COLA CO\",\n  \"metrics\": {},\n  \"requested_metrics\": [\n    \"Liabilities\"\n  ],\n  \"found_metrics\": []\n}"
+ },
+ {
+  "tool": "get_recent_filings",
+  "args": {
+   "identifier": "AAPL",
+   "form_type": "10-K",
+   "days": 120,
+   "limit": 3
+  },
+  "response": "{\n  \"success\": true,\n  \"filings\": [\n    {\n      \"accession_number\": \"0000320193-26-000026\",\n      \"filing_date\": \"2026-11-03T00:00:00\",\n      \"form_type\": \"10-K\",\n      \"company_name\": \"Apple Inc.\",\n      \"cik\": \"0000320193\",\n      \"file_number\": \"001-36743\",\n      \"acceptance_datetime\": \"2026-11-03T13:05:15+00:00\",\n      \"period_of_report\": \"2026-09-26T00:00:00\",\n      \"items\": null\n    },\n    {\n      \"accession_number\": \"0000320193-25-000079\",\n      \"filing_date\": \"2025-10-31T00:00:00\",\n      \"form_type\": \"10-K\",\n      \"company_name\": \"Apple Inc.\",\n      \"cik\": \"0000320193\",\n      \"file_number\": \"001-36743\",\n      \"acceptance_datetime\": \"2025-10-31T10:01:26+00:00\",\n      \"period_of_report\": \"2025-09-27T00:00:00\",\n      \"items\": null\n    },\n    {\n      \"accession_number\": \"0000320193-24-000123\",\n      \"filing_date\": \"2024-11-01T00:00:00\",\n      \"form_type\": \"10-K\",\n      \"company_name\": \"Apple Inc.\",\n      \"cik\": \"0000320193\",\n      \"file_number\": \"001-36743\",\n      \"acceptance_datetime\": \"2024-11-01T10:01:36+00:00\",\n      \"period_of_report\": \"2024-09-28T00:00:00\",\n      \"items\": null\n    }\n  ],\n  \"count\": 3\n}"
+ },
+ {
+  "tool": "get_filing_sections",
+  "args": {
+   "identifier": "JNJ",
+   "accession_number": "0000200406-26-000197",
+   "form_type": "10-Q"
+  },
+  "response": "{\n  \"success\": true,\n  \"form_type\": \"10-Q\",\n  \"sections\": {\n    \"risk_factors\": \"Item 1A of the Company's Annual Report on Form 10-K for the fiscal year ended December 28, 2025, for a description of certain risks that could, among other things, cause the Company&#8217;s actual results to differ materially from those expressed in its forward-looking statements. Investors should understand that it is not possible to predict or identify all such factors and should not consider the risks described above to be a complete statement of all potential risks and uncertainties. The Company does not undertake to publicly update any forward-looking statement that may be made from time to time, whether as a result of new information or future events or developments. Table of Contents Part I &#8212; Financial information Item 1 &#8212; Financial statements Johnson &amp; Johnson and subsidiaries consolidated balance sheets (Unaudited; Dollars in Millions Except Share and Per Share Data) September 27, 2026 December 28, 2025 Assets Current assets: Cash and cash equivalents (Note 4) $ 16,910 19,709 Marketable securities 318 393 Accounts receivable, trade, less allowances $ 187 (2025, $ 183 ) 18,987 17,178 Inventories (Note 2) 15,377 14,191 Prepaid expenses and other 4,759 4,153 Total current assets 56,351 55,624 Property, plant and equipment at cost 55,472 54,364 Less: accumulated depreciation ( 31,368 ) ( 31,195 ) Property, plant and equipment, net 24,104 23,169 Intangible assets, net (Note 3) 46,652 50,403 Goodwill (Note 3) 48,474 48,772 Deferred taxes on income (Note 5) 6,748 6,874 Other assets 15,096 14,368 Total assets $ 197,425 199,210 Liabilities and shareholders&#8217; equity Current liabilities: Loans and notes payable $ 8,852 8,495 Accounts payable 9,317 11,991 Accrued liabilities 12,255 8,594 Accrued rebates, returns and promotions 18,936 19,124 Accrued compensation and employee related obligations 4,121 4,534 Accrued taxes on income (Note 5) 1,976 1,388 Total current liabilities 55,457 54,126 Long-term debt (Note 4) 35,799 39,438 Deferred taxes on income (Note 5) 4,835 6,791 Employee related obligations (Note 6) 6,559 6,957 Long-term taxes payable (Note 5) 497 486 Other liabilities 12,749 9,868 Total liabilities $ 115,896 117,666 Commitments and Contingencies (Note 11) Shareholders&#8217; equity: Common stock &#8212; par value $ 1.00 per share (authorized 4,320,000,000 shares; issued 3,119,843,000 shares) $ 3,120 3,120 Accumulated other comprehensive income (loss) (Note 7) ( 13,765 ) ( 14,930 ) Retained earnings and Additional paid-in capital 168,358 168,978 Less: common stock held in treasury, at cost ( 712,725,000 and 711,904,000 shares) 76,184 75,624 Total shareholders&#8217; equity $ 81,529 81,544 Total liabilities and shareholders&#8217; equity $ 197,425 199,210 See Notes to Consolidated Financial Statements Form 10-Q 1 Table of Contents Johnson &amp; Johnson and subsidiaries consolidated statements of earnings (Unaudited; Dollars &amp; Shares in Millions Except Per Share Amounts) Fiscal Third Quarter Ended September 27, 2026 Percent to Sales September 28, 2025 Percent to Sales Sales to customers (Note 9) $ 25,399 100.0 % $ 23,993 100.0 % Cost of products sold 8,097 31.9 7,303 30.4 Gross profit 17,302 68.1 16,690 69.6 Selling, marketing and administrative expenses 6,285 24.7 5,922 24.7 Research and development expense 4,652 18.3 3,672 15.3 In-process research and development impairments 339 1.4 &#8212; &#8212; Interest income ( 186 ) ( 0.7 ) ( 227 ) ( 0.9 ) Interest expense, net of portion capitalized 217 0.8 245 1.0 Other (income) expense, net 5,780 22.8 ( 478 ) ( 2.0 ) Restructuring (Note 12) 181 0.7 63 0.3 Earnings before provision for taxes on income 34 0.1 7,493 31.2 (Benefit from)/Provision for taxes on income (Note 5) ( 176 ) ( 0.7 ) 2,341 9.7 Net earnings $ 210 0.8 % $ 5,152 21.5 % Net earnings per share (Note 8) Basic $ 0.09 $ 2.14 Diluted $ 0.09 $ 2.12 Avg. shares outstanding Basic 2,409.6 2,408.3 Diluted 2,448.6 2,428.6 See Notes to Consolidated Financial Statements 2 Table of Contents Johnson &amp; Johnson and subsidiaries consolidated statements of earnings (Unaudited; Dollars &amp; Shares in Millions Except Per Share Amounts) Fiscal Nine Months Ended September 27, 2026 Percent to Sales September 28, 2025 Percent to Sales Sales to customers (Note 9) $ 74,771 100.0 % $ 69,629 100.0 % Cost of products sold 24,254 32.4 22,288 32.0 Gross profit 50,517 67.6 47,341 68.0 Selling, marketing and administrative expenses 18,751 25.1 16,923 24.3 Research and development expense 11,832 15.8 10,413 15.0 In-process research and development impairments 375 0.5 &#8212; &#8212; Interest income ( 634 ) ( 0.8 ) ( 819 ) ( 1.2 ) Interest expense, net of portion capitalized 770 1.0 757 1.1 Other (income) expense, net 6,405 8.6 ( 7,692 ) ( 11.1 ) Restructuring (Note 12) 247 0.3 144 0.2 Earnings before provision for taxes on income 12,771 17.1 27,615 39.7 Provision for taxes on income (Note 5) 1,792 2.4 5,927 8.6 Net earnings $ 10,979 14.7 % $ 21,688 31.1 % Net earnings per share (Note 8) Basic $ 4.56 $ 9.01 Diluted $ 4.49 $ 8.94 Avg. shares outstanding Basic 2,408.1 2,407.3 Diluted 2,445.8 2,424.8 See Notes to Consolidated Financial Statements Form 10-Q 3 Table of Contents Johnson &amp; Johnson and subsidiaries consolidated statements of comprehensive income (Unaudited; Dollars in Millions) Fiscal Third Quarter Ended Fiscal Nine Months Ended September 27, 2026 September 28, 2025 September 27, 2026 September 28, 2025 Net earnings $ 210 5,152 $ 10,979 21,688 Other comprehensive income (loss), net of tax Foreign currency translation 479 ( 1,292 ) 2,017 ( 5,031 ) Securities: Unrealized holding gain (loss) arising during period &#8212; &#8212; &#8212; ( 1 ) Net change &#8212; &#8212; &#8212; ( 1 ) Employee benefit plans: Prior service cost amortization during period ( 36 ) ( 35 ) ( 106 ) ( 106 ) Gain amortization during period 77 82 229 238 Net change 41 47 123 132 Derivatives &amp; hedges: Unrealized gain (loss) arising during period ( 58 ) 434 ( 274 ) 1,642 Reclassifications to earnings ( 276 ) ( 121 ) ( 701 ) ( 238 ) Net change ( 334 ) 313 ( 975 ) 1,404 Other comprehensive income (loss) 186 ( 932 ) 1,165 ( 3,496 ) Comprehensive income $ 396 4,220 $ 12,144 18,192 See Notes to Consolidated Financial Statements The tax cost/(benefit) effects in other comprehensive income/(loss) for the fiscal third quarter were as follows for 2026 and 2025, respectively: Foreign Currency Translation: $( 162 ) million and $ 1.1 billion; Employee Benefit Plans: $ 8 million and $ 8 million; Derivatives &amp; Hedges: $( 89 ) million and $ 83 million. The tax cost/(benefit) effects in other comprehensive income/(loss) for the fiscal nine months were as follows for 2026 and 2025, respectively: Foreign Currency Translation: $( 885 ) million and $ 2.3 billion; Employee Benefit Plans: $ 24 million and $ 29 million; Derivatives &amp; Hedges: $( 259 ) million and $ 373 million. 4 Table of Contents Johnson &amp; Johnson and subsidiaries consolidated statements of equity (Unaudited; Dollars in Millions) Fiscal Third Quarter Ended September 27, 2026 Total Retained Earnings and Additional Paid-in Capital Accumulated Other Comprehensive Income (AOCI) Common Stock Issued Amount Treasury Stock Amount Balance, June 28, 2026 $ 84,971 171,665 ( 13,951 ) 3,120 ( 75,863 ) Net earnings 210 210 &#8212; &#8212; &#8212; Cash dividends paid ($ 1.34 per share) ( 3,227 ) ( 3,227 ) &#8212; &#8212; &#8212; Employee compensation and stock option plans 1,101 ( 290 ) &#8212; &#8212; 1,391 Repurchase of common stock (including excise tax) ( 1,712 ) &#8212; &#8212; &#8212; ( 1,712 ) Other comprehensive income (loss), net of tax 186 &#8212; 186 &#8212; &#8212; Balance, September 27, 2026 $ 81,529 168,358 ( 13,765 ) 3,120 ( 76,184 ) Fiscal Nine Months Ended September 27, 2026 Total Retained Earnings and Additional Paid-in Capital Accumulated Other Comprehensive Income (AOCI) Common Stock Issued Amount Treasury Stock Amount Balance, December 28, 2025 $ 81,544 168,978 ( 14,930 ) 3,120 ( 75,624 ) Net earnings 10,979 10,979 &#8212; &#8212; &#8212; Cash dividends paid ($ 3.98 per share) ( 9,585 ) ( 9,585 ) &#8212; &#8212; &#8212; Employee compensation and stock option plans 3,391 ( 2,014 ) &#8212; &#8212; 5,405 Repurchase of common stock (including excise tax) ( 5,965 ) &#8212; &#8212; &#8212; ( 5,965 ) Other comprehensive income (loss), net of tax 1,165 &#8212; 1,165 &#8212; &#8212; Balance, September 27, 2026 $ 81,529 168,358 ( 13,765 ) 3,120 ( 76,184 ) Form 10-Q 5 Table of Contents Fiscal Third Quarter Ended September 28, 2025 Total Retained Earnings and Additional Paid-in Capital Accumulated Other Comprehensive Income Common Stock Issued Amount Treasury Stock Amount Balance, June 29, 2025 $ 78,473 165,371 ( 14,305 ) 3,120 ( 75,713 ) Net earnings 5,152 5,152 &#8212; &#8212; &#8212; Cash dividends paid ($ 1.30 per share) ( 3,132 ) ( 3,132 ) &#8212; &#8212; &#8212; Employee compensation and stock option plans 1,620 ( 110 ) &#8212; &#8212; 1,730 Repurchase of common stock (including excise tax) ( 1,904 ) &#8212; &#8212; &#8212; ( 1,904 ) Other comprehensive income (loss), net of tax ( 932 ) &#8212; ( 932 ) &#8212; &#8212; Balance, September 28, 2025 $ 79,277 167,281 ( 15,237 ) 3,120 ( 75,887 ) Fiscal Nine Months Ended September 28, 2025 Total Retained Earnings and Additional Paid-in Capital Accumulated Other Comprehensive Income Common Stock Issued Amount Treasury Stock Amount Balance, December 29, 2024 $ 71,490 155,791 ( 11,741 ) 3,120 ( 75,680 ) Net earnings 21,688 21,688 &#8212; &#8212; &#8212; Cash dividends paid ($ 3.84 per share) ( 9,250 ) ( 9,250 ) &#8212; &#8212; &#8212; Employee compensation and stock option plans 2,876 ( 948 ) &#8212; &#8212; 3,824 Repurchase of common stock ( 4,031 ) &#8212; &#8212; &#8212; ( 4,031 ) Other comprehensive income (loss), net of tax ( 3,496 ) &#8212; ( 3,496 ) &#8212; &#8212; Balance, September 28, 2025 $ 79,277 167,281 ( 15,237 ) 3,120 ( 75,887 ) See Notes to Consolidated Financial Statements 6 Table of Contents Johnson &amp\",\n    \"mda\": \"Item 2 Management&#8217;s discussion and analysis of financial condition and results of operations 37 Item 3 Quantitative and qualitative disclosures about market risk 52 Item 4 Controls and procedures 53 Part II Other information 54 Item 1 Legal proceedings 54 Item 2 Unregistered sales of equity securities and use of proceeds 54 Item 5 Other information 55 Item 6 Exhibits 55 Signatures 56 Cautionary note regarding forward-looking statements This Quarterly Report on Form 10-Q and Johnson &amp; Johnson&#8217;s other publicly available documents contain &#8220;forward-looking statements&#8221; within the meaning of the safe harbor provisions of the United States Private Securities Litigation Reform Act of 1995. Management and representatives of Johnson &amp; Johnson and its subsidiaries (the Company) also may from time to time make forward-looking statements. Forward-looking statements do not relate strictly to historical or current facts and reflect management&#8217;s assumptions, views, plans, objectives and projections about the future. Forward-looking statements may be identified by the use of words such as &#8220;plans,&#8221; &#8220;expects,&#8221; &#8220;will,&#8221; &#8220;anticipates,&#8221; &#8220;estimates,&#8221; and other words of similar meaning in conjunction with, among other things: discussions of future operations, expected operating results, financial performance; impact of planned acquisitions and dispositions; impact and timing of restructuring initiatives including associated cost savings and other benefits; the Company&#8217;s strategy for growth; product development activities; regulatory approvals; market position and expenditures. Because forward-looking statements are based on current beliefs, expectations and assumptions regarding future events, they are subject to uncertainties, risks and changes that are difficult to predict and many of which a\n... [truncated 8214 characters]"
+ },
+ {
+  "tool": "analyze_8k",
+  "args": {
+   "identifier": "AAPL",
+   "accession_number": "0000320193-26-000018"
+  },
+  "response": "{\n  \"success\": true,\n  \"analysis\": {\n    \"date_of_report\": \"2026-07-30T00:00:00\",\n    \"items\": [\n      \"2.02\",\n      \"9.01\"\n    ],\n    \"events\": {\n      \"2.02\": {\n        \"present\": true,\n        \"description\": \"Results of Operations and Financial Condition\"\n      }\n    },\n    \"has_press_release\": true,\n    \"press_releases\": [\n      {\n        \"document\": \"a8-kex991q3202606272026.htm\",\n        \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000032019326000018/a8-kex991q3202606272026.htm\",\n        \"size\": \"173484\",\n        \"type\": \"EX-99.1\",\n        \"description\": \"EX-99.1\"\n      }\n    ]\n  }\n}"
+ },
+ {
+  "tool": "analyze_8k",
+  "args": {
+   "identifier": "AAPL",
+   "accession_number": "0000320193-26-000011"
+  },
+  "response": "{\n  \"success\": true,\n  \"analysis\": {\n    \"date_of_report\": \"2026-04-30T00:00:00\",\n    \"items\": [\n      \"2.02\",\n      \"9.01\"\n    ],\n    \"events\": {\n      \"2.02\": {\n        \"present\": true,\n        \"description\": \"Results of Operations and Financial Condition\"\n      }\n    },\n    \"has_press_release\": true,\n    \"press_releases\": [\n      {\n        \"document\": \"a8-kex991q2202603282026.htm\",\n        \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000032019326000011/a8-kex991q2202603282026.htm\",\n        \"size\": \"168815\",\n        \"type\": \"EX-99.1\",\n        \"description\": \"EX-99.1\"\n      }\n    ]\n  }\n}"
+ },
+ {
+  "tool": "get_filing_sections",
+  "args": {
+   "identifier": "AAPL",
+   "accession_number": "0000320193-26-000026",
+   "form_type": "10-K"
+  },
+  "response": "{\n  \"success\": true,\n  \"form_type\": \"10-K\",\n  \"sections\": {\n    \"business\": \"Item 1. Business Company Background The Company designs, manufactures and markets smartphones, personal computers, tablets, wearables and accessories, and sells a variety of related services. The Company&#8217;s fiscal year is the 52- or 53-week period that ends on the last Saturday of September. Products iPhone iPhone &#174; is the Company&#8217;s line of smartphones based on its iOS operating system. The iPhone line includes iPhone Duo&#8482;, iPhone 18 Pro, iPhone Air &#174; , iPhone 17, iPhone 17e and iPhone 16. Mac Mac &#174; is the Company&#8217;s line of personal computers based on its macOS &#174; operating system. The Mac line includes laptops MacBook Neo &#174; , MacBook Air &#174; and MacBook Pro &#174; , including MacBook Pro with PROLED XDR Display and Touch, as well as desktops iMac &#174; , Mac mini &#174; and Mac Studio &#174; . iPad iPad &#174; is the Company&#8217;s line of multipurpose tablets based on its iPadOS &#174; operating system. The iPad line includes iPad Pro &#174; , iPad Air &#174; , iPad and iPad mini &#174; . Wearables, Home and Accessories Wearables includes smartwatches, wireless headphones and spatial computers. The Company&#8217;s line of smartwatches, based on its watchOS &#174; operating system, includes Apple Watch &#174; Series 12, Apple Watch Ultra &#174; 4 and Apple Watch SE &#174; 3. The Company&#8217;s line of wireless headphones includes AirPods &#174; , AirPods Pro &#174; , AirPods Max &#174; and Beats &#174; products. Apple Vision Pro &#174; is the Company&#8217;s spatial computer based on its visionOS &#174; operating system. Home includes Apple TV 4K &#174; , the Company&#8217;s media streaming and gaming device based on its tvOS &#174; operating system, HomePod &#174; and HomePod mini &#174; , high-fidelity wireless smart speakers, and Apple HomeView&#8482;, the Company&#8217;s smart home display for home control, communication and entertainment. Accessories includes Apple-branded and third-party accessories. Apple Inc. | 2026 Form 10-K | 1 Services Advertising The Company&#8217;s advertising services include third-party licensing arrangements and the Company&#8217;s own advertising platforms. AppleCare The Company offers a portfolio of fee-based service and support products under the AppleCare &#174; brand. The offerings provide priority access to Apple technical support, access to the global Apple authorized service network for repair and replacement services, and in many cases additional coverage for instances of accidental damage or theft and loss, depending on the country and type of product. Cloud Services The Company&#8217;s cloud services store and keep customers&#8217; content up-to-date and available across multiple Apple devices and Windows personal computers, and will provide expanded access to Apple Intelligence&#8482; and Siri &#174; AI features. Digital Content The Company operates various platforms, including the App Store &#174; , that allow customers to discover and download applications and digital content, such as books, music, video, games and podcasts. The Company also offers digital content through subscription-based services, including Apple Arcade &#174; , a game service; Apple Fitness+ &#174; , a personalized fitness service; Apple Music &#174; , which offers users a curated listening experience with on-demand radio stations; Apple News+ &#174; , a news and magazine service; and Apple TV &#174; , which offers exclusive original content and live sports. Payment Services The Company offers payment services, including Apple Card &#174; , a co-branded credit card, and Apple Pay &#174; , a cashless payment service. Segments The Company manages its business primarily on a geographic basis. The Company&#8217;s reportable segments consist of the Americas, Europe, Greater China, Japan and Rest of Asia Pacific. Americas includes both North and South America. Europe includes European countries, as well as India, the Middle East and Africa. Greater China includes China mainland, Hong Kong and Taiwan. Rest of Asia Pacific includes Australia, New Zealand and those Asian countries not included in the Company&#8217;s other reportable segments. Although the reportable segments provide similar hardware and software products and similar services, each one is managed separately to better align with the location of the Company&#8217;s customers and distribution partners and the unique market dynamics of each geographic region. Markets and Distribution The Company&#8217;s customers are primarily in the consumer, small and mid-sized business, education, enterprise and government markets. The Company sells its products and resells third-party products in most of its major markets directly to customers through its retail and online stores and its direct sales force. The Company sells its services in the same markets through its various service platforms. The Company also employs a variety of indirect distribution channels, such as third-party cellular network carriers and other resellers, for the sale of its products and certain of its services. During 2026, the Company&#8217;s net sales through its indirect distribution channels accounted for approximately 60% of total net sales. Competition The markets for the Company&#8217;s products and services are highly competitive and are characterized by aggressive price competition, downward pressure on gross margins, continual improvement in product performance, and price sensitivity on the part of consumers and businesses. The markets in which the Company competes are further defined by frequent introduction of new products, services and technologies, including artificial intelligence technologies, short product life cycles, evolving industry standards, and rapid adoption of technological advancements. Many of the Company&#8217;s competitors seek to compete primarily through aggressive pricing and very low cost structures, and by imitating the Company&#8217;s products and infringing on its intellectual property. Apple Inc. | 2026 Form 10-K | 2 The Company&#8217;s ability to compete successfully depends heavily on ensuring the continuing and timely introduction of innovative new products, services and technologies. The Company designs and develops nearly the entire solution for its products, including the hardware, operating system, numerous software applications and related services. Principal competitive factors important to the Company include price, product and service features, including security features, relative price and performance, product and service quality and reliability, design and technology innovation, a strong third-party software and accessories ecosystem, marketing and distribution capability, service and support, corporate reputation, and the ability to effectively protect and enforce the Company&#8217;s intellectual property rights. The Company is focused on expanding its market opportunities related to smartphones, personal computers, tablets, wearables and accessories, and services. The Company&#8217;s products, services and technologies face substantial competition from companies that have significant technical, marketing, distribution and other resources, as well as established hardware, software, and service offerings with large customer bases. In addition, the Company faces significant competition as competitors imitate the Company&#8217;s product features and applications to offer more competitive solutions. The Company also expects competition to intensify as competitors imitate the Company&#8217;s approach to providing components seamlessly within their offerings or work collaboratively to offer integrated solutions. Some of the Company&#8217;s competitors have broad product lines, low-priced products, large installed bases of active devices, and large customer bases. Competition has been particularly intense as competitors have aggressively cut prices and lowered product margins. Certain competitors have the resources, experience or cost structures to provide products and services at little or no profit or even at a loss. The Company has a minority market share in the global smartphone, personal computer, tablet and wearables markets, and some of the markets in which the Company competes have from time to time experienced little to no growth or contracted overall. The Company also competes with a number of companies in the development and deployment of artificial intelligence and has made significant investments in building artificial intelligence features and related infrastructure across its products and services. Supply of Components and Computing Resources Although most components essential to the Company&#8217;s business are generally available from multiple sources, certain components are currently obtained from single or limited sources. The Company also competes for various components with other participants in the markets for smartphones, personal computers, tablets, wearables and accessories. Therefore, many components used by the Company, including those that are available from multiple sources, are at times subject to industry-wide shortages and significant commodity pricing fluctuations. For example, the Company is experiencing supply constraints and rising costs driven by industry-wide supply-demand imbalances for key components, including advanced semiconductors, memory and storage. These constraints adversely affect the Company&#8217;s ability to obtain sufficient quantities of components and products on commercially reasonable terms, or at all. The Company expects these trends to intensify for memory and storage components. Restrictions on international trade can increase the cost or limit the availability of the Company&#8217;s products and the components and rare earths and other raw materials that go into them. The Company uses some custom components that are not commonly used by its competitors, and new products introduced by the Company often utilize custom co\",\n    \"risk_factors\": \"Item 1A. Risk Factors The following summarizes factors that could have a material adverse effect on the Company&#8217;s business, reputation, results of operations, financial condition and stock price. The Company may not be able to accurately predict, control or mitigate these risks. Statements in this section are based on the Company&#8217;s beliefs and opinions regarding matters that could materially adversely affect the Company in the future and are not representations as to whether such matters have or have not occurred previously. The risks and uncertainties described below are not exhaustive and should not be considered a complete statement of all potential risks or uncertainties that the Company faces or may face in the future. This section should be read in conjunction with Part II, Item 7, &#8220;Management&#8217;s Discussion and Analysis of Financial Condition and Results of Operations&#8221; and the consolidated financial statements and accompanying notes in Part II, Item 8, &#8220;Financial Statements and Supplementary Data&#8221; of this Form 10-K. Apple Inc. | 2026 Form 10-K | 5 Macroeconomic and Industry Risks The Company&#8217;s operations and performance depend significantly on global and regional economic conditions. The Company has international operations with sales outside the U.S. representing a majority of the Company&#8217;s total net sales. In addition, the Company&#8217;s global supply chain is large and complex and a majority of the Company&#8217;s supplier facilities, including manufacturing and assembly sites, are located outside the U.S. Adverse macroeconomic conditions, including slow growth or recession, high unemployment, inflation, tighter credit, higher interest rates, and currency fluctuations, can adversely impact consumer confidence and spending and materially adversely affect demand for the Company&#8217;s products and services\n... [truncated 18250 characters]"
+ },
+ {
+  "tool": "get_recent_filings",
+  "args": {
+   "identifier": "PFE",
+   "form_type": "8-K",
+   "days": 90,
+   "limit": 5
+  },
+  "response": "{\n  \"success\": true,\n  \"filings\": [\n    {\n      \"accession_number\": \"0000078003-26-000132\",\n      \"filing_date\": \"2026-11-03T00:00:00\",\n      \"form_type\": \"8-K\",\n      \"company_name\": \"PFIZER INC\",\n      \"cik\": \"0000078003\",\n      \"file_number\": \"001-03619\",\n      \"acceptance_datetime\": \"2026-11-03T21:19:24+00:00\",\n      \"period_of_report\": \"2026-10-30T00:00:00\",\n      \"items\": null\n    },\n    {\n      \"accession_number\": \"0000078003-26-000125\",\n      \"filing_date\": \"2026-11-03T00:00:00\",\n      \"form_type\": \"8-K\",\n      \"company_name\": \"PFIZER INC\",\n      \"cik\": \"0000078003\",\n      \"file_number\": \"001-03619\",\n      \"acceptance_datetime\": \"2026-11-03T13:07:34+00:00\",\n      \"period_of_report\": \"2026-11-03T00:00:00\",\n      \"items\": null\n    },\n    {\n      \"accession_number\": \"0000078003-26-000094\",\n      \"filing_date\": \"2026-08-04T00:00:00\",\n      \"form_type\": \"8-K\",\n      \"company_name\": \"PFIZER INC\",\n      \"cik\": \"0000078003\",\n      \"file_number\": \"001-03619\",\n      \"acceptance_datetime\": \"2026-08-04T11:02:43+00:00\",\n      \"period_of_report\": \"2026-08-04T00:00:00\",\n      \"items\": null\n    },\n    {\n      \"accession_number\": \"0000078003-26-000087\",\n      \"filing_date\": \"2026-06-18T00:00:00\",\n      \"form_type\": \"8-K\",\n      \"company_name\": \"PFIZER INC\",\n      \"cik\": \"0000078003\",\n      \"file_number\": \"001-03619\",\n      \"acceptance_datetime\": \"2026-06-18T17:17:22+00:00\",\n      \"period_of_report\": \"2026-06-18T00:00:00\",\n      \"items\": null\n    },\n    {\n      \"accession_number\": \"0000078003-26-000085\",\n      \"filing_date\": \"2026-06-18T00:00:00\",\n      \"form_type\": \"8-K\",\n      \"company_name\": \"PFIZER INC\",\n      \"cik\": \"0000078003\",\n      \"file_number\": \"001-03619\",\n      \"acceptance_datetime\": \"2026-06-18T11:07:07+00:00\",\n      \"period_of_report\": \"2026-06-18T00:00:00\",\n      \"items\": null\n    }\n  ],\n  \"count\": 5\n}"
+ },
+ {
+  "tool": "get_insider_summary",
+  "args": {
+   "identifier": "PFE",
+   "days": 90
+  },
+  "response": "{\n  \"success\": true,\n  \"cik\": \"0000078003\",\n  \"name\": \"PFIZER INC\",\n  \"period_days\": 90,\n  \"summary\": {\n    \"total_filings\": 13,\n    \"form_3_count\": 0,\n    \"form_4_count\": 13,\n    \"form_5_count\": 0,\n    \"recent_filings\": [\n      {\n        \"date\": \"2026-12-01\",\n        \"form\": \"4\",\n        \"accession\": \"0001225208-26-009250\"\n      },\n      {\n        \"date\": \"2026-11-16\",\n        \"form\": \"4\",\n        \"accession\": \"0001225208-26-009022\"\n      },\n      {\n        \"date\": \"2026-11-03\",\n        \"form\": \"4\",\n        \"accession\": \"0001225208-26-008592\"\n      },\n      {\n        \"date\": \"2026-10-16\",\n        \"form\": \"4\",\n        \"accession\": \"0001225208-26-008439\"\n      },\n      {\n        \"date\": \"2026-10-14\",\n        \"form\": \"4\",\n        \"accession\": \"0001225208-26-008409\"\n      },\n      {\n        \"date\": \"2026-10-01\",\n        \"form\": \"4\",\n        \"accession\": \"0001225208-26-008044\"\n      },\n      {\n        \"date\": \"2026-09-29\",\n        \"form\": \"4\",\n        \"accession\": \"0001225208-26-007989\"\n      },\n      {\n        \"date\": \"2026-09-29\",\n        \"form\": \"4\",\n        \"accession\": \"0001225208-26-007988\"\n      },\n      {\n        \"date\": \"2026-09-29\",\n        \"form\": \"4\",\n        \"accession\": \"0001225208-26-007987\"\n      },\n      {\n        \"date\": \"2026-09-29\",\n        \"form\": \"4\",\n        \"accession\": \"0001225208-26-007986\"\n      }\n    ],\n    \"insiders\": [\n      \"Quincey James\",\n      \"Echevarria Joseph\",\n      \"BOURLA ALBERT\",\n      \"Buckley Mortimer J\",\n      \"NARAYEN SHANTANU\",\n      \"Taraporevala Cyrus\",\n      \"SMITH JAMES C\"\n    ],\n    \"unique_insiders\": 7\n  }\n}"
+ },
+ {
+  "tool": "get_key_metrics",
+  "args": {
+   "identifier": "PFE",
+   "metrics": [
+    "Revenues",
+    "RevenueFromContractWithCustomerExcludingAssessedTax",
+    "OperatingIncomeLoss",
+    "InterestExpense",
+    "InterestExpenseNonoperating",
+    "InterestExpenseDebt",
+    "InterestAndDebtExpense",
+    "InterestExpenseNet",
+    "LongTermDebt",
+    "LongTermDebtNoncurrent",
+    "LongTermDebtCurrent",
+    "CashAndCashEquivalentsAtCarryingValue",
+    "StockholdersEquity",
+    "Assets",
+    "Liabilities",
+    "AssetsCurrent",
+    "LiabilitiesCurrent",
+    "NetCashProvidedByUsedInOperatingActivities"
+   ]
+  },
+  "response": "{\n  \"success\": true,\n  \"cik\": \"0000078003\",\n  \"name\": \"PFIZER INC\",\n  \"metrics\": {\n    \"Revenues\": {\n      \"value\": 46067000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-09-27\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    },\n    \"RevenueFromContractWithCustomerExcludingAssessedTax\": {\n      \"value\": 50914000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2023-12-31\",\n      \"form\": \"10-K\",\n      \"fiscal_year\": 2023,\n      \"fiscal_period\": \"FY\"\n    },\n    \"InterestExpense\": {\n      \"value\": 1998000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-09-27\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    },\n    \"LongTermDebt\": {\n      \"value\": 4000000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2020-12-31\",\n      \"form\": \"10-K\",\n      \"fiscal_year\": 2020,\n      \"fiscal_period\": \"FY\"\n    },\n    \"LongTermDebtNoncurrent\": {\n      \"value\": 59997000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-09-27\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    },\n    \"LongTermDebtCurrent\": {\n      \"value\": 2604000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-09-27\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    },\n    \"CashAndCashEquivalentsAtCarryingValue\": {\n      \"value\": 1824000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-09-27\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    },\n    \"StockholdersEquity\": {\n      \"value\": 89001000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-09-27\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    },\n    \"Assets\": {\n      \"value\": 204544000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-09-27\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    },\n    \"Liabilities\": {\n      \"value\": 115243000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-09-27\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    },\n    \"AssetsCurrent\": {\n      \"value\": 45009000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-09-27\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    },\n    \"LiabilitiesCurrent\": {\n      \"value\": 31726000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-09-27\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    },\n    \"NetCashProvidedByUsedInOperatingActivities\": {\n      \"value\": 8825000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-09-27\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    }\n  },\n  \"requested_metrics\": [\n    \"Revenues\",\n    \"RevenueFromContractWithCustomerExcludingAssessedTax\",\n    \"OperatingIncomeLoss\",\n    \"InterestExpense\",\n    \"InterestExpenseNonoperating\",\n    \"InterestExpenseDebt\",\n    \"InterestAndDebtExpense\",\n    \"InterestExpenseNet\",\n    \"LongTermDebt\",\n    \"LongTermDebtNoncurrent\",\n    \"LongTermDebtCurrent\",\n    \"CashAndCashEquivalentsAtCarryingValue\",\n    \"StockholdersEquity\",\n    \"Assets\",\n    \"Liabilities\",\n    \"AssetsCurrent\",\n    \"LiabilitiesCurrent\",\n    \"NetCashProvidedByUsedInOperatingActivities\"\n  ],\n  \"found_metrics\": [\n    \"Revenues\",\n    \"RevenueFromContractWithCustomerExcludingAssessedTax\",\n    \"InterestExpense\",\n    \"LongTermDebt\",\n    \"LongTermDebtNoncurrent\",\n    \"LongTermDebtCurrent\",\n    \"CashAndCashEquivalentsAtCarryingValue\",\n    \"StockholdersEquity\",\n    \"Assets\",\n    \"Liabilities\",\n    \"AssetsCurrent\",\n    \"LiabilitiesCurrent\",\n    \"NetCashProvidedByUsedInOperatingActivities\"\n  ]\n}"
+ },
+ {
+  "tool": "get_recent_filings",
+  "args": {
+   "identifier": "F",
+   "form_type": "8-K",
+   "days": 90,
+   "limit": 5
+  },
+  "response": "{\n  \"success\": true,\n  \"filings\": [\n    {\n      \"accession_number\": \"0000037996-26-000197\",\n      \"filing_date\": \"2026-12-01T00:00:00\",\n      \"form_type\": \"8-K\",\n      \"company_name\": \"FORD MOTOR CO\",\n      \"cik\": \"0000037996\",\n      \"file_number\": \"001-03950\",\n      \"acceptance_datetime\": \"2026-12-01T11:02:54+00:00\",\n      \"period_of_report\": \"2026-11-30T00:00:00\",\n      \"items\": null\n    },\n    {\n      \"accession_number\": \"0000037996-26-000193\",\n      \"filing_date\": \"2026-11-17T00:00:00\",\n      \"form_type\": \"8-K\",\n      \"company_name\": \"FORD MOTOR CO\",\n      \"cik\": \"0000037996\",\n      \"file_number\": \"001-03950\",\n      \"acceptance_datetime\": \"2026-11-17T14:17:48+00:00\",\n      \"period_of_report\": \"2026-11-17T00:00:00\",\n      \"items\": null\n    },\n    {\n      \"accession_number\": \"0000037996-26-000190\",\n      \"filing_date\": \"2026-10-28T00:00:00\",\n      \"form_type\": \"8-K\",\n      \"company_name\": \"FORD MOTOR CO\",\n      \"cik\": \"0000037996\",\n      \"file_number\": \"001-03950\",\n      \"acceptance_datetime\": \"2026-10-28T20:07:18+00:00\",\n      \"period_of_report\": \"2026-10-28T00:00:00\",\n      \"items\": null\n    },\n    {\n      \"accession_number\": \"0000037996-26-000184\",\n      \"filing_date\": \"2026-10-02T00:00:00\",\n      \"form_type\": \"8-K\",\n      \"company_name\": \"FORD MOTOR CO\",\n      \"cik\": \"0000037996\",\n      \"file_number\": \"001-03950\",\n      \"acceptance_datetime\": \"2026-10-02T13:16:49+00:00\",\n      \"period_of_report\": \"2026-10-02T00:00:00\",\n      \"items\": null\n    },\n    {\n      \"accession_number\": \"0000037996-26-000155\",\n      \"filing_date\": \"2026-07-28T00:00:00\",\n      \"form_type\": \"8-K\",\n      \"company_name\": \"FORD MOTOR CO\",\n      \"cik\": \"0000037996\",\n      \"file_number\": \"001-03950\",\n      \"acceptance_datetime\": \"2026-07-28T20:07:30+00:00\",\n      \"period_of_report\": \"2026-07-28T00:00:00\",\n      \"items\": null\n    }\n  ],\n  \"count\": 5\n}"
+ },
+ {
+  "tool": "get_insider_summary",
+  "args": {
+   "identifier": "F",
+   "days": 90
+  },
+  "response": "{\n  \"success\": true,\n  \"cik\": \"0000037996\",\n  \"name\": \"FORD MOTOR CO\",\n  \"period_days\": 90,\n  \"summary\": {\n    \"total_filings\": 15,\n    \"form_3_count\": 0,\n    \"form_4_count\": 15,\n    \"form_5_count\": 0,\n    \"recent_filings\": [\n      {\n        \"date\": \"2026-12-03\",\n        \"form\": \"4\",\n        \"accession\": \"0000037996-26-000219\"\n      },\n      {\n        \"date\": \"2026-12-03\",\n        \"form\": \"4\",\n        \"accession\": \"0000037996-26-000218\"\n      },\n      {\n        \"date\": \"2026-12-03\",\n        \"form\": \"4\",\n        \"accession\": \"0000037996-26-000217\"\n      },\n      {\n        \"date\": \"2026-12-03\",\n        \"form\": \"4\",\n        \"accession\": \"0000037996-26-000216\"\n      },\n      {\n        \"date\": \"2026-12-03\",\n        \"form\": \"4\",\n        \"accession\": \"0000037996-26-000215\"\n      },\n      {\n        \"date\": \"2026-12-03\",\n        \"form\": \"4\",\n        \"accession\": \"0000037996-26-000214\"\n      },\n      {\n        \"date\": \"2026-12-03\",\n        \"form\": \"4\",\n        \"accession\": \"0000037996-26-000213\"\n      },\n      {\n        \"date\": \"2026-12-03\",\n        \"form\": \"4\",\n        \"accession\": \"0000037996-26-000212\"\n      },\n      {\n        \"date\": \"2026-12-03\",\n        \"form\": \"4\",\n        \"accession\": \"0000037996-26-000211\"\n      },\n      {\n        \"date\": \"2026-12-03\",\n        \"form\": \"4\",\n        \"accession\": \"0000037996-26-000210\"\n      }\n    ],\n    \"insiders\": [\n      \"Veihmeyer John B\",\n      \"Davis Alicia Boler\",\n      \"Ford III Henry\",\n      \"FORD WILLIAM CLAY JR\",\n      \"CASIANO KIMBERLY A\",\n      \"WEINBERG JOHN S\",\n      \"Huntsman Jon M Jr\",\n      \"Frick Andrew\",\n      \"Helman William W\",\n      \"THORNTON JOHN L\",\n      \"Cisneros Adriana\",\n      \"Radakovich Lynn Vojvodich\",\n      \"MOONEY BETH E\",\n      \"Kennard William E\"\n    ],\n    \"unique_insiders\": 14\n  }\n}"
+ },
+ {
+  "tool": "get_recent_filings",
+  "args": {
+   "identifier": "VZ",
+   "form_type": "8-K",
+   "days": 90,
+   "limit": 5
+  },
+  "response": "{\n  \"success\": true,\n  \"filings\": [\n    {\n      \"accession_number\": \"0000732712-26-000049\",\n      \"filing_date\": \"2026-10-26T00:00:00\",\n      \"form_type\": \"8-K\",\n      \"company_name\": \"VERIZON COMMUNICATIONS INC\",\n      \"cik\": \"0000732712\",\n      \"file_number\": \"001-08606\",\n      \"acceptance_datetime\": \"2026-10-26T11:00:28+00:00\",\n      \"period_of_report\": \"2026-10-26T00:00:00\",\n      \"items\": null\n    },\n    {\n      \"accession_number\": \"0001193125-26-407520\",\n      \"filing_date\": \"2026-09-29T00:00:00\",\n      \"form_type\": \"8-K\",\n      \"company_name\": \"VERIZON COMMUNICATIONS INC\",\n      \"cik\": \"0000732712\",\n      \"file_number\": \"001-08606\",\n      \"acceptance_datetime\": \"2026-09-29T20:15:46+00:00\",\n      \"period_of_report\": \"2026-09-25T00:00:00\",\n      \"items\": null\n    },\n    {\n      \"accession_number\": \"0001193125-26-315236\",\n      \"filing_date\": \"2026-07-24T00:00:00\",\n      \"form_type\": \"8-K\",\n      \"company_name\": \"VERIZON COMMUNICATIONS INC\",\n      \"cik\": \"0000732712\",\n      \"file_number\": \"001-08606\",\n      \"acceptance_datetime\": \"2026-07-24T13:07:03+00:00\",\n      \"period_of_report\": \"2026-07-23T00:00:00\",\n      \"items\": null\n    },\n    {\n      \"accession_number\": \"0000732712-26-000040\",\n      \"filing_date\": \"2026-07-24T00:00:00\",\n      \"form_type\": \"8-K\",\n      \"company_name\": \"VERIZON COMMUNICATIONS INC\",\n      \"cik\": \"0000732712\",\n      \"file_number\": \"001-08606\",\n      \"acceptance_datetime\": \"2026-07-24T11:00:31+00:00\",\n      \"period_of_report\": \"2026-07-24T00:00:00\",\n      \"items\": null\n    },\n    {\n      \"accession_number\": \"0001193125-26-286771\",\n      \"filing_date\": \"2026-06-29T00:00:00\",\n      \"form_type\": \"8-K\",\n      \"company_name\": \"VERIZON COMMUNICATIONS INC\",\n      \"cik\": \"0000732712\",\n      \"file_number\": \"001-08606\",\n      \"acceptance_datetime\": \"2026-06-29T10:24:49+00:00\",\n      \"period_of_report\": \"2026-06-28T00:00:00\",\n      \"items\": null\n    }\n  ],\n  \"count\": 5\n}"
+ },
+ {
+  "tool": "get_insider_summary",
+  "args": {
+   "identifier": "VZ",
+   "days": 90
+  },
+  "response": "{\n  \"success\": true,\n  \"cik\": \"0000732712\",\n  \"name\": \"VERIZON COMMUNICATIONS INC\",\n  \"period_days\": 90,\n  \"summary\": {\n    \"total_filings\": 65,\n    \"form_3_count\": 2,\n    \"form_4_count\": 63,\n    \"form_5_count\": 0,\n    \"recent_filings\": [\n      {\n        \"date\": \"2026-12-04\",\n        \"form\": \"4\",\n        \"accession\": \"0001950027-26-000059\"\n      },\n      {\n        \"date\": \"2026-12-04\",\n        \"form\": \"4\",\n        \"accession\": \"0002111103-26-000049\"\n      },\n      {\n        \"date\": \"2026-12-04\",\n        \"form\": \"4\",\n        \"accession\": \"0001750052-26-000058\"\n      },\n      {\n        \"date\": \"2026-12-04\",\n        \"form\": \"4\",\n        \"accession\": \"0001578926-26-000056\"\n      },\n      {\n        \"date\": \"2026-12-04\",\n        \"form\": \"4\",\n        \"accession\": \"0001968243-26-000060\"\n      },\n      {\n        \"date\": \"2026-12-04\",\n        \"form\": \"4\",\n        \"accession\": \"0001760581-26-000089\"\n      },\n      {\n        \"date\": \"2026-12-04\",\n        \"form\": \"4\",\n        \"accession\": \"0001215315-26-000052\"\n      },\n      {\n        \"date\": \"2026-11-25\",\n        \"form\": \"4\",\n        \"accession\": \"0001760581-26-000087\"\n      },\n      {\n        \"date\": \"2026-11-20\",\n        \"form\": \"4\",\n        \"accession\": \"0002111103-26-000047\"\n      },\n      {\n        \"date\": \"2026-11-20\",\n        \"form\": \"4\",\n        \"accession\": \"0001950027-26-000057\"\n      }\n    ],\n    \"insiders\": [\n      \"SCHULMAN DANIEL H\",\n      \"Stillwell Mary-Lee\",\n      \"Russo Joseph J.\",\n      \"Schelling Christina\",\n      \"PHILLIPS JR CHARLES E\",\n      \"Malady Kyle\",\n      \"Venkatesh Vandana\",\n      \"Villanueva Rodriguez Alfonso\",\n      \"Skiadas Anthony T\"\n    ],\n    \"unique_insiders\": 9\n  }\n}"
+ },
+ {
+  "tool": "analyze_8k",
+  "args": {
+   "identifier": "PFE",
+   "accession_number": "0000078003-26-000132"
+  },
+  "response": "{\n  \"success\": true,\n  \"analysis\": {\n    \"date_of_report\": \"2026-10-30T00:00:00\",\n    \"items\": [\n      \"5.02\",\n      \"9.01\"\n    ],\n    \"events\": {\n      \"5.02\": {\n        \"present\": true,\n        \"description\": \"Departure/Election of Directors or Officers\"\n      }\n    },\n    \"has_press_release\": true,\n    \"press_releases\": [\n      {\n        \"document\": \"pfizerappointscecileguegan.htm\",\n        \"url\": \"https://www.sec.gov/Archives/edgar/data/78003/000007800326000132/pfizerappointscecileguegan.htm\",\n        \"size\": \"12719\",\n        \"type\": \"EX-99.1\",\n        \"description\": \"EX-99.1\"\n      }\n    ]\n  }\n}"
+ },
+ {
+  "tool": "analyze_8k",
+  "args": {
+   "identifier": "PFE",
+   "accession_number": "0000078003-26-000125"
+  },
+  "response": "{\n  \"success\": true,\n  \"analysis\": {\n    \"date_of_report\": \"2026-11-03T00:00:00\",\n    \"items\": [\n      \"2.02\",\n      \"9.01\"\n    ],\n    \"events\": {\n      \"2.02\": {\n        \"present\": true,\n        \"description\": \"Results of Operations and Financial Condition\"\n      }\n    },\n    \"has_press_release\": true,\n    \"press_releases\": [\n      {\n        \"document\": \"pfe-9272026xex99.htm\",\n        \"url\": \"https://www.sec.gov/Archives/edgar/data/78003/000007800326000125/pfe-9272026xex99.htm\",\n        \"size\": \"918181\",\n        \"type\": \"EX-99\",\n        \"description\": \"EX-99\"\n      }\n    ]\n  }\n}"
+ },
+ {
+  "tool": "analyze_8k",
+  "args": {
+   "identifier": "PFE",
+   "accession_number": "0000078003-26-000094"
+  },
+  "response": "{\n  \"success\": true,\n  \"analysis\": {\n    \"date_of_report\": \"2026-08-04T00:00:00\",\n    \"items\": [\n      \"2.02\",\n      \"9.01\"\n    ],\n    \"events\": {\n      \"2.02\": {\n        \"present\": true,\n        \"description\": \"Results of Operations and Financial Condition\"\n      }\n    },\n    \"has_press_release\": true,\n    \"press_releases\": [\n      {\n        \"document\": \"pfe-6282026xex99.htm\",\n        \"url\": \"https://www.sec.gov/Archives/edgar/data/78003/000007800326000094/pfe-6282026xex99.htm\",\n        \"size\": \"945691\",\n        \"type\": \"EX-99\",\n        \"description\": \"EX-99\"\n      }\n    ]\n  }\n}"
+ },
+ {
+  "tool": "get_key_metrics",
+  "args": {
+   "identifier": "VZ",
+   "metrics": [
+    "Revenues",
+    "RevenueFromContractWithCustomerExcludingAssessedTax",
+    "OperatingIncomeLoss",
+    "InterestExpense",
+    "InterestExpenseNonoperating",
+    "InterestExpenseDebt",
+    "InterestAndDebtExpense",
+    "InterestExpenseNet",
+    "LongTermDebt",
+    "LongTermDebtNoncurrent",
+    "LongTermDebtCurrent",
+    "CashAndCashEquivalentsAtCarryingValue",
+    "StockholdersEquity",
+    "Assets",
+    "Liabilities",
+    "AssetsCurrent",
+    "LiabilitiesCurrent",
+    "NetCashProvidedByUsedInOperatingActivities"
+   ]
+  },
+  "response": "{\n  \"success\": true,\n  \"cik\": \"0000732712\",\n  \"name\": \"VERIZON COMMUNICATIONS INC\",\n  \"metrics\": {\n    \"Revenues\": {\n      \"value\": 103006000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-09-30\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    },\n    \"OperatingIncomeLoss\": {\n      \"value\": 24071000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-09-30\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    },\n    \"InterestExpense\": {\n      \"value\": 3333000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2024-06-30\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2024,\n      \"fiscal_period\": \"Q2\"\n    },\n    \"InterestExpenseNonoperating\": {\n      \"value\": 5875000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-09-30\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    },\n    \"LongTermDebt\": {\n      \"value\": 93144000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2013-12-31\",\n      \"form\": \"10-K\",\n      \"fiscal_year\": 2013,\n      \"fiscal_period\": \"FY\"\n    },\n    \"LongTermDebtNoncurrent\": {\n      \"value\": 89658000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2013-12-31\",\n      \"form\": \"10-K\",\n      \"fiscal_year\": 2013,\n      \"fiscal_period\": \"FY\"\n    },\n    \"LongTermDebtCurrent\": {\n      \"value\": 23889000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-09-30\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    },\n    \"CashAndCashEquivalentsAtCarryingValue\": {\n      \"value\": 4495000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-09-30\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    },\n    \"Assets\": {\n      \"value\": 415522000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-09-30\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    },\n    \"AssetsCurrent\": {\n      \"value\": 41511000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-09-30\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    },\n    \"LiabilitiesCurrent\": {\n      \"value\": 66271000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-09-30\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    },\n    \"NetCashProvidedByUsedInOperatingActivities\": {\n      \"value\": 29936000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-09-30\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    }\n  },\n  \"requested_metrics\": [\n    \"Revenues\",\n    \"RevenueFromContractWithCustomerExcludingAssessedTax\",\n    \"OperatingIncomeLoss\",\n    \"InterestExpense\",\n    \"InterestExpenseNonoperating\",\n    \"InterestExpenseDebt\",\n    \"InterestAndDebtExpense\",\n    \"InterestExpenseNet\",\n    \"LongTermDebt\",\n    \"LongTermDebtNoncurrent\",\n    \"LongTermDebtCurrent\",\n    \"CashAndCashEquivalentsAtCarryingValue\",\n    \"StockholdersEquity\",\n    \"Assets\",\n    \"Liabilities\",\n    \"AssetsCurrent\",\n    \"LiabilitiesCurrent\",\n    \"NetCashProvidedByUsedInOperatingActivities\"\n  ],\n  \"found_metrics\": [\n    \"Revenues\",\n    \"OperatingIncomeLoss\",\n    \"InterestExpense\",\n    \"InterestExpenseNonoperating\",\n    \"LongTermDebt\",\n    \"LongTermDebtNoncurrent\",\n    \"LongTermDebtCurrent\",\n    \"CashAndCashEquivalentsAtCarryingValue\",\n    \"Assets\",\n    \"AssetsCurrent\",\n    \"LiabilitiesCurrent\",\n    \"NetCashProvidedByUsedInOperatingActivities\"\n  ]\n}"
+ },
+ {
+  "tool": "get_key_metrics",
+  "args": {
+   "identifier": "F",
+   "metrics": [
+    "Revenues",
+    "RevenueFromContractWithCustomerExcludingAssessedTax",
+    "OperatingIncomeLoss",
+    "InterestExpense",
+    "InterestExpenseNonoperating",
+    "InterestExpenseDebt",
+    "InterestAndDebtExpense",
+    "InterestExpenseNet",
+    "LongTermDebt",
+    "LongTermDebtNoncurrent",
+    "LongTermDebtCurrent",
+    "CashAndCashEquivalentsAtCarryingValue",
+    "StockholdersEquity",
+    "Assets",
+    "Liabilities",
+    "AssetsCurrent",
+    "LiabilitiesCurrent",
+    "NetCashProvidedByUsedInOperatingActivities"
+   ]
+  },
+  "response": "{\n  \"success\": true,\n  \"cik\": \"0000037996\",\n  \"name\": \"FORD MOTOR CO\",\n  \"metrics\": {\n    \"Revenues\": {\n      \"value\": 184992000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2024-12-31\",\n      \"form\": \"10-K\",\n      \"fiscal_year\": 2024,\n      \"fiscal_period\": \"FY\"\n    },\n    \"RevenueFromContractWithCustomerExcludingAssessedTax\": {\n      \"value\": 141075000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-09-30\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    },\n    \"OperatingIncomeLoss\": {\n      \"value\": 4421000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-09-30\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    },\n    \"InterestExpense\": {\n      \"value\": 7613000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2023-12-31\",\n      \"form\": \"10-K\",\n      \"fiscal_year\": 2023,\n      \"fiscal_period\": \"FY\"\n    },\n    \"InterestExpenseNonoperating\": {\n      \"value\": 1092000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-09-30\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    },\n    \"InterestExpenseDebt\": {\n      \"value\": 46000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2020-12-31\",\n      \"form\": \"10-K\",\n      \"fiscal_year\": 2020,\n      \"fiscal_period\": \"FY\"\n    },\n    \"LongTermDebtNoncurrent\": {\n      \"value\": 291000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2020-12-31\",\n      \"form\": \"10-K\",\n      \"fiscal_year\": 2020,\n      \"fiscal_period\": \"FY\"\n    },\n    \"CashAndCashEquivalentsAtCarryingValue\": {\n      \"value\": 22275000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-09-30\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    },\n    \"StockholdersEquity\": {\n      \"value\": 36923000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-09-30\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    },\n    \"Assets\": {\n      \"value\": 292484000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-09-30\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    },\n    \"Liabilities\": {\n      \"value\": 255524000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-09-30\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    },\n    \"AssetsCurrent\": {\n      \"value\": 121277000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-09-30\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    },\n    \"LiabilitiesCurrent\": {\n      \"value\": 111967000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-09-30\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    },\n    \"NetCashProvidedByUsedInOperatingActivities\": {\n      \"value\": 11088000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-09-30\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    }\n  },\n  \"requested_metrics\": [\n    \"Revenues\",\n    \"RevenueFromContractWithCustomerExcludingAssessedTax\",\n    \"OperatingIncomeLoss\",\n    \"InterestExpense\",\n    \"InterestExpenseNonoperating\",\n    \"InterestExpenseDebt\",\n    \"InterestAndDebtExpense\",\n    \"InterestExpenseNet\",\n    \"LongTermDebt\",\n    \"LongTermDebtNoncurrent\",\n    \"LongTermDebtCurrent\",\n    \"CashAndCashEquivalentsAtCarryingValue\",\n    \"StockholdersEquity\",\n    \"Assets\",\n    \"Liabilities\",\n    \"AssetsCurrent\",\n    \"LiabilitiesCurrent\",\n    \"NetCashProvidedByUsedInOperatingActivities\"\n  ],\n  \"found_metrics\": [\n    \"Revenues\",\n    \"RevenueFromContractWithCustomerExcludingAssessedTax\",\n    \"OperatingIncomeLoss\",\n    \"InterestExpense\",\n    \"InterestExpenseNonoperating\",\n    \"InterestExpenseDebt\",\n    \"LongTermDebtNoncurrent\",\n    \"CashAndCashEquivalentsAtCarryingValue\",\n    \"StockholdersEquity\",\n    \"Assets\",\n    \"Liabilities\",\n    \"AssetsCurrent\",\n    \"LiabilitiesCurrent\",\n    \"NetCashProvidedByUsedInOperatingActivities\"\n  ]\n}"
+ },
+ {
+  "tool": "analyze_8k",
+  "args": {
+   "identifier": "F",
+   "accession_number": "0000037996-26-000197"
+  },
+  "response": "{\n  \"success\": true,\n  \"analysis\": {\n    \"date_of_report\": \"2026-11-30T00:00:00\",\n    \"items\": [\n      \"2.05\",\n      \"9.01\"\n    ],\n    \"events\": {},\n    \"has_press_release\": true,\n    \"press_releases\": [\n      {\n        \"document\": \"exhibit99todecember12026.htm\",\n        \"url\": \"https://www.sec.gov/Archives/edgar/data/37996/000003799626000197/exhibit99todecember12026.htm\",\n        \"size\": \"10375\",\n        \"type\": \"EX-99\",\n        \"description\": \"EX-99\"\n      }\n    ]\n  }\n}"
+ },
+ {
+  "tool": "analyze_8k",
+  "args": {
+   "identifier": "F",
+   "accession_number": "0000037996-26-000193"
+  },
+  "response": "{\n  \"success\": true,\n  \"analysis\": {\n    \"date_of_report\": \"2026-11-17T00:00:00\",\n    \"items\": [\n      \"5.02\",\n      \"7.01\",\n      \"9.01\"\n    ],\n    \"events\": {\n      \"5.02\": {\n        \"present\": true,\n        \"description\": \"Departure/Election of Directors or Officers\"\n      },\n      \"7.01\": {\n        \"present\": true,\n        \"description\": \"Regulation FD Disclosure\"\n      }\n    },\n    \"has_press_release\": true,\n    \"press_releases\": [\n      {\n        \"document\": \"ex99.htm\",\n        \"url\": \"https://www.sec.gov/Archives/edgar/data/37996/000003799626000193/ex99.htm\",\n        \"size\": \"5357\",\n        \"type\": \"EX-99\",\n        \"description\": \"EX-99\"\n      }\n    ]\n  }\n}"
+ },
+ {
+  "tool": "analyze_8k",
+  "args": {
+   "identifier": "VZ",
+   "accession_number": "0000732712-26-000049"
+  },
+  "response": "{\n  \"success\": true,\n  \"analysis\": {\n    \"date_of_report\": \"2026-10-26T00:00:00\",\n    \"items\": [\n      \"2.02\",\n      \"9.01\"\n    ],\n    \"events\": {\n      \"2.02\": {\n        \"present\": true,\n        \"description\": \"Results of Operations and Financial Condition\"\n      }\n    },\n    \"has_press_release\": true,\n    \"press_releases\": [\n      {\n        \"document\": \"a2026q3exhibit99.htm\",\n        \"url\": \"https://www.sec.gov/Archives/edgar/data/732712/000073271226000049/a2026q3exhibit99.htm\",\n        \"size\": \"892573\",\n        \"type\": \"EX-99\",\n        \"description\": \"EX-99\"\n      }\n    ]\n  }\n}"
+ },
+ {
+  "tool": "analyze_8k",
+  "args": {
+   "identifier": "VZ",
+   "accession_number": "0001193125-26-407520"
+  },
+  "response": "{\n  \"success\": true,\n  \"analysis\": {\n    \"date_of_report\": \"2026-09-25T00:00:00\",\n    \"items\": [],\n    \"events\": {},\n    \"has_press_release\": false\n  }\n}"
+ },
+ {
+  "tool": "analyze_8k",
+  "args": {
+   "identifier": "VZ",
+   "accession_number": "0001193125-26-315236"
+  },
+  "response": "{\n  \"success\": true,\n  \"analysis\": {\n    \"date_of_report\": \"2026-07-23T00:00:00\",\n    \"items\": [],\n    \"events\": {},\n    \"has_press_release\": false\n  }\n}"
+ },
+ {
+  "tool": "analyze_8k",
+  "args": {
+   "identifier": "F",
+   "accession_number": "0000037996-26-000190"
+  },
+  "response": "{\n  \"success\": true,\n  \"analysis\": {\n    \"date_of_report\": \"2026-10-28T00:00:00\",\n    \"items\": [\n      \"2.02\",\n      \"9.01\"\n    ],\n    \"events\": {\n      \"2.02\": {\n        \"present\": true,\n        \"description\": \"Results of Operations and Financial Condition\"\n      }\n    },\n    \"has_press_release\": true,\n    \"press_releases\": [\n      {\n        \"document\": \"exhibit99tooctober282026.htm\",\n        \"url\": \"https://www.sec.gov/Archives/edgar/data/37996/000003799626000190/exhibit99tooctober282026.htm\",\n        \"size\": \"55782\",\n        \"type\": \"EX-99\",\n        \"description\": \"EX-99\"\n      }\n    ]\n  }\n}"
+ },
+ {
+  "tool": "get_recent_filings",
+  "args": {
+   "identifier": "BA",
+   "form_type": "8-K",
+   "days": 90,
+   "limit": 5
+  },
+  "response": "{\n  \"success\": true,\n  \"filings\": [\n    {\n      \"accession_number\": \"0001628280-26-067411\",\n      \"filing_date\": \"2026-10-27T00:00:00\",\n      \"form_type\": \"8-K\",\n      \"company_name\": \"BOEING CO\",\n      \"cik\": \"0000012927\",\n      \"file_number\": \"001-00442\",\n      \"acceptance_datetime\": \"2026-10-27T11:30:23+00:00\",\n      \"period_of_report\": \"2026-10-27T00:00:00\",\n      \"items\": null\n    },\n    {\n      \"accession_number\": \"0001628280-26-059427\",\n      \"filing_date\": \"2026-08-28T00:00:00\",\n      \"form_type\": \"8-K\",\n      \"company_name\": \"BOEING CO\",\n      \"cik\": \"0000012927\",\n      \"file_number\": \"001-00442\",\n      \"acceptance_datetime\": \"2026-08-28T20:43:54+00:00\",\n      \"period_of_report\": \"2026-08-24T00:00:00\",\n      \"items\": null\n    },\n    {\n      \"accession_number\": \"0001628280-26-058481\",\n      \"filing_date\": \"2026-08-21T00:00:00\",\n      \"form_type\": \"8-K\",\n      \"company_name\": \"BOEING CO\",\n      \"cik\": \"0000012927\",\n      \"file_number\": \"001-00442\",\n      \"acceptance_datetime\": \"2026-08-21T21:08:16+00:00\",\n      \"period_of_report\": \"2026-08-19T00:00:00\",\n      \"items\": null\n    },\n    {\n      \"accession_number\": \"0001628280-26-049929\",\n      \"filing_date\": \"2026-07-28T00:00:00\",\n      \"form_type\": \"8-K\",\n      \"company_name\": \"BOEING CO\",\n      \"cik\": \"0000012927\",\n      \"file_number\": \"001-00442\",\n      \"acceptance_datetime\": \"2026-07-28T11:31:17+00:00\",\n      \"period_of_report\": \"2026-07-28T00:00:00\",\n      \"items\": null\n    },\n    {\n      \"accession_number\": \"0001628280-26-026391\",\n      \"filing_date\": \"2026-04-22T00:00:00\",\n      \"form_type\": \"8-K\",\n      \"company_name\": \"BOEING CO\",\n      \"cik\": \"0000012927\",\n      \"file_number\": \"001-00442\",\n      \"acceptance_datetime\": \"2026-04-22T11:40:05+00:00\",\n      \"period_of_report\": \"2026-04-22T00:00:00\",\n      \"items\": null\n    }\n  ],\n  \"count\": 5\n}"
+ },
+ {
+  "tool": "get_insider_summary",
+  "args": {
+   "identifier": "BA",
+   "days": 90
+  },
+  "response": "{\n  \"success\": true,\n  \"cik\": \"0000012927\",\n  \"name\": \"BOEING CO\",\n  \"period_days\": 90,\n  \"summary\": {\n    \"total_filings\": 13,\n    \"form_3_count\": 0,\n    \"form_4_count\": 13,\n    \"form_5_count\": 0,\n    \"recent_filings\": [\n      {\n        \"date\": \"2026-12-03\",\n        \"form\": \"4\",\n        \"accession\": \"0001225208-26-009443\"\n      },\n      {\n        \"date\": \"2026-12-03\",\n        \"form\": \"4\",\n        \"accession\": \"0001225208-26-009442\"\n      },\n      {\n        \"date\": \"2026-12-03\",\n        \"form\": \"4\",\n        \"accession\": \"0001225208-26-009441\"\n      },\n      {\n        \"date\": \"2026-12-03\",\n        \"form\": \"4\",\n        \"accession\": \"0001225208-26-009440\"\n      },\n      {\n        \"date\": \"2026-12-03\",\n        \"form\": \"4\",\n        \"accession\": \"0001225208-26-009439\"\n      },\n      {\n        \"date\": \"2026-12-03\",\n        \"form\": \"4\",\n        \"accession\": \"0001225208-26-009438\"\n      },\n      {\n        \"date\": \"2026-12-03\",\n        \"form\": \"4\",\n        \"accession\": \"0001225208-26-009437\"\n      },\n      {\n        \"date\": \"2026-12-03\",\n        \"form\": \"4\",\n        \"accession\": \"0001225208-26-009436\"\n      },\n      {\n        \"date\": \"2026-12-03\",\n        \"form\": \"4\",\n        \"accession\": \"0001225208-26-009435\"\n      },\n      {\n        \"date\": \"2026-11-18\",\n        \"form\": \"4\",\n        \"accession\": \"0001225208-26-009059\"\n      }\n    ],\n    \"insiders\": [\n      \"Ortberg Robert Kelly\",\n      \"Raymond David Christopher\",\n      \"Ruhmann Donald W.\",\n      \"Gerry Brett C.\",\n      \"McKenzie Howard E\",\n      \"JOHRI AKHIL\",\n      \"MOLLENKOPF STEVEN M\",\n      \"DEASY DANA S\",\n      \"Pope Stephanie F\",\n      \"Buckley Mortimer J\",\n      \"Cleary Michael J\",\n      \"Parker Stephen Kenneth\"\n    ],\n    \"unique_insiders\": 12\n  }\n}"
+ },
+ {
+  "tool": "get_company_info",
+  "args": {
+   "identifier": "BA"
+  },
+  "response": "{\n  \"success\": true,\n  \"company\": {\n    \"cik\": \"0000012927\",\n    \"name\": \"BOEING CO\",\n    \"ticker\": \"BA\",\n    \"sic\": \"3721\",\n    \"sic_description\": \"Aircraft\",\n    \"exchange\": \"NYSE\",\n    \"state\": \"DE\",\n    \"fiscal_year_end\": \"1231\"\n  }\n}"
+ },
+ {
+  "tool": "analyze_8k",
+  "args": {
+   "identifier": "BA",
+   "accession_number": "0001628280-26-067411"
+  },
+  "response": "{\n  \"success\": true,\n  \"analysis\": {\n    \"date_of_report\": \"2026-10-27T00:00:00\",\n    \"items\": [\n      \"2.02\",\n      \"9.01\"\n    ],\n    \"events\": {\n      \"2.02\": {\n        \"present\": true,\n        \"description\": \"Results of Operations and Financial Condition\"\n      }\n    },\n    \"has_press_release\": true,\n    \"press_releases\": [\n      {\n        \"document\": \"a202609sep308kprex991.htm\",\n        \"url\": \"https://www.sec.gov/Archives/edgar/data/12927/000162828026067411/a202609sep308kprex991.htm\",\n        \"size\": \"508425\",\n        \"type\": \"EX-99.1\",\n        \"description\": \"EX-99.1\"\n      }\n    ]\n  }\n}"
+ },
+ {
+  "tool": "analyze_8k",
+  "args": {
+   "identifier": "BA",
+   "accession_number": "0001628280-26-058481"
+  },
+  "response": "{\n  \"success\": true,\n  \"analysis\": {\n    \"date_of_report\": \"2026-08-19T00:00:00\",\n    \"items\": [\n      \"5.02\"\n    ],\n    \"events\": {\n      \"5.02\": {\n        \"present\": true,\n        \"description\": \"Departure/Election of Directors or Officers\"\n      }\n    },\n    \"has_press_release\": false\n  }\n}"
+ },
+ {
+  "tool": "analyze_8k",
+  "args": {
+   "identifier": "BA",
+   "accession_number": "0001628280-26-059427"
+  },
+  "response": "{\n  \"success\": true,\n  \"analysis\": {\n    \"date_of_report\": \"2026-08-24T00:00:00\",\n    \"items\": [\n      \"1.01\",\n      \"2.03\",\n      \"9.01\"\n    ],\n    \"events\": {\n      \"1.01\": {\n        \"present\": true,\n        \"description\": \"Entry into Material Agreement\"\n      },\n      \"2.03\": {\n        \"present\": true,\n        \"description\": \"Creation of Direct Financial Obligation\"\n      }\n    },\n    \"has_press_release\": false\n  }\n}"
+ },
+ {
+  "tool": "get_key_metrics",
+  "args": {
+   "identifier": "BA",
+   "metrics": [
+    "Revenues",
+    "RevenueFromContractWithCustomerExcludingAssessedTax",
+    "OperatingIncomeLoss",
+    "InterestExpense",
+    "InterestExpenseNonoperating",
+    "InterestExpenseDebt",
+    "InterestAndDebtExpense",
+    "InterestExpenseNet",
+    "LongTermDebt",
+    "LongTermDebtNoncurrent",
+    "LongTermDebtCurrent",
+    "CashAndCashEquivalentsAtCarryingValue",
+    "StockholdersEquity",
+    "Assets",
+    "Liabilities",
+    "AssetsCurrent",
+    "LiabilitiesCurrent",
+    "NetCashProvidedByUsedInOperatingActivities"
+   ]
+  },
+  "response": "{\n  \"success\": true,\n  \"cik\": \"0000012927\",\n  \"name\": \"BOEING CO\",\n  \"metrics\": {\n    \"Revenues\": {\n      \"value\": 70965000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-09-30\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    },\n    \"RevenueFromContractWithCustomerExcludingAssessedTax\": {\n      \"value\": 76559000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2019-12-31\",\n      \"form\": \"10-K\",\n      \"fiscal_year\": 2019,\n      \"fiscal_period\": \"FY\"\n    },\n    \"OperatingIncomeLoss\": {\n      \"value\": 958000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-09-30\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    },\n    \"InterestAndDebtExpense\": {\n      \"value\": 1789000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-09-30\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    },\n    \"LongTermDebt\": {\n      \"value\": 45606000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-09-30\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    },\n    \"CashAndCashEquivalentsAtCarryingValue\": {\n      \"value\": 9498000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-09-30\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    },\n    \"StockholdersEquity\": {\n      \"value\": 6547000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-09-30\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    },\n    \"Assets\": {\n      \"value\": 170739000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-09-30\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    },\n    \"Liabilities\": {\n      \"value\": 164177000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-09-30\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    },\n    \"AssetsCurrent\": {\n      \"value\": 129272000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-09-30\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    },\n    \"LiabilitiesCurrent\": {\n      \"value\": 113961000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-09-30\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    },\n    \"NetCashProvidedByUsedInOperatingActivities\": {\n      \"value\": 2681000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-09-30\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    }\n  },\n  \"requested_metrics\": [\n    \"Revenues\",\n    \"RevenueFromContractWithCustomerExcludingAssessedTax\",\n    \"OperatingIncomeLoss\",\n    \"InterestExpense\",\n    \"InterestExpenseNonoperating\",\n    \"InterestExpenseDebt\",\n    \"InterestAndDebtExpense\",\n    \"InterestExpenseNet\",\n    \"LongTermDebt\",\n    \"LongTermDebtNoncurrent\",\n    \"LongTermDebtCurrent\",\n    \"CashAndCashEquivalentsAtCarryingValue\",\n    \"StockholdersEquity\",\n    \"Assets\",\n    \"Liabilities\",\n    \"AssetsCurrent\",\n    \"LiabilitiesCurrent\",\n    \"NetCashProvidedByUsedInOperatingActivities\"\n  ],\n  \"found_metrics\": [\n    \"Revenues\",\n    \"RevenueFromContractWithCustomerExcludingAssessedTax\",\n    \"OperatingIncomeLoss\",\n    \"InterestAndDebtExpense\",\n    \"LongTermDebt\",\n    \"CashAndCashEquivalentsAtCarryingValue\",\n    \"StockholdersEquity\",\n    \"Assets\",\n    \"Liabilities\",\n    \"AssetsCurrent\",\n    \"LiabilitiesCurrent\",\n    \"NetCashProvidedByUsedInOperatingActivities\"\n  ]\n}"
+ },
+ {
+  "tool": "get_recent_filings",
+  "args": {
+   "identifier": "BA",
+   "form_type": "10-Q",
+   "days": 180,
+   "limit": 2
+  },
+  "response": "{\n  \"success\": true,\n  \"filings\": [\n    {\n      \"accession_number\": \"0001628280-26-067508\",\n      \"filing_date\": \"2026-10-27T00:00:00\",\n      \"form_type\": \"10-Q\",\n      \"company_name\": \"BOEING CO\",\n      \"cik\": \"0000012927\",\n      \"file_number\": \"001-00442\",\n      \"acceptance_datetime\": \"2026-10-27T17:51:22+00:00\",\n      \"period_of_report\": \"2026-09-30T00:00:00\",\n      \"items\": null\n    },\n    {\n      \"accession_number\": \"0001628280-26-050038\",\n      \"filing_date\": \"2026-07-28T00:00:00\",\n      \"form_type\": \"10-Q\",\n      \"company_name\": \"BOEING CO\",\n      \"cik\": \"0000012927\",\n      \"file_number\": \"001-00442\",\n      \"acceptance_datetime\": \"2026-07-28T17:16:22+00:00\",\n      \"period_of_report\": \"2026-06-30T00:00:00\",\n      \"items\": null\n    }\n  ],\n  \"count\": 2\n}"
+ },
+ {
+  "tool": "get_recent_filings",
+  "args": {
+   "identifier": "INTC",
+   "form_type": "8-K",
+   "days": 90,
+   "limit": 5
+  },
+  "response": "{\n  \"success\": true,\n  \"filings\": [\n    {\n      \"accession_number\": \"0000050863-26-000188\",\n      \"filing_date\": \"2026-10-29T00:00:00\",\n      \"form_type\": \"8-K\",\n      \"company_name\": \"INTEL CORP\",\n      \"cik\": \"0000050863\",\n      \"file_number\": \"000-06217\",\n      \"acceptance_datetime\": \"2026-10-29T20:08:53+00:00\",\n      \"period_of_report\": \"2026-10-29T00:00:00\",\n      \"items\": null\n    },\n    {\n      \"accession_number\": \"0001193125-26-346806\",\n      \"filing_date\": \"2026-08-12T00:00:00\",\n      \"form_type\": \"8-K\",\n      \"company_name\": \"INTEL CORP\",\n      \"cik\": \"0000050863\",\n      \"file_number\": \"000-06217\",\n      \"acceptance_datetime\": \"2026-08-12T20:05:07+00:00\",\n      \"period_of_report\": \"2026-08-10T00:00:00\",\n      \"items\": null\n    },\n    {\n      \"accession_number\": \"0000050863-26-000155\",\n      \"filing_date\": \"2026-07-23T00:00:00\",\n      \"form_type\": \"8-K\",\n      \"company_name\": \"INTEL CORP\",\n      \"cik\": \"0000050863\",\n      \"file_number\": \"000-06217\",\n      \"acceptance_datetime\": \"2026-07-23T20:09:00+00:00\",\n      \"period_of_report\": \"2026-07-23T00:00:00\",\n      \"items\": null\n    },\n    {\n      \"accession_number\": \"0000050863-26-000118\",\n      \"filing_date\": \"2026-05-15T00:00:00\",\n      \"form_type\": \"8-K\",\n      \"company_name\": \"INTEL CORP\",\n      \"cik\": \"0000050863\",\n      \"file_number\": \"000-06217\",\n      \"acceptance_datetime\": \"2026-05-15T20:13:15+00:00\",\n      \"period_of_report\": \"2026-05-13T00:00:00\",\n      \"items\": null\n    },\n    {\n      \"accession_number\": \"0001193125-26-197845\",\n      \"filing_date\": \"2026-04-30T00:00:00\",\n      \"form_type\": \"8-K\",\n      \"company_name\": \"INTEL CORP\",\n      \"cik\": \"0000050863\",\n      \"file_number\": \"000-06217\",\n      \"acceptance_datetime\": \"2026-04-30T21:16:06+00:00\",\n      \"period_of_report\": \"2026-04-30T00:00:00\",\n      \"items\": null\n    }\n  ],\n  \"count\": 5\n}"
+ },
+ {
+  "tool": "get_insider_summary",
+  "args": {
+   "identifier": "INTC",
+   "days": 90
+  },
+  "response": "{\n  \"success\": true,\n  \"cik\": \"0000050863\",\n  \"name\": \"INTEL CORP\",\n  \"period_days\": 90,\n  \"summary\": {\n    \"total_filings\": 2,\n    \"form_3_count\": 0,\n    \"form_4_count\": 2,\n    \"form_5_count\": 0,\n    \"recent_filings\": [\n      {\n        \"date\": \"2026-11-04\",\n        \"form\": \"4\",\n        \"accession\": \"0000050863-26-000195\"\n      },\n      {\n        \"date\": \"2026-11-02\",\n        \"form\": \"4\",\n        \"accession\": \"0000050863-26-000194\"\n      }\n    ],\n    \"insiders\": [\n      \"TAN LIP BU\",\n      \"Chandrasekaran Nagasubramaniyan\"\n    ],\n    \"unique_insiders\": 2\n  }\n}"
+ },
+ {
+  "tool": "get_key_metrics",
+  "args": {
+   "identifier": "INTC",
+   "metrics": [
+    "Revenues",
+    "RevenueFromContractWithCustomerExcludingAssessedTax",
+    "OperatingIncomeLoss",
+    "InterestExpense",
+    "InterestExpenseNonoperating",
+    "InterestExpenseDebt",
+    "InterestAndDebtExpense",
+    "InterestExpenseNet",
+    "LongTermDebt",
+    "LongTermDebtNoncurrent",
+    "LongTermDebtCurrent",
+    "CashAndCashEquivalentsAtCarryingValue",
+    "StockholdersEquity",
+    "Assets",
+    "Liabilities",
+    "AssetsCurrent",
+    "LiabilitiesCurrent",
+    "NetCashProvidedByUsedInOperatingActivities"
+   ]
+  },
+  "response": "{\n  \"success\": true,\n  \"cik\": \"0000050863\",\n  \"name\": \"INTEL CORP\",\n  \"metrics\": {\n    \"RevenueFromContractWithCustomerExcludingAssessedTax\": {\n      \"value\": 46218000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-09-26\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    },\n    \"OperatingIncomeLoss\": {\n      \"value\": 1182000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-09-26\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    },\n    \"InterestExpense\": {\n      \"value\": 258000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2024-03-30\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2024,\n      \"fiscal_period\": \"Q1\"\n    },\n    \"InterestExpenseNonoperating\": {\n      \"value\": 908000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-09-26\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    },\n    \"LongTermDebt\": {\n      \"value\": 46585000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2025-12-27\",\n      \"form\": \"10-K\",\n      \"fiscal_year\": 2025,\n      \"fiscal_period\": \"FY\"\n    },\n    \"LongTermDebtNoncurrent\": {\n      \"value\": 46317000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-09-26\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    },\n    \"LongTermDebtCurrent\": {\n      \"value\": 2499000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2025-12-27\",\n      \"form\": \"10-K\",\n      \"fiscal_year\": 2025,\n      \"fiscal_period\": \"FY\"\n    },\n    \"CashAndCashEquivalentsAtCarryingValue\": {\n      \"value\": 21846000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-09-26\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    },\n    \"StockholdersEquity\": {\n      \"value\": 114914000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-09-26\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    },\n    \"Assets\": {\n      \"value\": 228574000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-09-26\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    },\n    \"AssetsCurrent\": {\n      \"value\": 82574000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-09-26\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    },\n    \"LiabilitiesCurrent\": {\n      \"value\": 37396000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-09-26\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    },\n    \"NetCashProvidedByUsedInOperatingActivities\": {\n      \"value\": 13184000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-09-26\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    }\n  },\n  \"requested_metrics\": [\n    \"Revenues\",\n    \"RevenueFromContractWithCustomerExcludingAssessedTax\",\n    \"OperatingIncomeLoss\",\n    \"InterestExpense\",\n    \"InterestExpenseNonoperating\",\n    \"InterestExpenseDebt\",\n    \"InterestAndDebtExpense\",\n    \"InterestExpenseNet\",\n    \"LongTermDebt\",\n    \"LongTermDebtNoncurrent\",\n    \"LongTermDebtCurrent\",\n    \"CashAndCashEquivalentsAtCarryingValue\",\n    \"StockholdersEquity\",\n    \"Assets\",\n    \"Liabilities\",\n    \"AssetsCurrent\",\n    \"LiabilitiesCurrent\",\n    \"NetCashProvidedByUsedInOperatingActivities\"\n  ],\n  \"found_metrics\": [\n    \"RevenueFromContractWithCustomerExcludingAssessedTax\",\n    \"OperatingIncomeLoss\",\n    \"InterestExpense\",\n    \"InterestExpenseNonoperating\",\n    \"LongTermDebt\",\n    \"LongTermDebtNoncurrent\",\n    \"LongTermDebtCurrent\",\n    \"CashAndCashEquivalentsAtCarryingValue\",\n    \"StockholdersEquity\",\n    \"Assets\",\n    \"AssetsCurrent\",\n    \"LiabilitiesCurrent\",\n    \"NetCashProvidedByUsedInOperatingActivities\"\n  ]\n}"
+ },
+ {
+  "tool": "analyze_8k",
+  "args": {
+   "identifier": "INTC",
+   "accession_number": "0000050863-26-000188"
+  },
+  "response": "{\n  \"success\": true,\n  \"analysis\": {\n    \"date_of_report\": \"2026-10-29T00:00:00\",\n    \"items\": [\n      \"2.02\",\n      \"9.01\"\n    ],\n    \"events\": {\n      \"2.02\": {\n        \"present\": true,\n        \"description\": \"Results of Operations and Financial Condition\"\n      }\n    },\n    \"has_press_release\": true,\n    \"press_releases\": [\n      {\n        \"document\": \"q326earningsrelease.htm\",\n        \"url\": \"https://www.sec.gov/Archives/edgar/data/50863/000005086326000188/q326earningsrelease.htm\",\n        \"size\": \"422857\",\n        \"type\": \"EX-99.1\",\n        \"description\": \"EX-99.1\"\n      }\n    ]\n  }\n}"
+ },
+ {
+  "tool": "analyze_8k",
+  "args": {
+   "identifier": "INTC",
+   "accession_number": "0001193125-26-346806"
+  },
+  "response": "{\n  \"success\": true,\n  \"analysis\": {\n    \"date_of_report\": \"2026-08-10T00:00:00\",\n    \"items\": [\n      \"8.01\"\n    ],\n    \"events\": {\n      \"8.01\": {\n        \"present\": true,\n        \"description\": \"Other Events\"\n      }\n    },\n    \"has_press_release\": true,\n    \"press_releases\": [\n      {\n        \"document\": \"d117670dex991.htm\",\n        \"url\": \"https://www.sec.gov/Archives/edgar/data/50863/000119312526346806/d117670dex991.htm\",\n        \"size\": \"30398\",\n        \"type\": \"EX-99.1\",\n        \"description\": \"EX-99.1\"\n      },\n      {\n        \"document\": \"d117670dex992.htm\",\n        \"url\": \"https://www.sec.gov/Archives/edgar/data/50863/000119312526346806/d117670dex992.htm\",\n        \"size\": \"29141\",\n        \"type\": \"EX-99.2\",\n        \"description\": \"EX-99.2\"\n      }\n    ]\n  }\n}"
+ },
+ {
+  "tool": "analyze_8k",
+  "args": {
+   "identifier": "INTC",
+   "accession_number": "0000050863-26-000155"
+  },
+  "response": "{\n  \"success\": true,\n  \"analysis\": {\n    \"date_of_report\": \"2026-07-23T00:00:00\",\n    \"items\": [\n      \"2.02\",\n      \"9.01\"\n    ],\n    \"events\": {\n      \"2.02\": {\n        \"present\": true,\n        \"description\": \"Results of Operations and Financial Condition\"\n      }\n    },\n    \"has_press_release\": true,\n    \"press_releases\": [\n      {\n        \"document\": \"q226earningsrelease.htm\",\n        \"url\": \"https://www.sec.gov/Archives/edgar/data/50863/000005086326000155/q226earningsrelease.htm\",\n        \"size\": \"410408\",\n        \"type\": \"EX-99.1\",\n        \"description\": \"EX-99.1\"\n      }\n    ]\n  }\n}"
+ },
+ {
+  "tool": "get_recent_filings",
+  "args": {
+   "identifier": "AAL",
+   "form_type": "8-K",
+   "days": 90,
+   "limit": 5
+  },
+  "response": "{\n  \"success\": true,\n  \"filings\": [\n    {\n      \"accession_number\": \"0000006201-26-000081\",\n      \"filing_date\": \"2026-11-20T00:00:00\",\n      \"form_type\": \"8-K\",\n      \"company_name\": \"American Airlines Group Inc.\",\n      \"cik\": \"0000006201\",\n      \"file_number\": \"001-08400\",\n      \"acceptance_datetime\": \"2026-11-20T14:15:16+00:00\",\n      \"period_of_report\": \"2026-11-20T00:00:00\",\n      \"items\": null\n    },\n    {\n      \"accession_number\": \"0000006201-26-000064\",\n      \"filing_date\": \"2026-10-22T00:00:00\",\n      \"form_type\": \"8-K\",\n      \"company_name\": \"American Airlines Group Inc.\",\n      \"cik\": \"0000006201\",\n      \"file_number\": \"001-08400\",\n      \"acceptance_datetime\": \"2026-10-22T11:00:25+00:00\",\n      \"period_of_report\": \"2026-10-22T00:00:00\",\n      \"items\": null\n    },\n    {\n      \"accession_number\": \"0000006201-26-000051\",\n      \"filing_date\": \"2026-07-23T00:00:00\",\n      \"form_type\": \"8-K\",\n      \"company_name\": \"American Airlines Group Inc.\",\n      \"cik\": \"0000006201\",\n      \"file_number\": \"001-08400\",\n      \"acceptance_datetime\": \"2026-07-23T11:00:28+00:00\",\n      \"period_of_report\": \"2026-07-23T00:00:00\",\n      \"items\": null\n    },\n    {\n      \"accession_number\": \"0000006201-26-000046\",\n      \"filing_date\": \"2026-07-15T00:00:00\",\n      \"form_type\": \"8-K\",\n      \"company_name\": \"American Airlines Group Inc.\",\n      \"cik\": \"0000006201\",\n      \"file_number\": \"001-08400\",\n      \"acceptance_datetime\": \"2026-07-15T20:30:37+00:00\",\n      \"period_of_report\": \"2026-07-15T00:00:00\",\n      \"items\": null\n    },\n    {\n      \"accession_number\": \"0000006201-26-000044\",\n      \"filing_date\": \"2026-06-16T00:00:00\",\n      \"form_type\": \"8-K\",\n      \"company_name\": \"American Airlines Group Inc.\",\n      \"cik\": \"0000006201\",\n      \"file_number\": \"001-08400\",\n      \"acceptance_datetime\": \"2026-06-16T20:00:41+00:00\",\n      \"period_of_report\": \"2026-06-14T00:00:00\",\n      \"items\": null\n    }\n  ],\n  \"count\": 5\n}"
+ },
+ {
+  "tool": "get_insider_summary",
+  "args": {
+   "identifier": "AAL",
+   "days": 90
+  },
+  "response": "{\n  \"success\": true,\n  \"cik\": \"0000006201\",\n  \"name\": \"American Airlines Group Inc.\",\n  \"period_days\": 90,\n  \"summary\": {\n    \"total_filings\": 3,\n    \"form_3_count\": 0,\n    \"form_4_count\": 3,\n    \"form_5_count\": 0,\n    \"recent_filings\": [\n      {\n        \"date\": \"2026-11-05\",\n        \"form\": \"4\",\n        \"accession\": \"0002094262-26-000004\"\n      },\n      {\n        \"date\": \"2026-09-21\",\n        \"form\": \"4\",\n        \"accession\": \"0001300047-26-000006\"\n      },\n      {\n        \"date\": \"2026-09-21\",\n        \"form\": \"4\",\n        \"accession\": \"0001458560-26-000006\"\n      }\n    ],\n    \"insiders\": [\n      \"Johnson Stephen L\",\n      \"Isom Robert D Jr\",\n      \"Pieper Nathaniel\"\n    ],\n    \"unique_insiders\": 3\n  }\n}"
+ },
+ {
+  "tool": "get_key_metrics",
+  "args": {
+   "identifier": "AAL",
+   "metrics": [
+    "Revenues",
+    "RevenueFromContractWithCustomerExcludingAssessedTax",
+    "OperatingIncomeLoss",
+    "InterestExpense",
+    "InterestExpenseNonoperating",
+    "InterestExpenseDebt",
+    "InterestAndDebtExpense",
+    "InterestExpenseNet",
+    "LongTermDebt",
+    "LongTermDebtNoncurrent",
+    "LongTermDebtCurrent",
+    "CashAndCashEquivalentsAtCarryingValue",
+    "StockholdersEquity",
+    "Assets",
+    "Liabilities",
+    "AssetsCurrent",
+    "LiabilitiesCurrent",
+    "NetCashProvidedByUsedInOperatingActivities"
+   ]
+  },
+  "response": "{\n  \"success\": true,\n  \"cik\": \"0000006201\",\n  \"name\": \"American Airlines Group Inc.\",\n  \"metrics\": {\n    \"RevenueFromContractWithCustomerExcludingAssessedTax\": {\n      \"value\": 46982000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-09-30\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    },\n    \"OperatingIncomeLoss\": {\n      \"value\": 521000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-09-30\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    },\n    \"InterestExpense\": {\n      \"value\": 497000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2024-03-31\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2024,\n      \"fiscal_period\": \"Q1\"\n    },\n    \"InterestExpenseNonoperating\": {\n      \"value\": 1242000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-09-30\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    },\n    \"LongTermDebt\": {\n      \"value\": 25395000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-09-30\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    },\n    \"LongTermDebtNoncurrent\": {\n      \"value\": 8863000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2013-09-30\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2013,\n      \"fiscal_period\": \"Q3\"\n    },\n    \"LongTermDebtCurrent\": {\n      \"value\": 3580000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-09-30\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    },\n    \"CashAndCashEquivalentsAtCarryingValue\": {\n      \"value\": 1178000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2014-09-30\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2014,\n      \"fiscal_period\": \"Q3\"\n    },\n    \"StockholdersEquity\": {\n      \"value\": -4224000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-09-30\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    },\n    \"Assets\": {\n      \"value\": 65018000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-09-30\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    },\n    \"AssetsCurrent\": {\n      \"value\": 14741000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-09-30\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    },\n    \"LiabilitiesCurrent\": {\n      \"value\": 28023000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-09-30\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    },\n    \"NetCashProvidedByUsedInOperatingActivities\": {\n      \"value\": 4541000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-09-30\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    }\n  },\n  \"requested_metrics\": [\n    \"Revenues\",\n    \"RevenueFromContractWithCustomerExcludingAssessedTax\",\n    \"OperatingIncomeLoss\",\n    \"InterestExpense\",\n    \"InterestExpenseNonoperating\",\n    \"InterestExpenseDebt\",\n    \"InterestAndDebtExpense\",\n    \"InterestExpenseNet\",\n    \"LongTermDebt\",\n    \"LongTermDebtNoncurrent\",\n    \"LongTermDebtCurrent\",\n    \"CashAndCashEquivalentsAtCarryingValue\",\n    \"StockholdersEquity\",\n    \"Assets\",\n    \"Liabilities\",\n    \"AssetsCurrent\",\n    \"LiabilitiesCurrent\",\n    \"NetCashProvidedByUsedInOperatingActivities\"\n  ],\n  \"found_metrics\": [\n    \"RevenueFromContractWithCustomerExcludingAssessedTax\",\n    \"OperatingIncomeLoss\",\n    \"InterestExpense\",\n    \"InterestExpenseNonoperating\",\n    \"LongTermDebt\",\n    \"LongTermDebtNoncurrent\",\n    \"LongTermDebtCurrent\",\n    \"CashAndCashEquivalentsAtCarryingValue\",\n    \"StockholdersEquity\",\n    \"Assets\",\n    \"AssetsCurrent\",\n    \"LiabilitiesCurrent\",\n    \"NetCashProvidedByUsedInOperatingActivities\"\n  ]\n}"
+ },
+ {
+  "tool": "analyze_8k",
+  "args": {
+   "identifier": "AAL",
+   "accession_number": "0000006201-26-000051"
+  },
+  "response": "{\n  \"success\": true,\n  \"analysis\": {\n    \"date_of_report\": \"2026-07-23T00:00:00\",\n    \"items\": [\n      \"2.02\",\n      \"7.01\",\n      \"9.01\"\n    ],\n    \"events\": {\n      \"2.02\": {\n        \"present\": true,\n        \"description\": \"Results of Operations and Financial Condition\"\n      },\n      \"7.01\": {\n        \"present\": true,\n        \"description\": \"Regulation FD Disclosure\"\n      }\n    },\n    \"has_press_release\": true,\n    \"press_releases\": [\n      {\n        \"document\": \"a8kerexhibit991q2-26.htm\",\n        \"url\": \"https://www.sec.gov/Archives/edgar/data/6201/000000620126000051/a8kerexhibit991q2-26.htm\",\n        \"size\": \"546692\",\n        \"type\": \"EX-99.1\",\n        \"description\": \"EX-99.1\"\n      },\n      {\n        \"document\": \"earningspresentation.htm\",\n        \"url\": \"https://www.sec.gov/Archives/edgar/data/6201/000000620126000051/earningspresentation.htm\",\n        \"size\": \"28013\",\n        \"type\": \"EX-99.2\",\n        \"description\": \"EX-99.2\"\n      }\n    ]\n  }\n}"
+ },
+ {
+  "tool": "analyze_8k",
+  "args": {
+   "identifier": "AAL",
+   "accession_number": "0000006201-26-000081"
+  },
+  "response": "{\n  \"success\": true,\n  \"analysis\": {\n    \"date_of_report\": \"2026-11-20T00:00:00\",\n    \"items\": [\n      \"5.02\",\n      \"7.01\",\n      \"9.01\"\n    ],\n    \"events\": {\n      \"5.02\": {\n        \"present\": true,\n        \"description\": \"Departure/Election of Directors or Officers\"\n      },\n      \"7.01\": {\n        \"present\": true,\n        \"description\": \"Regulation FD Disclosure\"\n      }\n    },\n    \"has_press_release\": true,\n    \"press_releases\": [\n      {\n        \"document\": \"a8-k11202026exhibit991.htm\",\n        \"url\": \"https://www.sec.gov/Archives/edgar/data/6201/000000620126000081/a8-k11202026exhibit991.htm\",\n        \"size\": \"8336\",\n        \"type\": \"EX-99.1\",\n        \"description\": \"EX-99.1\"\n      }\n    ]\n  }\n}"
+ },
+ {
+  "tool": "analyze_8k",
+  "args": {
+   "identifier": "AAL",
+   "accession_number": "0000006201-26-000064"
+  },
+  "response": "{\n  \"success\": true,\n  \"analysis\": {\n    \"date_of_report\": \"2026-10-22T00:00:00\",\n    \"items\": [\n      \"2.02\",\n      \"7.01\",\n      \"9.01\"\n    ],\n    \"events\": {\n      \"2.02\": {\n        \"present\": true,\n        \"description\": \"Results of Operations and Financial Condition\"\n      },\n      \"7.01\": {\n        \"present\": true,\n        \"description\": \"Regulation FD Disclosure\"\n      }\n    },\n    \"has_press_release\": true,\n    \"press_releases\": [\n      {\n        \"document\": \"a8kerexhibit991q3-26.htm\",\n        \"url\": \"https://www.sec.gov/Archives/edgar/data/6201/000000620126000064/a8kerexhibit991q3-26.htm\",\n        \"size\": \"556828\",\n        \"type\": \"EX-99.1\",\n        \"description\": \"EX-99.1\"\n      },\n      {\n        \"document\": \"earningspresentation.htm\",\n        \"url\": \"https://www.sec.gov/Archives/edgar/data/6201/000000620126000064/earningspresentation.htm\",\n        \"size\": \"30336\",\n        \"type\": \"EX-99.2\",\n        \"description\": \"EX-99.2\"\n      }\n    ]\n  }\n}"
+ },
+ {
+  "tool": "get_recent_filings",
+  "args": {
+   "identifier": "CCL",
+   "form_type": "8-K",
+   "days": 90,
+   "limit": 5
+  },
+  "response": "{\n  \"success\": true,\n  \"filings\": [\n    {\n      \"accession_number\": \"0000815097-26-000117\",\n      \"filing_date\": \"2026-11-27T00:00:00\",\n      \"form_type\": \"8-K\",\n      \"company_name\": \"Carnival Corp Ltd.\",\n      \"cik\": \"0000815097\",\n      \"file_number\": \"001-09610\",\n      \"acceptance_datetime\": \"2026-11-27T18:09:27+00:00\",\n      \"period_of_report\": \"2026-11-24T00:00:00\",\n      \"items\": null\n    },\n    {\n      \"accession_number\": \"0000950142-26-002936\",\n      \"filing_date\": \"2026-11-04T00:00:00\",\n      \"form_type\": \"8-K\",\n      \"company_name\": \"Carnival Corp Ltd.\",\n      \"cik\": \"0000815097\",\n      \"file_number\": \"001-09610\",\n      \"acceptance_datetime\": \"2026-11-04T13:08:56+00:00\",\n      \"period_of_report\": \"2026-11-03T00:00:00\",\n      \"items\": null\n    },\n    {\n      \"accession_number\": \"0000815097-26-000104\",\n      \"filing_date\": \"2026-09-29T00:00:00\",\n      \"form_type\": \"8-K\",\n      \"company_name\": \"Carnival Corp Ltd.\",\n      \"cik\": \"0000815097\",\n      \"file_number\": \"001-09610\",\n      \"acceptance_datetime\": \"2026-09-29T13:16:12+00:00\",\n      \"period_of_report\": \"2026-09-29T00:00:00\",\n      \"items\": null\n    },\n    {\n      \"accession_number\": \"0000950142-26-002267\",\n      \"filing_date\": \"2026-08-05T00:00:00\",\n      \"form_type\": \"8-K\",\n      \"company_name\": \"Carnival Corp Ltd.\",\n      \"cik\": \"0000815097\",\n      \"file_number\": \"001-09610\",\n      \"acceptance_datetime\": \"2026-08-05T13:46:59+00:00\",\n      \"period_of_report\": \"2026-08-05T00:00:00\",\n      \"items\": null\n    },\n    {\n      \"accession_number\": \"0000815097-26-000086\",\n      \"filing_date\": \"2026-06-23T00:00:00\",\n      \"form_type\": \"8-K\",\n      \"company_name\": \"Carnival Corp Ltd.\",\n      \"cik\": \"0000815097\",\n      \"file_number\": \"001-09610\",\n      \"acceptance_datetime\": \"2026-06-23T13:16:37+00:00\",\n      \"period_of_report\": \"2026-06-23T00:00:00\",\n      \"items\": null\n    }\n  ],\n  \"count\": 5\n}"
+ },
+ {
+  "tool": "get_insider_summary",
+  "args": {
+   "identifier": "CCL",
+   "days": 90
+  },
+  "response": "{\n  \"success\": true,\n  \"cik\": \"0000815097\",\n  \"name\": \"Carnival Corp Ltd.\",\n  \"period_days\": 90,\n  \"summary\": {\n    \"total_filings\": 2,\n    \"form_3_count\": 0,\n    \"form_4_count\": 2,\n    \"form_5_count\": 0,\n    \"recent_filings\": [\n      {\n        \"date\": \"2026-11-06\",\n        \"form\": \"4\",\n        \"accession\": \"0000815097-26-000111\"\n      },\n      {\n        \"date\": \"2026-10-30\",\n        \"form\": \"4\",\n        \"accession\": \"0000815097-26-000109\"\n      }\n    ],\n    \"insiders\": [\n      \"Deeble Helen\",\n      \"Bernstein David\"\n    ],\n    \"unique_insiders\": 2\n  }\n}"
+ },
+ {
+  "tool": "get_key_metrics",
+  "args": {
+   "identifier": "CCL",
+   "metrics": [
+    "Revenues",
+    "RevenueFromContractWithCustomerExcludingAssessedTax",
+    "OperatingIncomeLoss",
+    "InterestExpense",
+    "InterestExpenseNonoperating",
+    "InterestExpenseDebt",
+    "InterestAndDebtExpense",
+    "InterestExpenseNet",
+    "LongTermDebt",
+    "LongTermDebtNoncurrent",
+    "LongTermDebtCurrent",
+    "CashAndCashEquivalentsAtCarryingValue",
+    "StockholdersEquity",
+    "Assets",
+    "Liabilities",
+    "AssetsCurrent",
+    "LiabilitiesCurrent",
+    "NetCashProvidedByUsedInOperatingActivities"
+   ]
+  },
+  "response": "{\n  \"success\": true,\n  \"cik\": \"0000815097\",\n  \"name\": \"Carnival Corp Ltd.\",\n  \"metrics\": {\n    \"Revenues\": {\n      \"value\": 18881000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2018-11-30\",\n      \"form\": \"10-K\",\n      \"fiscal_year\": 2018,\n      \"fiscal_period\": \"FY\"\n    },\n    \"RevenueFromContractWithCustomerExcludingAssessedTax\": {\n      \"value\": 21263000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-08-31\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    },\n    \"OperatingIncomeLoss\": {\n      \"value\": 3678000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-08-31\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    },\n    \"InterestExpense\": {\n      \"value\": 471000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2024-02-29\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2024,\n      \"fiscal_period\": \"Q1\"\n    },\n    \"InterestExpenseNonoperating\": {\n      \"value\": 862000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-08-31\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    },\n    \"LongTermDebt\": {\n      \"value\": 24559000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-08-31\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    },\n    \"LongTermDebtNoncurrent\": {\n      \"value\": 21876000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-08-31\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    },\n    \"LongTermDebtCurrent\": {\n      \"value\": 2036000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-08-31\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    },\n    \"CashAndCashEquivalentsAtCarryingValue\": {\n      \"value\": 1220000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-08-31\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    },\n    \"StockholdersEquity\": {\n      \"value\": 14188000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-08-31\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    },\n    \"Assets\": {\n      \"value\": 50971000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-08-31\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    },\n    \"AssetsCurrent\": {\n      \"value\": 3421000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-08-31\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    },\n    \"LiabilitiesCurrent\": {\n      \"value\": 12475000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-08-31\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    },\n    \"NetCashProvidedByUsedInOperatingActivities\": {\n      \"value\": 5303000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-08-31\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    }\n  },\n  \"requested_metrics\": [\n    \"Revenues\",\n    \"RevenueFromContractWithCustomerExcludingAssessedTax\",\n    \"OperatingIncomeLoss\",\n    \"InterestExpense\",\n    \"InterestExpenseNonoperating\",\n    \"InterestExpenseDebt\",\n    \"InterestAndDebtExpense\",\n    \"InterestExpenseNet\",\n    \"LongTermDebt\",\n    \"LongTermDebtNoncurrent\",\n    \"LongTermDebtCurrent\",\n    \"CashAndCashEquivalentsAtCarryingValue\",\n    \"StockholdersEquity\",\n    \"Assets\",\n    \"Liabilities\",\n    \"AssetsCurrent\",\n    \"LiabilitiesCurrent\",\n    \"NetCashProvidedByUsedInOperatingActivities\"\n  ],\n  \"found_metrics\": [\n    \"Revenues\",\n    \"RevenueFromContractWithCustomerExcludingAssessedTax\",\n    \"OperatingIncomeLoss\",\n    \"InterestExpense\",\n    \"InterestExpenseNonoperating\",\n    \"LongTermDebt\",\n    \"LongTermDebtNoncurrent\",\n    \"LongTermDebtCurrent\",\n    \"CashAndCashEquivalentsAtCarryingValue\",\n    \"StockholdersEquity\",\n    \"Assets\",\n    \"AssetsCurrent\",\n    \"LiabilitiesCurrent\",\n    \"NetCashProvidedByUsedInOperatingActivities\"\n  ]\n}"
+ },
+ {
+  "tool": "get_recent_filings",
+  "args": {
+   "identifier": "M",
+   "form_type": "8-K",
+   "days": 90,
+   "limit": 5
+  },
+  "response": "{\n  \"success\": true,\n  \"filings\": [\n    {\n      \"accession_number\": \"0001628280-26-076604\",\n      \"filing_date\": \"2026-12-02T00:00:00\",\n      \"form_type\": \"8-K\",\n      \"company_name\": \"Macy's, Inc.\",\n      \"cik\": \"0000794367\",\n      \"file_number\": \"001-13536\",\n      \"acceptance_datetime\": \"2026-12-02T12:04:48+00:00\",\n      \"period_of_report\": \"2026-12-02T00:00:00\",\n      \"items\": null\n    },\n    {\n      \"accession_number\": \"0000794367-26-000049\",\n      \"filing_date\": \"2026-10-23T00:00:00\",\n      \"form_type\": \"8-K\",\n      \"company_name\": \"Macy's, Inc.\",\n      \"cik\": \"0000794367\",\n      \"file_number\": \"001-13536\",\n      \"acceptance_datetime\": \"2026-10-23T20:13:07+00:00\",\n      \"period_of_report\": \"2026-10-23T00:00:00\",\n      \"items\": null\n    },\n    {\n      \"accession_number\": \"0001628280-26-061217\",\n      \"filing_date\": \"2026-09-10T00:00:00\",\n      \"form_type\": \"8-K\",\n      \"company_name\": \"Macy's, Inc.\",\n      \"cik\": \"0000794367\",\n      \"file_number\": \"001-13536\",\n      \"acceptance_datetime\": \"2026-09-10T10:57:29+00:00\",\n      \"period_of_report\": \"2026-09-10T00:00:00\",\n      \"items\": null\n    },\n    {\n      \"accession_number\": \"0001628280-26-040037\",\n      \"filing_date\": \"2026-06-03T00:00:00\",\n      \"form_type\": \"8-K\",\n      \"company_name\": \"Macy's, Inc.\",\n      \"cik\": \"0000794367\",\n      \"file_number\": \"001-13536\",\n      \"acceptance_datetime\": \"2026-06-03T10:59:28+00:00\",\n      \"period_of_report\": \"2026-06-03T00:00:00\",\n      \"items\": null\n    },\n    {\n      \"accession_number\": \"0000794367-26-000038\",\n      \"filing_date\": \"2026-05-18T00:00:00\",\n      \"form_type\": \"8-K\",\n      \"company_name\": \"Macy's, Inc.\",\n      \"cik\": \"0000794367\",\n      \"file_number\": \"001-13536\",\n      \"acceptance_datetime\": \"2026-05-18T20:52:56+00:00\",\n      \"period_of_report\": \"2026-05-15T00:00:00\",\n      \"items\": null\n    }\n  ],\n  \"count\": 5\n}"
+ },
+ {
+  "tool": "get_insider_summary",
+  "args": {
+   "identifier": "M",
+   "days": 90
+  },
+  "response": "{\n  \"success\": true,\n  \"cik\": \"0000794367\",\n  \"name\": \"Macy's, Inc.\",\n  \"period_days\": 90,\n  \"summary\": {\n    \"total_filings\": 2,\n    \"form_3_count\": 0,\n    \"form_4_count\": 2,\n    \"form_5_count\": 0,\n    \"recent_filings\": [\n      {\n        \"date\": \"2026-11-02\",\n        \"form\": \"4\",\n        \"accession\": \"0000794367-26-000050\"\n      },\n      {\n        \"date\": \"2026-10-01\",\n        \"form\": \"4\",\n        \"accession\": \"0001043029-26-000008\"\n      }\n    ],\n    \"insiders\": [\n      \"Bron Olivier\",\n      \"MARKEE RICHARD L\"\n    ],\n    \"unique_insiders\": 2\n  }\n}"
+ },
+ {
+  "tool": "analyze_8k",
+  "args": {
+   "identifier": "CCL",
+   "accession_number": "0000815097-26-000117"
+  },
+  "response": "{\n  \"success\": true,\n  \"analysis\": {\n    \"date_of_report\": \"2026-11-24T00:00:00\",\n    \"items\": [\n      \"5.02\",\n      \"9.01\"\n    ],\n    \"events\": {\n      \"5.02\": {\n        \"present\": true,\n        \"description\": \"Departure/Election of Directors or Officers\"\n      }\n    },\n    \"has_press_release\": false\n  }\n}"
+ },
+ {
+  "tool": "analyze_8k",
+  "args": {
+   "identifier": "CCL",
+   "accession_number": "0000950142-26-002936"
+  },
+  "response": "{\n  \"success\": true,\n  \"analysis\": {\n    \"date_of_report\": \"2026-11-03T00:00:00\",\n    \"items\": [\n      \"1.01\",\n      \"2.03\",\n      \"9.01\"\n    ],\n    \"events\": {\n      \"1.01\": {\n        \"present\": true,\n        \"description\": \"Entry into Material Agreement\"\n      },\n      \"2.03\": {\n        \"present\": true,\n        \"description\": \"Creation of Direct Financial Obligation\"\n      }\n    },\n    \"has_press_release\": false\n  }\n}"
+ },
+ {
+  "tool": "analyze_8k",
+  "args": {
+   "identifier": "CCL",
+   "accession_number": "0000815097-26-000104"
+  },
+  "response": "{\n  \"success\": true,\n  \"analysis\": {\n    \"date_of_report\": \"2026-09-29T00:00:00\",\n    \"items\": [\n      \"2.02\",\n      \"9.01\"\n    ],\n    \"events\": {\n      \"2.02\": {\n        \"present\": true,\n        \"description\": \"Results of Operations and Financial Condition\"\n      }\n    },\n    \"has_press_release\": true,\n    \"press_releases\": [\n      {\n        \"document\": \"a20263qearningsrelease8-k.htm\",\n        \"url\": \"https://www.sec.gov/Archives/edgar/data/815097/000081509726000104/a20263qearningsrelease8-k.htm\",\n        \"size\": \"405489\",\n        \"type\": \"EX-99.1\",\n        \"description\": \"EX-99.1\"\n      }\n    ]\n  }\n}"
+ },
+ {
+  "tool": "get_key_metrics",
+  "args": {
+   "identifier": "M"
+  },
+  "response": "{\n  \"success\": true,\n  \"cik\": \"0000794367\",\n  \"name\": \"Macy's, Inc.\",\n  \"metrics\": {\n    \"Revenues\": {\n      \"value\": 14879000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-10-31\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    },\n    \"NetIncomeLoss\": {\n      \"value\": 249000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-10-31\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    },\n    \"Assets\": {\n      \"value\": 17485000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-10-31\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    },\n    \"StockholdersEquity\": {\n      \"value\": 4809000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-10-31\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    },\n    \"EarningsPerShareBasic\": {\n      \"value\": 0.95,\n      \"unit\": \"USD/shares\",\n      \"period\": \"2026-10-31\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    },\n    \"CommonStockSharesOutstanding\": {\n      \"value\": 263000000.0,\n      \"unit\": \"shares\",\n      \"period\": \"2026-01-31\",\n      \"form\": \"10-K\",\n      \"fiscal_year\": 2025,\n      \"fiscal_period\": \"FY\"\n    }\n  },\n  \"requested_metrics\": [\n    \"Revenues\",\n    \"NetIncomeLoss\",\n    \"Assets\",\n    \"Liabilities\",\n    \"StockholdersEquity\",\n    \"EarningsPerShareBasic\",\n    \"CommonStockSharesOutstanding\",\n    \"CashAndCashEquivalents\"\n  ],\n  \"found_metrics\": [\n    \"Revenues\",\n    \"NetIncomeLoss\",\n    \"Assets\",\n    \"StockholdersEquity\",\n    \"EarningsPerShareBasic\",\n    \"CommonStockSharesOutstanding\"\n  ]\n}"
+ },
+ {
+  "tool": "get_key_metrics",
+  "args": {
+   "identifier": "M",
+   "metrics": [
+    "Revenues",
+    "RevenueFromContractWithCustomerExcludingAssessedTax",
+    "OperatingIncomeLoss",
+    "InterestExpense",
+    "InterestExpenseNonoperating",
+    "InterestExpenseDebt",
+    "InterestAndDebtExpense",
+    "InterestExpenseNet",
+    "LongTermDebt",
+    "LongTermDebtNoncurrent",
+    "LongTermDebtCurrent",
+    "CashAndCashEquivalentsAtCarryingValue",
+    "StockholdersEquity",
+    "Assets",
+    "Liabilities",
+    "AssetsCurrent",
+    "LiabilitiesCurrent",
+    "NetCashProvidedByUsedInOperatingActivities"
+   ]
+  },
+  "response": "{\n  \"success\": true,\n  \"cik\": \"0000794367\",\n  \"name\": \"Macy's, Inc.\",\n  \"metrics\": {\n    \"Revenues\": {\n      \"value\": 14879000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-10-31\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    },\n    \"RevenueFromContractWithCustomerExcludingAssessedTax\": {\n      \"value\": 14248000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-10-31\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    },\n    \"OperatingIncomeLoss\": {\n      \"value\": 387000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-10-31\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    },\n    \"InterestExpense\": {\n      \"value\": 139000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-01-31\",\n      \"form\": \"10-K\",\n      \"fiscal_year\": 2025,\n      \"fiscal_period\": \"FY\"\n    },\n    \"InterestExpenseDebt\": {\n      \"value\": 160000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-01-31\",\n      \"form\": \"10-K\",\n      \"fiscal_year\": 2025,\n      \"fiscal_period\": \"FY\"\n    },\n    \"LongTermDebt\": {\n      \"value\": 2433000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-10-31\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    },\n    \"CashAndCashEquivalentsAtCarryingValue\": {\n      \"value\": 1220000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-10-31\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    },\n    \"StockholdersEquity\": {\n      \"value\": 4809000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-10-31\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    },\n    \"Assets\": {\n      \"value\": 17485000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-10-31\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    },\n    \"AssetsCurrent\": {\n      \"value\": 8288000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-10-31\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    },\n    \"LiabilitiesCurrent\": {\n      \"value\": 6050000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-10-31\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    },\n    \"NetCashProvidedByUsedInOperatingActivities\": {\n      \"value\": 586000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-10-31\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    }\n  },\n  \"requested_metrics\": [\n    \"Revenues\",\n    \"RevenueFromContractWithCustomerExcludingAssessedTax\",\n    \"OperatingIncomeLoss\",\n    \"InterestExpense\",\n    \"InterestExpenseNonoperating\",\n    \"InterestExpenseDebt\",\n    \"InterestAndDebtExpense\",\n    \"InterestExpenseNet\",\n    \"LongTermDebt\",\n    \"LongTermDebtNoncurrent\",\n    \"LongTermDebtCurrent\",\n    \"CashAndCashEquivalentsAtCarryingValue\",\n    \"StockholdersEquity\",\n    \"Assets\",\n    \"Liabilities\",\n    \"AssetsCurrent\",\n    \"LiabilitiesCurrent\",\n    \"NetCashProvidedByUsedInOperatingActivities\"\n  ],\n  \"found_metrics\": [\n    \"Revenues\",\n    \"RevenueFromContractWithCustomerExcludingAssessedTax\",\n    \"OperatingIncomeLoss\",\n    \"InterestExpense\",\n    \"InterestExpenseDebt\",\n    \"LongTermDebt\",\n    \"CashAndCashEquivalentsAtCarryingValue\",\n    \"StockholdersEquity\",\n    \"Assets\",\n    \"AssetsCurrent\",\n    \"LiabilitiesCurrent\",\n    \"NetCashProvidedByUsedInOperatingActivities\"\n  ]\n}"
+ },
+ {
+  "tool": "analyze_8k",
+  "args": {
+   "identifier": "M",
+   "accession_number": "0001628280-26-076604"
+  },
+  "response": "{\n  \"success\": true,\n  \"analysis\": {\n    \"date_of_report\": \"2026-12-02T00:00:00\",\n    \"items\": [\n      \"2.02\",\n      \"9.01\"\n    ],\n    \"events\": {\n      \"2.02\": {\n        \"present\": true,\n        \"description\": \"Results of Operations and Financial Condition\"\n      }\n    },\n    \"has_press_release\": true,\n    \"press_releases\": [\n      {\n        \"document\": \"m-20261202xexx991.htm\",\n        \"url\": \"https://www.sec.gov/Archives/edgar/data/794367/000162828026076604/m-20261202xexx991.htm\",\n        \"size\": \"321647\",\n        \"type\": \"EX-99.1\",\n        \"description\": \"EX-99.1\"\n      }\n    ]\n  }\n}"
+ },
+ {
+  "tool": "analyze_8k",
+  "args": {
+   "identifier": "M",
+   "accession_number": "0000794367-26-000049"
+  },
+  "response": "{\n  \"success\": true,\n  \"analysis\": {\n    \"date_of_report\": \"2026-10-23T00:00:00\",\n    \"items\": [\n      \"5.02\"\n    ],\n    \"events\": {\n      \"5.02\": {\n        \"present\": true,\n        \"description\": \"Departure/Election of Directors or Officers\"\n      }\n    },\n    \"has_press_release\": false\n  }\n}"
+ },
+ {
+  "tool": "analyze_8k",
+  "args": {
+   "identifier": "M",
+   "accession_number": "0001628280-26-061217"
+  },
+  "response": "{\n  \"success\": true,\n  \"analysis\": {\n    \"date_of_report\": \"2026-09-10T00:00:00\",\n    \"items\": [\n      \"2.02\",\n      \"9.01\"\n    ],\n    \"events\": {\n      \"2.02\": {\n        \"present\": true,\n        \"description\": \"Results of Operations and Financial Condition\"\n      }\n    },\n    \"has_press_release\": true,\n    \"press_releases\": [\n      {\n        \"document\": \"m-20260910xexx991.htm\",\n        \"url\": \"https://www.sec.gov/Archives/edgar/data/794367/000162828026061217/m-20260910xexx991.htm\",\n        \"size\": \"327493\",\n        \"type\": \"EX-99.1\",\n        \"description\": \"EX-99.1\"\n      }\n    ]\n  }\n}"
+ },
+ {
+  "tool": "get_insider_summary",
+  "args": {
+   "identifier": "KSS",
+   "days": 90
+  },
+  "response": "{\n  \"success\": true,\n  \"cik\": \"0000885639\",\n  \"name\": \"KOHLS Corp\",\n  \"period_days\": 90,\n  \"summary\": {\n    \"total_filings\": 20,\n    \"form_3_count\": 3,\n    \"form_4_count\": 17,\n    \"form_5_count\": 0,\n    \"recent_filings\": [\n      {\n        \"date\": \"2026-11-30\",\n        \"form\": \"4\",\n        \"accession\": \"0000885639-26-000195\"\n      },\n      {\n        \"date\": \"2026-11-27\",\n        \"form\": \"4\",\n        \"accession\": \"0000885639-26-000193\"\n      },\n      {\n        \"date\": \"2026-11-17\",\n        \"form\": \"4\",\n        \"accession\": \"0000885639-26-000191\"\n      },\n      {\n        \"date\": \"2026-11-02\",\n        \"form\": \"3\",\n        \"accession\": \"0000885639-26-000189\"\n      },\n      {\n        \"date\": \"2026-10-23\",\n        \"form\": \"4\",\n        \"accession\": \"0000885639-26-000186\"\n      },\n      {\n        \"date\": \"2026-10-19\",\n        \"form\": \"4\",\n        \"accession\": \"0000885639-26-000184\"\n      },\n      {\n        \"date\": \"2026-10-19\",\n        \"form\": \"4\",\n        \"accession\": \"0000885639-26-000182\"\n      },\n      {\n        \"date\": \"2026-10-19\",\n        \"form\": \"4\",\n        \"accession\": \"0000885639-26-000180\"\n      },\n      {\n        \"date\": \"2026-10-15\",\n        \"form\": \"4\",\n        \"accession\": \"0000885639-26-000178\"\n      },\n      {\n        \"date\": \"2026-10-08\",\n        \"form\": \"3\",\n        \"accession\": \"0000885639-26-000176\"\n      }\n    ],\n    \"insiders\": [\n      \"Chaudhary Niren\",\n      \"DEE STEVEN E.\",\n      \"PRISING JONAS\",\n      \"Waymire Ryan M.\",\n      \"COSSET YAEL\",\n      \"Villagomez Adolfo\",\n      \"Arlin Wendy C.\",\n      \"Timm Jill\",\n      \"Taffet Stacy\",\n      \"Kent Jennifer J.\",\n      \"Parisi Arianne\",\n      \"Floyd H. Charles\",\n      \"Rodgers Elliott\",\n      \"Mitchell Robbin\"\n    ],\n    \"unique_insiders\": 14\n  }\n}"
+ },
+ {
+  "tool": "get_recent_filings",
+  "args": {
+   "identifier": "KSS",
+   "form_type": "8-K",
+   "days": 90,
+   "limit": 5
+  },
+  "response": "{\n  \"success\": true,\n  \"filings\": [\n    {\n      \"accession_number\": \"0001193125-26-473133\",\n      \"filing_date\": \"2026-11-24T00:00:00\",\n      \"form_type\": \"8-K\",\n      \"company_name\": \"KOHLS Corp\",\n      \"cik\": \"0000885639\",\n      \"file_number\": \"001-11084\",\n      \"acceptance_datetime\": \"2026-11-24T12:00:10+00:00\",\n      \"period_of_report\": \"2026-11-24T00:00:00\",\n      \"items\": null\n    },\n    {\n      \"accession_number\": \"0001193125-26-467271\",\n      \"filing_date\": \"2026-11-18T00:00:00\",\n      \"form_type\": \"8-K\",\n      \"company_name\": \"KOHLS Corp\",\n      \"cik\": \"0000885639\",\n      \"file_number\": \"001-11084\",\n      \"acceptance_datetime\": \"2026-11-18T22:05:13+00:00\",\n      \"period_of_report\": \"2026-11-18T00:00:00\",\n      \"items\": null\n    },\n    {\n      \"accession_number\": \"0001193125-26-437812\",\n      \"filing_date\": \"2026-10-29T00:00:00\",\n      \"form_type\": \"8-K\",\n      \"company_name\": \"KOHLS Corp\",\n      \"cik\": \"0000885639\",\n      \"file_number\": \"001-11084\",\n      \"acceptance_datetime\": \"2026-10-29T20:15:14+00:00\",\n      \"period_of_report\": \"2026-10-29T00:00:00\",\n      \"items\": null\n    },\n    {\n      \"accession_number\": \"0001193125-26-377068\",\n      \"filing_date\": \"2026-08-31T00:00:00\",\n      \"form_type\": \"8-K\",\n      \"company_name\": \"KOHLS Corp\",\n      \"cik\": \"0000885639\",\n      \"file_number\": \"001-11084\",\n      \"acceptance_datetime\": \"2026-08-31T21:20:14+00:00\",\n      \"period_of_report\": \"2026-08-27T00:00:00\",\n      \"items\": null\n    },\n    {\n      \"accession_number\": \"0001193125-26-365860\",\n      \"filing_date\": \"2026-08-26T00:00:00\",\n      \"form_type\": \"8-K\",\n      \"company_name\": \"KOHLS Corp\",\n      \"cik\": \"0000885639\",\n      \"file_number\": \"001-11084\",\n      \"acceptance_datetime\": \"2026-08-26T11:00:10+00:00\",\n      \"period_of_report\": \"2026-08-26T00:00:00\",\n      \"items\": null\n    }\n  ],\n  \"count\": 5\n}"
+ },
+ {
+  "tool": "get_recent_filings",
+  "args": {
+   "identifier": "M",
+   "form_type": "10-Q",
+   "days": 180,
+   "limit": 5
+  },
+  "response": "{\n  \"success\": true,\n  \"filings\": [\n    {\n      \"accession_number\": \"0001628280-26-076721\",\n      \"filing_date\": \"2026-12-02T00:00:00\",\n      \"form_type\": \"10-Q\",\n      \"company_name\": \"Macy's, Inc.\",\n      \"cik\": \"0000794367\",\n      \"file_number\": \"001-13536\",\n      \"acceptance_datetime\": \"2026-12-02T21:06:33+00:00\",\n      \"period_of_report\": \"2026-10-31T00:00:00\",\n      \"items\": null\n    },\n    {\n      \"accession_number\": \"0001628280-26-061320\",\n      \"filing_date\": \"2026-09-10T00:00:00\",\n      \"form_type\": \"10-Q\",\n      \"company_name\": \"Macy's, Inc.\",\n      \"cik\": \"0000794367\",\n      \"file_number\": \"001-13536\",\n      \"acceptance_datetime\": \"2026-09-10T20:02:54+00:00\",\n      \"period_of_report\": \"2026-08-01T00:00:00\",\n      \"items\": null\n    },\n    {\n      \"accession_number\": \"0001628280-26-040820\",\n      \"filing_date\": \"2026-06-04T00:00:00\",\n      \"form_type\": \"10-Q\",\n      \"company_name\": \"Macy's, Inc.\",\n      \"cik\": \"0000794367\",\n      \"file_number\": \"001-13536\",\n      \"acceptance_datetime\": \"2026-06-04T20:27:00+00:00\",\n      \"period_of_report\": \"2026-05-02T00:00:00\",\n      \"items\": null\n    },\n    {\n      \"accession_number\": \"0001628280-25-056323\",\n      \"filing_date\": \"2025-12-10T00:00:00\",\n      \"form_type\": \"10-Q\",\n      \"company_name\": \"Macy's, Inc.\",\n      \"cik\": \"0000794367\",\n      \"file_number\": \"001-13536\",\n      \"acceptance_datetime\": \"2025-12-10T21:30:37+00:00\",\n      \"period_of_report\": \"2025-11-01T00:00:00\",\n      \"items\": null\n    },\n    {\n      \"accession_number\": \"0000794367-25-000145\",\n      \"filing_date\": \"2025-09-10T00:00:00\",\n      \"form_type\": \"10-Q\",\n      \"company_name\": \"Macy's, Inc.\",\n      \"cik\": \"0000794367\",\n      \"file_number\": \"001-13536\",\n      \"acceptance_datetime\": \"2025-09-10T20:11:54+00:00\",\n      \"period_of_report\": \"2025-08-02T00:00:00\",\n      \"items\": null\n    }\n  ],\n  \"count\": 5\n}"
+ },
+ {
+  "tool": "get_key_metrics",
+  "args": {
+   "identifier": "KSS",
+   "metrics": [
+    "Revenues",
+    "RevenueFromContractWithCustomerExcludingAssessedTax",
+    "OperatingIncomeLoss",
+    "InterestExpense",
+    "InterestExpenseNonoperating",
+    "InterestExpenseDebt",
+    "InterestAndDebtExpense",
+    "InterestExpenseNet",
+    "LongTermDebt",
+    "LongTermDebtNoncurrent",
+    "LongTermDebtCurrent",
+    "CashAndCashEquivalentsAtCarryingValue",
+    "StockholdersEquity",
+    "Assets",
+    "Liabilities",
+    "AssetsCurrent",
+    "LiabilitiesCurrent",
+    "NetCashProvidedByUsedInOperatingActivities"
+   ]
+  },
+  "response": "{\n  \"success\": true,\n  \"cik\": \"0000885639\",\n  \"name\": \"KOHLS Corp\",\n  \"metrics\": {\n    \"Revenues\": {\n      \"value\": 13406000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2018-11-03\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2018,\n      \"fiscal_period\": \"Q3\"\n    },\n    \"RevenueFromContractWithCustomerExcludingAssessedTax\": {\n      \"value\": 10320000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-10-31\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    },\n    \"OperatingIncomeLoss\": {\n      \"value\": 524000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-10-31\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    },\n    \"InterestExpense\": {\n      \"value\": 303000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2012-01-28\",\n      \"form\": \"10-K\",\n      \"fiscal_year\": 2011,\n      \"fiscal_period\": \"FY\"\n    },\n    \"LongTermDebt\": {\n      \"value\": 1494000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2011-07-30\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2011,\n      \"fiscal_period\": \"Q2\"\n    },\n    \"LongTermDebtNoncurrent\": {\n      \"value\": 1326000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-10-31\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    },\n    \"LongTermDebtCurrent\": {\n      \"value\": 0.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-05-02\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q1\"\n    },\n    \"CashAndCashEquivalentsAtCarryingValue\": {\n      \"value\": 723000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-10-31\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    },\n    \"StockholdersEquity\": {\n      \"value\": 4376000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-10-31\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    },\n    \"Assets\": {\n      \"value\": 14133000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-10-31\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    },\n    \"AssetsCurrent\": {\n      \"value\": 5118000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-10-31\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    },\n    \"LiabilitiesCurrent\": {\n      \"value\": 3407000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-10-31\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    },\n    \"NetCashProvidedByUsedInOperatingActivities\": {\n      \"value\": 463000000.0,\n      \"unit\": \"USD\",\n      \"period\": \"2026-10-31\",\n      \"form\": \"10-Q\",\n      \"fiscal_year\": 2026,\n      \"fiscal_period\": \"Q3\"\n    }\n  },\n  \"requested_metrics\": [\n    \"Revenues\",\n    \"RevenueFromContractWithCustomerExcludingAssessedTax\",\n    \"OperatingIncomeLoss\",\n    \"InterestExpense\",\n    \"InterestExpenseNonoperating\",\n    \"InterestExpenseDebt\",\n    \"InterestAndDebtExpense\",\n    \"InterestExpenseNet\",\n    \"LongTermDebt\",\n    \"LongTermDebtNoncurrent\",\n    \"LongTermDebtCurrent\",\n    \"CashAndCashEquivalentsAtCarryingValue\",\n    \"StockholdersEquity\",\n    \"Assets\",\n    \"Liabilities\",\n    \"AssetsCurrent\",\n    \"LiabilitiesCurrent\",\n    \"NetCashProvidedByUsedInOperatingActivities\"\n  ],\n  \"found_metrics\": [\n    \"Revenues\",\n    \"RevenueFromContractWithCustomerExcludingAssessedTax\",\n    \"OperatingIncomeLoss\",\n    \"InterestExpense\",\n    \"LongTermDebt\",\n    \"LongTermDebtNoncurrent\",\n    \"LongTermDebtCurrent\",\n    \"CashAndCashEquivalentsAtCarryingValue\",\n    \"StockholdersEquity\",\n    \"Assets\",\n    \"AssetsCurrent\",\n    \"LiabilitiesCurrent\",\n    \"NetCashProvidedByUsedInOperatingActivities\"\n  ]\n}"
+ },
+ {
+  "tool": "get_filing_sections",
+  "args": {
+   "identifier": "M",
+   "accession_number": "0001628280-26-076721",
+   "form_type": "10-Q"
+  },
+  "response": "{\n  \"success\": true,\n  \"form_type\": \"10-Q\",\n  \"sections\": {\n    \"risk_factors\": \"Item 1A. Risk Factors. There have been no material changes to the Risk Factors described in Part I, \\n\\nItem 1A.\\\"Risk Factors\\\" in the Company's 2025 Form 10-K.\",\n    \"mda\": \"Item 2. Management&#8217;s Discussion and Analysis of Financial Condition and Results of Operations For purposes of the following discussion, all references to \\\"third quarter of 2026\\\" and \\\"third quarter of 2025\\\" are to the Company's 13-week fiscal periods ended October 31, 2026 and November 1, 2025, respectively. References to \\\"2026\\\" and \\\"2025\\\" are to the Company's 39-week fiscal periods ended October 31, 2026 and November 1, 2025, respectively. The following discussion should be read in conjunction with the Consolidated Financial Statements and the related notes included elsewhere in this report, as well as the financial and other information included in the 2025 10-K. The following discussion contains forward-looking statements that reflect the Company's plans, estimates and beliefs. The Company's actual results could materially differ from those discussed in these forward-looking statements. Factors that could cause or contribute to those differences include, but are not limited to, those discussed below and elsewhere in this report (particularly in \\\"Risk Factors\\\" and in \\\"Forward-Looking Statements\\\") and in the 2025 10-K (particularly in \\\"Risk Factors\\\" and in \\\"Forward-Looking Statements\\\"). This discussion includes Non-GAAP financial measures. For information about these measures, see the disclosure under the caption \\\"Important Information Regarding Non-GAAP Financial Measures\\\". On February 18, 2026, the Company announced an update to its non-GAAP financial disclosures. These changes do not impact its historical or future GAAP metrics and disclosures. The updated disclosures, which encompass comparable sales, owned-plus-licensed-plus-marketplace dollar sales, revenues and non-GAAP earnings metrics, are intended to both simplify disclosures and provide increased clarity on the key metrics that support our growth profile and go-forward operating performance. Beginning with the first quarter of 2026, adjusted earnings metrics reflect our new non-GAAP metrics. Quarterly Overview and Company Strategy In the third quarter of 2026, Macy's, Inc. delivered comparable sales growth for the sixth consecutive quarter, driven by the Bold New Chapter strategy. Comparable sales 1 highlights for the third quarter of 2026 versus the third quarter of 2025 are as follows: &#8226; Macy's, Inc. comparable sales increased 1.0%, with growth across channels and geographies . &#8226; Macy's, Inc. go-forward business, inclusive of go-forward locations and digital across all three nameplates, total revenue increased 1.0% to $4.8 billion an d comparable sales increased 1.1% . The Company's go-forward nameplate highlights include: &#9702; Macy's comparable sales were flat . &#8226; Reimagine 200 locations comparable sales, included within Macy's comparable sales, declined 0.3%. &#9702; Bloomingdale's comparable sales increased 5.8% . &#9702; Bluemercury comparable sales increased 2.1% . Macy's, Inc.'s performance in the third quarter of 2026 reflects consistent execution of its Bold New Chapter strategy. Highlights include: Strengthen and reimagine the Macy's nameplate &#8226;. Reimagine Initiatives: Macy's Reimagine strategy is the linchpin of strengthening the omnichannel experience. Through stronger brands, purposeful staffing and enhanced experiences, we are putting the customer at the center of how we operate. D igital grew in the third quarter of 2026, benefiting from our Reimagine brands and assortments. Reimagine 200 stores' comparable sales were modestly lower but grew on a multi-year basis and outperformed the rest of the fleet by several hundred basis points. Net Promoter Scores increased again compared to the prior year, with Reimagine achieving the highest levels across the nameplate. &#8226;. Revitalize Assortment: We continued to enhance our merchandise offering through disciplined brand curation, including the addition of brands such as Aesop, Kurt Geiger, and Dr. Martens, and expanded distribution of brands including Bond, Jonathan Adler, Ted Baker, Rodd &amp; Gunn and Brooks Brothers. Our curated best, better, good assortment delivers style, quality and value across brands, categories and price points. 1 Comparable sales refers to owned-plus-licensed-plus-marketplace sales. All reported nameplate comparable sales results are on a go-forward basis. 18 Table of Contents MACY'S, INC. &#8226;. Discoverability and Transaction Capabilities: In the emerging agentic era, we are assessing ways to create a more modern shopping experience by enhancing our AI discoverability and transaction capabilities. For discoverability, we have begun making targeted investments in Macy&#8217;s presence across the evolving discovery landscape, pairing AI-friendly content with a broader distribution strategy to build relevance wherever customers seek inspiration, guidance and validation. From a transaction perspective, we are also thoughtfully evaluating other agentic commerce opportunities, while seeking to maintain a human connection to the customer. Accelerate and differentiate luxury growth &#8226;. Bloomingdale's: Bloomingdale's continued to grow, driven by balanced growth across all major categories, channels and geographies. During the third quarter of 2026, Bloomingdale's expanded its luxury assortment through the introduction of brands such as Khaite, Jacquemus, and Piaget. We also accelerated Bloomingdale's Very Important Client program through the Fashion Weeks in New York, London, Paris and Milan, and continued to scale our Bloomingdale's AI-powered conversational shopping assistant for digital customers, which guides product discovery through personalized conversational assistance. Finally, we added new capabilities to Little Brown Book, Bloomingdale's next generation clienteling platform, which further elevates engagement with our highest value clients. &#8226;. Bluemercury: Bluemercury delivered another quarter of comparable sales growth, driven by continued strength in dermatological skincare and fragrance categories, including brands such as Dr. Diamond Metacine, Byredo and Diptyque. During the quarter, Bluemercury also launched its Fall campaign, \\\"Have a Seat,\\\" which brought its differentiated service model to life, emphasizing personalized expertise, curated discovery and high-touch client relationships. Simplify and modernize end-to-end operations &#8226;. The Company expanded this pillar to encompass enterprise-wide organizational excellence, harnessing the reach and capabilities of Macy's, Inc. to support revenue growth, enhance the customer experience, and effectively execute its strategy. In the third quarter of 2026, we implemented additional supply chain improvements and continue to benefit from our strategic inventory management, including greater flexibility with replenishment and better use of hold-and-flow. We are also advancing our AI and automation capabilities across the enterprise. Tariff Refunds and Investments Macy&#8217;s, Inc. has received all expected International Emergency Economic Powers Act (&#8220;IEEPA&#8221;) tariff refunds for a total of $117 million 2 . The Company is taking a balanced approach to deploying benefits. 2 Inclusive of a $95 million gross margin benefit and $3 million interest benefit in the second quarter of 2026, and a $18 million gross margin benefit and $1 million interest benefit in the third quarter of 2026. 19 Table of Contents MACY'S, INC. Results of Operations Comparison of the Third Quarter of 2026 and the Third Quarter of 2025 Third Quarter of 2026 Third Quarter of 2025 Amount % to Net Sales % to Total Revenue Amount % to Net Sales % to Total Revenue (dollars in millions, except per share figures) Net sales $ 4,700 $ 4,713 Other revenue 227 4.8 % 200 4.2 % Total revenue 4,927 4,913 Cost of sales (2,838) (60.4) % (2,855) (60.6) % Selling, general and administrative expenses (2,094) (42.5) % (2,024) (41.2) % Gains on sale of real estate 29 0.6 % 12 0.2 % Impairment, restructuring and other benefits (costs) 6 0.1 % (4) (0.1) % Operating income $ 30 0.6 % $ 42 0.9 % Net income $ 16 $ 11 Diluted earnings per share $ 0.06 $ 0.04 Supplemental Financial Measures Gross margin $ 1,862 39.6 % $ 1,858 39.4 % Digital sales as a percentage of net sales 33 % 32 % Supplemental Non-GAAP Financial Measures Adjusted net (loss) income $ (15) $ 14 Adjusted diluted (loss) earnings per share $ (0.06) $ 0.05 Adjusted EBIT $ (5) $ 34 Adjusted EBITDA $ 238 $ 269 See pages 26 to 27 for reconciliations of the supplemental non-GAAP financial measures to their most comparable GAAP financial measure and for other important information. Third Quarter of 2026 Third Quarter of 2025 Net sales $ 4,700 $ 4,713 Change in comparable sales 1.0 % 3.2 % Digital sales as a percent of net sales 33 % 32 % Net sales for the third quarter of 2026 decreased $13 million, or 0.3%, compared to the third quarter of 2025. Excluding the $30 million impact of the 14 non-go-forward locations closed at the end of fiscal 2025, net sales grew 0.4%, which was driven by sales growth in the digital channel and at Bloomingdale&#8217;s. Macy's outperformed in multiple categories including watches, handbags, fragrances, contemporary sportswear, petites, and shoes, while it underperformed in plus sizes, activewear, women's sleepwear and furniture. 20 Table of Contents MACY'S, INC. Third Quarter of 2026 Third Quarter of 2025 $ % to Net Sales $ % to Net Sales Credit card revenues, net $ 178 3.8 % $ 158 3.4 % Macy's Media Network, net 49 1.0 % 42 0.9 % Other revenue $ 227 4.8 % $ 200 4.2 % Other revenues increased 13.5% compared to the third quarter of 2025. Credit card revenue increased 12.7% driven by a healthy credit portfolio and stable net credit card losses. Macy's Media Network revenues were 16.7% above the third quarter of 2025, reflecting growth in advertiser engagement. Third Quarter of 2026 Third Quarter of 2025 $ % to Net Sales $ % to Net Sales Cost of sales $ (2,838) 60.4 % $ (2,855) 60.6 % Gross margin $ 1,862 39.6 % $ 1,858 39\",\n    \"has_financials\": true\n  },\n  \"available_sections\": [\n    \"risk_factors\",\n    \"mda\",\n    \"has_financials\"\n  ]\n}"
+ },
+ {
+  "tool": "analyze_8k",
+  "args": {
+   "identifier": "KSS",
+   "accession_number": "0001193125-26-473133"
+  },
+  "response": "{\n  \"success\": true,\n  \"analysis\": {\n    \"date_of_report\": \"2026-11-24T00:00:00\",\n    \"items\": [\n      \"2.02\"\n    ],\n    \"events\": {\n      \"2.02\": {\n        \"present\": true,\n        \"description\": \"Results of Operations and Financial Condition\"\n      }\n    },\n    \"has_press_release\": true,\n    \"press_releases\": [\n      {\n        \"document\": \"d168523dex991.htm\",\n        \"url\": \"https://www.sec.gov/Archives/edgar/data/885639/000119312526473133/d168523dex991.htm\",\n        \"size\": \"148983\",\n        \"type\": \"EX-99.1\",\n        \"description\": \"EX-99.1\"\n      },\n      {\n        \"document\": \"d168523dex992.htm\",\n        \"url\": \"https://www.sec.gov/Archives/edgar/data/885639/000119312526473133/d168523dex992.htm\",\n        \"size\": \"26465\",\n        \"type\": \"EX-99.2\",\n        \"description\": \"EX-99.2\"\n      }\n    ]\n  }\n}"
+ },
+ {
+  "tool": "analyze_8k",
+  "args": {
+   "identifier": "KSS",
+   "accession_number": "0001193125-26-467271"
+  },
+  "response": "{\n  \"success\": true,\n  \"analysis\": {\n    \"date_of_report\": \"2026-11-18T00:00:00\",\n    \"items\": [\n      \"8.01\",\n      \"9.01\"\n    ],\n    \"events\": {\n      \"8.01\": {\n        \"present\": true,\n        \"description\": \"Other Events\"\n      }\n    },\n    \"has_press_release\": true,\n    \"press_releases\": [\n      {\n        \"document\": \"kss-ex99_1.htm\",\n        \"url\": \"https://www.sec.gov/Archives/edgar/data/885639/000119312526467271/kss-ex99_1.htm\",\n        \"size\": \"6661\",\n        \"type\": \"EX-99.1\",\n        \"description\": \"EX-99.1\"\n      }\n    ]\n  }\n}"
+ },
+ {
+  "tool": "analyze_8k",
+  "args": {
+   "identifier": "KSS",
+   "accession_number": "0001193125-26-437812"
+  },
+  "response": "{\n  \"success\": true,\n  \"analysis\": {\n    \"date_of_report\": \"2026-10-29T00:00:00\",\n    \"items\": [\n      \"5.02\",\n      \"7.01\",\n      \"9.01\"\n    ],\n    \"events\": {\n      \"5.02\": {\n        \"present\": true,\n        \"description\": \"Departure/Election of Directors or Officers\"\n      },\n      \"7.01\": {\n        \"present\": true,\n        \"description\": \"Regulation FD Disclosure\"\n      }\n    },\n    \"has_press_release\": true,\n    \"press_releases\": [\n      {\n        \"document\": \"kss-ex99_1.htm\",\n        \"url\": \"https://www.sec.gov/Archives/edgar/data/885639/000119312526437812/kss-ex99_1.htm\",\n        \"size\": \"17277\",\n        \"type\": \"EX-99.1\",\n        \"description\": \"EX-99.1\"\n      }\n    ]\n  }\n}"
+ },
+ {
+  "tool": "analyze_8k",
+  "args": {
+   "identifier": "KSS",
+   "accession_number": "0001193125-26-377068"
+  },
+  "response": "{\n  \"success\": true,\n  \"analysis\": {\n    \"date_of_report\": \"2026-08-27T00:00:00\",\n    \"items\": [\n      \"5.02\",\n      \"7.01\",\n      \"9.01\"\n    ],\n    \"events\": {\n      \"5.02\": {\n        \"present\": true,\n        \"description\": \"Departure/Election of Directors or Officers\"\n      },\n      \"7.01\": {\n        \"present\": true,\n        \"description\": \"Regulation FD Disclosure\"\n      }\n    },\n    \"has_press_release\": true,\n    \"press_releases\": [\n      {\n        \"document\": \"kss-ex99_1.htm\",\n        \"url\": \"https://www.sec.gov/Archives/edgar/data/885639/000119312526377068/kss-ex99_1.htm\",\n        \"size\": \"15201\",\n        \"type\": \"EX-99.1\",\n        \"description\": \"EX-99.1\"\n      }\n    ]\n  }\n}"
+ }
+]

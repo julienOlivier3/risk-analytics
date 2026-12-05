@@ -1,7 +1,7 @@
 # Applied AI in Risk and Finance
 
 ## Overview
-This repository hosts the source code of the **Applied AI in Risk and Finance** course. The course is designed to equip participants with practical skills and knowledge in the field of Artificial Intelligence (AI). Overall, the course consists of three independent modules focusing on the application of Machine Learning (ML), Natural Language Processing (NLP) and Generative AI (GenAI) within the context of quantitative risk management. As a hands-on seminar, the course will cover a range of methods and real world use cases relevant to practitioners in the field of Risk and Finance.
+This repository hosts the source code of the **Applied AI in Risk and Finance** course. The course is designed to equip participants with practical skills and knowledge in the field of Artificial Intelligence (AI). Overall, the course consists of four independent modules focusing on the application of Machine Learning (ML), Natural Language Processing (NLP), Generative AI (GenAI) and Agentic AI within the context of quantitative risk management. As a hands-on seminar, the course will cover a range of methods and real world use cases relevant to practitioners in the field of Risk and Finance.
 
 ## Course Structure
 
@@ -29,6 +29,15 @@ On the third day, participants will explore the cutting-edge field of Generative
 - The concept of **agents**
 
 By the end of the day, participants will have a working understanding of how to leverage GenAI, LLMs, and RAG to create advanced tools for making fast amounts of information accesible in risk management using popular Python frameworks such as **LlamaIndex**, **LangChain** and **LangGraph**.
+
+#### [4. Course: Agentic AI and Credit Early Warning](4_agentic/agentic.ipynb)
+The fourth day moves from AI systems that *provide knowledge* to AI systems that *act*. Participants build a Credit Early-Warning Agent that screens a bank's (fictitious) loan portfolio of US companies for signs of deteriorating creditworthiness: it collects signals from SEC filings and recent news, applies the bank's credit expertise, proposes a watchlist status, drafts a credit memo and asks a credit officer for approval. This session will cover:
+- **Tool calling** and the **agent loop**
+- The **Model Context Protocol** (MCP): connecting agents to public MCP servers and building your own
+- **Agent Skills**: packaging domain expertise for agents
+- **LangGraph** agents with **human-in-the-loop**, evaluation and governance of agents
+
+The course can be taken independently of the other three courses and uses popular Python frameworks such as **LangChain**, **LangGraph** and the **MCP Python SDK**.
 
 ### Part 2: Take-Home Assignment
 After the lecture sessions, participants will work on a practical problem. They will apply the methods learned to evaluate whether and under what constraints a specific real world problem can be solved. Participants will have **2-4 weeks** to complete this assignment and will present their findings in a **presentation** during a follow-up session lasting **1-2 days** (depending on the number of participants).
