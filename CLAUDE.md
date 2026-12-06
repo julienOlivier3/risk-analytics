@@ -58,9 +58,27 @@ Risk & Finance use case with **publicly available data**.
 
 See `.jupyter/README.md`. From inside the module folder:
 ```
-jupyter nbconvert <name>.ipynb --to slides --SlidesExporter.reveal_number='c/t' --SlidesExporter.reveal_transition='slide' --SlidesExporter.reveal_theme='white' --SlidesExporter.reveal_scroll=True --SlidesExporter.reveal_width=1100 --SlidesExporter.reveal_height=950 --TagRemovePreprocessor.remove_all_outputs_tags remove_output
+jupyter nbconvert <name>.ipynb --to slides --SlidesExporter.reveal_number='c/t' --SlidesExporter.reveal_transition='slide' --SlidesExporter.reveal_theme='white' --SlidesExporter.reveal_scroll=True --SlidesExporter.reveal_width=1100 --SlidesExporter.reveal_height=950 --TagRemovePreprocessor.remove_all_outputs_tags remove_output --TagRemovePreprocessor.remove_input_tags remove_input
 ```
 Then manually insert the title-slide `<section>` with `img/background.jpg` (template in `.jupyter/README.md`).
+`remove_input` hides the code of interactive-figure cells (see below).
+
+## Interactive figures (in progress, started 2026-12-05)
+
+Static PNG diagrams are being replaced by interactive, hand-drawn SVGs (click = rebuild step by step,
+hover = tooltip; instructor decisions: Excalidraw look, figure initially complete). Toolchain in `figures/`
+(see `figures/README.md`): `node figures/ml.mjs|ml_data.mjs|ml_models.mjs` build `1_ml/img/*.svg`, `nlp.mjs` → `2_nlp/img/`,
+`genai.mjs` → `3_genai/img/` (shared AI/ML/DL timeline in `timeline.mjs`); `figures/nb_embed.py` swaps the
+notebook `<img>` for a hidden code cell `show_figure("<name>", width=…)` (`util.show_figure`, tag `remove_input`,
+`source_hidden`) with pre-rendered output. Interactivity needs trusted outputs (JupyterLab after running the
+cell, VS Code, slides); untrusted notebooks show the static SVG. Module 1: all 14 figures done (2026-12-05, awaiting
+review; the three decision_tree_1-3 PNGs became one `decision_tree` figure; third-party images `rv`, `lease_contract` redrawn
+with source credit in the caption). Original decision-tree leaf mean corrected 7.29 → 8.29. Keep the PNGs until the
+instructor approves. Module 2: 17 figures, module 3: 9 figures done (2026-12-05, awaiting review; `show_figure` copied into
+`2_nlp/util.py`, `3_genai/util.py`). Kept static: screenshots (`openai3`, `langsmith`), `langchain_llamaindex` logos,
+`genai_industry` heatmap, `langgraph.svg`, GIFs. Module 4: 6 figures done (2026-12-06, `figures/agentic.mjs`, also in the
+`.nbsrc` sources; `nbbuild.py` sets `source_hidden` for `remove_input` cells). Open: the two module 4 GIFs (`langgraph_studio.gif`,
+`cockpit.gif`, see `4_agentic/img/SKETCHES.md`).
 
 ## Environment
 
@@ -73,7 +91,7 @@ Then manually insert the title-slide `<section>` with `img/background.jpg` (temp
 
 **Build status (2026-12-05, Phase 3):** design in `4_agentic/course_design.md`. Built: `data/` (loan_book.csv, credit_policy.md,
 mcp_cache/, data_prep.ipynb), `skills/` (3 skills), `mcp_server/loan_book_server.py`, `util.py`, `studio/agentic.py` +
-`langgraph.json`, `agentic_streamlit.py`, `README.md`, `img/SKETCHES.md` (instructor draws the PNGs/GIFs). Notebook source
+`langgraph.json`, `agentic_streamlit.py`, `README.md`, `img/SKETCHES.md` (diagrams done as interactive SVGs; GIFs still to record). Notebook source
 is authored in `.venv-agentic/_scripts/nb/*.nbsrc` and built with `.venv-agentic/_scripts/nbbuild.py` (cell header
 `%% md|code <slide_type> [tags]`), executed with `.venv-agentic/_scripts/execute_nb.py` (skips `langgraph dev`/`streamlit run`).
 Edit the .nbsrc parts and rebuild rather than editing the .ipynb by hand.

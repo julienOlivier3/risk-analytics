@@ -1,6 +1,9 @@
 # Diagram sketches for `agentic.ipynb` (to be drawn by the author)
 
 Each section names the file the notebook expects in `img/`, where it is used and a rough sketch.
+
+**Status (2026-12-06):** diagrams 1–6 are done as interactive SVGs (`img/<name>.svg`, built by `figures/agentic.mjs`,
+shown via `util.show_figure`); the sketches below document their intended content. Still to record: the two GIFs (7, 8).
 Colour code suggestion (as in module 3): turquoise shades from light (LLM) to dark (agent).
 
 ---

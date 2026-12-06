@@ -11,3 +11,6 @@ solutions.md
 0_intro
 # Module 4 runtime state (written by the loan-book MCP server)
 4_agentic/data/watchlist_changes.json
+
+# figure toolchain
+figures/node_modules/
