@@ -1,0 +1,15 @@
+{
+  "name": "course-figures",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Interactive, hand-drawn SVG figures for the course notebooks and slides",
+  "type": "module",
+  "scripts": {
+    "build:ml": "node ml.mjs",
+    "shoot": "node shoot.mjs"
+  },
+  "dependencies": {
+    "puppeteer-core": "^26.0.0",
+    "roughjs": "^4.6.6"
+  }
+}
