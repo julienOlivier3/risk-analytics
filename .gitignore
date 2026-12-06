@@ -9,3 +9,5 @@ contents/
 .venv*
 solutions.md
 0_intro
+# figure toolchain
+figures/node_modules/

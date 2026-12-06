@@ -1,5 +1,8 @@
+import json
 import os
 import re
+import uuid
+from pathlib import Path
 import subprocess
 from typing import Any, Dict, List, Literal, Optional, Union
 import torch
@@ -20,6 +23,49 @@ from llama_index.core import SimpleDirectoryReader
 from llama_index.core.node_parser import (SemanticSplitterNodeParser,
                                           SentenceSplitter)
 from llama_index.embeddings.huggingface import HuggingFaceEmbedding
+
+
+IMG_DIR = Path(__file__).resolve().parent / "img"
+
+
+def show_figure(name: str, width: int = 900, caption: str = "Image source: Author") -> None:
+    """Display an interactive course figure (``img/<name>.svg``) in the notebook.
+
+    The figures are hand-drawn SVGs with a small embedded script: a click rebuilds the figure
+    step by step, hovering over an element shows an explanation.
+
+    The output first shows the SVG as a plain ``<img>`` (static, complete picture). A small script
+    then swaps it for the inline, interactive SVG. Scripts only run in trusted outputs
+    (JupyterLab after executing the cell, VS Code, exported reveal.js slides); untrusted notebooks
+    therefore still show the static picture instead of a broken output.
+
+    Args:
+        name: File name of the figure in ``img/`` without the ``.svg`` extension.
+        width: Maximum display width in pixels.
+        caption: Caption shown below the figure.
+    """
+    from IPython.display import HTML, display
+
+    svg = (IMG_DIR / f"{name}.svg").read_text(encoding="utf-8")
+    match = re.search(r"<script><!\[CDATA\[(.*?)\]\]></script>", svg, re.S)
+    runtime = match.group(1) if match else ""
+    if match:
+        svg = svg.replace(match.group(0), "")
+    uid = uuid.uuid4().hex[:8]   # keep ids unique if a figure is shown more than once on a page
+    svg = re.sub(r'\bid="([^"]+)"', rf'id="\1-{uid}"', svg)
+    svg = re.sub(r"url\(#([^)]+)\)", rf"url(#\1-{uid})", svg)
+    svg = svg[svg.index("<svg"):]
+    style = f"width:100%;max-width:{width}px;height:auto"
+    svg_js = json.dumps(svg).replace("</", "<\\/")   # never close the surrounding <script> early
+    swap = (f"(function(){{var s=document.currentScript,n=0;function go(){{"
+            f"var img=(s&&s.parentNode&&s.parentNode.querySelector('img[data-ifig=\"{uid}\"]'))||"
+            f"document.querySelector('img[data-ifig=\"{uid}\"]');"
+            f"if(!img){{if(n++<50)setTimeout(go,100);return;}}"
+            f"var d=document.createElement('div');d.innerHTML={svg_js};var el=d.querySelector('svg');"
+            f"el.setAttribute('style','{style}');img.parentNode.replaceChild(el,img);{runtime}}}go();}})();")
+    display(HTML(f'<div style="text-align:center"><img src="img/{name}.svg" data-ifig="{uid}" '
+                 f'style="{style}" alt="{name}"/><p style="text-align:center"><small>{caption}</small></p></div>'
+                 f"<script>{swap}</script>"))
 
 
 def print_graph_propagation(graph: CompiledStateGraph, query: str) -> None:
